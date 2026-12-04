@@ -1,0 +1,10 @@
+import { pinyin } from 'pinyin-pro';
+import { writeFileSync } from 'node:fs';
+import { words } from '../src/data/words';
+import { grammar } from '../src/data/grammar';
+import { dialogues } from '../src/data/dialogues';
+const base=(s:string)=>s.toLowerCase().replace(/[üǖǘǚǜ]/g,'v').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zv]/g,'').replace(/er/g,'r');
+const samples=[...words.map(w=>({id:w.id,zh:w.example,py:w.examplePinyin})),...grammar.flatMap(g=>g.examples.map((e,i)=>({id:`${g.id}-${i}`,zh:e.zh,py:e.pinyin}))),...dialogues.flatMap(d=>d.nodes.map(n=>({id:`${d.id}/${n.id}`,zh:n.zh,py:n.pinyin})))];
+const diffs=samples.map(s=>({...s,auto:pinyin(s.zh)})).filter(s=>base(s.py)!==base(s.auto));
+writeFileSync('docs/pinyin-audit.json',JSON.stringify({samples:samples.length,baseDifferences:diffs,notice:'Machine transcription is not an authoritative correction. Polyphones, names and erhua require contextual review.'},null,2));
+console.log(JSON.stringify({samples:samples.length,diffs},null,2));

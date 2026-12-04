@@ -1,0 +1,66 @@
+{
+  "samples": 936,
+  "baseDifferences": [
+    {
+      "id": "w33",
+      "zh": "这是谁的本子？",
+      "py": "Zhè shì shéi de běnzi?",
+      "auto": "zhè shì shuí de běn zi ？"
+    },
+    {
+      "id": "w145",
+      "zh": "我去图书馆还书。",
+      "py": "Wǒ qù túshūguǎn huán shū.",
+      "auto": "wǒ qù tú shū guǎn hái shū 。"
+    },
+    {
+      "id": "w147",
+      "zh": "我今天要还这本书。",
+      "py": "Wǒ jīntiān yào huán zhè běn shū.",
+      "auto": "wǒ jīn tiān yào hái zhè běn shū 。"
+    },
+    {
+      "id": "w290",
+      "zh": "你得早点儿睡觉。",
+      "py": "Nǐ děi zǎo diǎnr shuìjiào.",
+      "auto": "nǐ dé zǎo diǎn ér shuì jiào 。"
+    },
+    {
+      "id": "g26-0",
+      "zh": "我得做作业。",
+      "py": "Wǒ děi zuò zuòyè.",
+      "auto": "wǒ dé zuò zuò yè 。"
+    },
+    {
+      "id": "xiaoyu-birthday/n5",
+      "zh": "生日那天，你想和谁一起过？",
+      "py": "Shēngrì nà tiān, nǐ xiǎng hé shéi yìqǐ guò?",
+      "auto": "shēng rì nà tiān ， nǐ xiǎng hé shuí yì qǐ guò ？"
+    },
+    {
+      "id": "xiaoming-games/n5",
+      "zh": "我们四个人分成两组，你想和谁一组？",
+      "py": "Wǒmen sì ge rén fēn chéng liǎng zǔ, nǐ xiǎng hé shéi yì zǔ?",
+      "auto": "wǒ men sì gè rén fēn chéng liǎng zǔ ， nǐ xiǎng hé shuí yì zǔ ？"
+    },
+    {
+      "id": "xiaoming-sports/n3",
+      "zh": "篮球场还少一个人，你能叫谁来？",
+      "py": "Lánqiúchǎng hái shǎo yí ge rén, nǐ néng jiào shéi lái?",
+      "auto": "lán qiú chǎng hái shǎo yí gè rén ， nǐ néng jiào shuí lái ？"
+    },
+    {
+      "id": "teacher-family/n5",
+      "zh": "家里谁最喜欢做饭？",
+      "py": "Jiālǐ shéi zuì xǐhuan zuò fàn?",
+      "auto": "jiā lǐ shuí zuì xǐ huan zuò fàn ？"
+    },
+    {
+      "id": "xiaoyu-date-invitation/n5",
+      "zh": "吃晚饭的地方在学校对面，你知道吗？",
+      "py": "Chī wǎnfàn de dìfang zài xuéxiào duìmiàn, nǐ zhīdào ma?",
+      "auto": "chī wǎn fàn de dì fāng zài xué jiào duì miàn ， nǐ zhī dào ma ？"
+    }
+  ],
+  "notice": "Machine transcription is not an authoritative correction. Polyphones, names and erhua require contextual review."
+}
