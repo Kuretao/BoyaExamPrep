@@ -55,3 +55,13 @@ test('oral conversation advances without typed input and records honest self ass
  await expect(page.locator('.conversation-complete')).toBeVisible();await expect(page.locator('.selfcheck')).toHaveCount(8);await page.locator('.selfcheck').first().getByRole('button',{name:'Ответ подходит',exact:true}).click();
  const chats=await page.evaluate(()=>JSON.parse(localStorage.getItem('boya-prep-v1')!).chats);const chat=Object.values(chats)[0] as {correct:number;selfChecks:number};expect(chat.correct).toBe(1);expect(chat.selfChecks).toBe(1);
 });
+test('exported progress transfers to a separate browser context',async({page,browser})=>{
+ await goto(page,'cards');await page.getByRole('button',{name:'Показать ответ'}).click();await page.locator('.rating-2').click();
+ await goto(page,'settings');await page.getByLabel('Ежедневная цель').fill('35');
+ const downloaded=page.waitForEvent('download');await page.getByRole('button',{name:'Экспорт прогресса',exact:true}).click();const download=await downloaded;const data=readFileSync((await download.path())!);
+ const exported=JSON.parse(data.toString());expect(Object.keys(exported.reviews)).toHaveLength(1);
+ const other=await browser.newContext();try{const second=await other.newPage();await goto(second,'settings');
+ await second.locator('input[type=file]').setInputFiles({name:'progress.json',mimeType:'application/json',buffer:data});await second.getByRole('button',{name:'Применить копию',exact:true}).click();await second.reload();
+ await expect(second.getByLabel('Ежедневная цель')).toHaveValue('35');const restored=await second.evaluate(()=>JSON.parse(localStorage.getItem('boya-prep-v1')!).reviews);expect(restored).toEqual(exported.reviews);
+ }finally{await other.close();}
+});

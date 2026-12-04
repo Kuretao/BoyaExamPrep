@@ -1,0 +1,40 @@
+{
+  "service": "Globalping",
+  "measurementId": "2Bjxy7p2UykgIghSV00021ckw",
+  "evidenceUrl": "https://api.globalping.io/v1/measurements/2Bjxy7p2UykgIghSV00021ckw",
+  "createdAt": "2026-12-04T15:42:57.077Z",
+  "target": "https://kuretao.github.io/BoyaExamPrep/",
+  "results": [
+    {
+      "country": "CN",
+      "city": "Chengdu",
+      "network": "China Mobile Communications Group",
+      "asn": 9808,
+      "httpStatus": 200,
+      "trustedTLS": true,
+      "totalMs": 1101,
+      "expectedAppTitle": true
+    },
+    {
+      "country": "CN",
+      "city": "Shanghai",
+      "network": "CHINA UNICOM China169 Backbone",
+      "asn": 4837,
+      "httpStatus": 200,
+      "trustedTLS": true,
+      "totalMs": 695,
+      "expectedAppTitle": true
+    },
+    {
+      "country": "CN",
+      "city": "Guangzhou",
+      "network": "Chinanet Backbone",
+      "asn": 4134,
+      "httpStatus": 200,
+      "trustedTLS": true,
+      "totalMs": 381,
+      "expectedAppTitle": true
+    }
+  ],
+  "limitations": "Remote HTTP measurements at the stated time. Not full browser or PWA installation tests; not a guarantee for every Chinese ISP or future availability."
+}

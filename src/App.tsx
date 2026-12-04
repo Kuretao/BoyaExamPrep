@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, lazy, Suspense } from 'react';
 import { LayoutDashboard, BookOpen, Layers, MessagesSquare, NotebookPen, ClipboardCheck, GraduationCap, AudioLines, PenTool, Zap, Settings, Moon, Sun, Menu, X, WifiOff, CheckCircle2, ChevronDown, PanelLeftClose } from 'lucide-react';
 import { useStore } from './lib/store';
 import { Dashboard } from './pages/Dashboard';
@@ -6,9 +6,11 @@ import { Dictionary } from './pages/Dictionary';
 import { Flashcards } from './pages/Flashcards';
 import { Grammar } from './pages/Grammar';
 import { Conversations } from './pages/Conversations';
-import { Assessment } from './pages/Assessment';
-import { Pronunciation, Writing } from './pages/Practice';
-import { Sprint, SettingsPage } from './pages/Settings';
+const Assessment=lazy(()=>import('./pages/Assessment').then(module=>({default:module.Assessment})));
+const Pronunciation=lazy(()=>import('./pages/Practice').then(module=>({default:module.Pronunciation})));
+const Writing=lazy(()=>import('./pages/Practice').then(module=>({default:module.Writing})));
+const Sprint=lazy(()=>import('./pages/Settings').then(module=>({default:module.Sprint})));
+const SettingsPage=lazy(()=>import('./pages/Settings').then(module=>({default:module.SettingsPage})));
 const navigation=[
  {group:'МОЁ ОБУЧЕНИЕ',items:[['dashboard','Обзор',LayoutDashboard],['dictionary','Словарь',BookOpen],['cards','Карточки',Layers],['grammar','Грамматика',NotebookPen],['chat','Живые диалоги',MessagesSquare]]},
  {group:'ПРАКТИКА И ПРОВЕРКА',items:[['tests','Контрольные',ClipboardCheck],['exam','Пробный экзамен',GraduationCap],['tones','Тоны и произношение',AudioLines],['writing','Иероглифы',PenTool]]},
@@ -29,7 +31,7 @@ export default function App(){
  </aside>
  <div className="main-shell"><header className="topbar"><div className="topbar-left"><button className="icon-btn mobile-menu" aria-label="Открыть меню" onClick={()=>setMenu(true)}><Menu/></button><PanelLeftClose className="desktop-panel" size={18}/><span className="breadcrumb">Моё обучение <span>/</span> <strong>{title}</strong></span></div><div className="top-actions"><span className="offline-status">{!online?<WifiOff size={15}/>:<CheckCircle2 size={15}/>}<span>{!online?'Офлайн':cached?'Доступно офлайн':'Локальное приложение'}</span></span><button className="icon-btn" aria-label="Переключить тему" onClick={()=>setState(s=>({...s,settings:{...s.settings,theme:s.settings.theme==='light'?'dark':'light'}}))}>{state.settings.theme==='light'?<Moon size={18}/>:<Sun size={18}/>}</button></div></header>
  {saveError&&<div role="alert" className="save-error">{saveError}</div>}
- <main id="main" tabIndex={-1} key={page}>
+ <main id="main" tabIndex={-1} key={page}><Suspense fallback={<div className="panel" role="status">Загружаем раздел…</div>}>
  {page==='dashboard'&&<Dashboard go={go}/>}{page==='dictionary'&&<Dictionary go={go}/>}{page==='cards'&&<Flashcards/>}{page==='grammar'&&<Grammar/>}{page==='chat'&&<Conversations/>}{(page==='tests'||page==='exam')&&<Assessment exam={page==='exam'}/>}{page==='tones'&&<Pronunciation/>}{page==='writing'&&<Writing/>}{page==='sprint'&&<Sprint go={go}/>}{page==='settings'&&<SettingsPage/>}
- </main><footer className="app-footer"><span>Boya Exam Prep</span><span>一点一滴，每天进步。 <span className="footer-translation">Шаг за шагом, каждый день.</span></span></footer></div></div>;
+ </Suspense></main><footer className="app-footer"><span>Boya Exam Prep</span><span>一点一滴，每天进步。 <span className="footer-translation">Шаг за шагом, каждый день.</span></span></footer></div></div>;
 }
