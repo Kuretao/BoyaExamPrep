@@ -9,7 +9,9 @@ import { Conversations } from './pages/Conversations';
 import {LanguagePicker,useI18n} from './i18n/provider';
 import {ConsentBanner} from './components/Privacy';
 import {track} from './lib/analytics';
+import {FeedbackLink} from './pages/Feedback';
 import {activeCourse} from './config/courses';
+const Feedback=lazy(()=>import('./pages/Feedback').then(m=>({default:m.Feedback})));
 const Support=lazy(()=>import('./pages/Support').then(m=>({default:m.Support})));
 const PrivacyPage=lazy(()=>import('./pages/Privacy').then(m=>({default:m.PrivacyPage})));
 const SharedPage=lazy(()=>import('./pages/Shared').then(m=>({default:m.SharedPage})));
@@ -24,7 +26,7 @@ const navigation=[
  {group:'ФИНИШНАЯ ПРЯМАЯ',items:[['sprint','Exam Sprint',Zap]]},
 ] as const;
 export type Navigate=(page:string)=>void;
-const validPages=['dashboard','dictionary','cards','grammar','chat','tests','exam','tones','writing','sprint','settings','support','privacy','shared'];
+const validPages=['dashboard','dictionary','cards','grammar','chat','tests','exam','tones','writing','sprint','settings','support','privacy','shared','feedback'];
 export default function App(){
  const {locale}=useI18n();const lastLanguage=useRef(locale);const[routeHash,setRouteHash]=useState(location.hash);
  const {state,setState,saveError}=useStore();const [page,setPage]=useState(()=>{const hash=location.hash.slice(1).split('?')[0];return validPages.includes(hash)?hash:'dashboard';});const [menu,setMenu]=useState(false);const [online,setOnline]=useState(navigator.onLine);const [cached,setCached]=useState(false);
@@ -32,7 +34,7 @@ export default function App(){
  useEffect(()=>{const hash=()=>{setRouteHash(location.hash);const p=location.hash.slice(1).split('?')[0];if(validPages.includes(p)){setPage(p);setMenu(false);}};const net=()=>setOnline(navigator.onLine);const cache=()=>setCached(true);window.addEventListener('hashchange',hash);window.addEventListener('online',net);window.addEventListener('offline',net);window.addEventListener('boya-offline-ready',cache);if('serviceWorker'in navigator)navigator.serviceWorker.ready.then(()=>setCached(true));return()=>{window.removeEventListener('hashchange',hash);window.removeEventListener('online',net);window.removeEventListener('offline',net);window.removeEventListener('boya-offline-ready',cache);};},[]);
  useEffect(()=>{void track('page_view',page);if(page==='support')void track('support_open',page);},[page,locale]);
  useEffect(()=>{if(lastLanguage.current!==locale){void track('language_changed',page);lastLanguage.current=locale;}},[locale]);
- const title=navigation.flatMap(g=>[...g.items]).find(i=>i[0]===page)?.[1]??({support:'Поддержать разработчика',privacy:'Конфиденциальность',shared:'Общая практика'}[page]||'Настройки');
+ const title=navigation.flatMap(g=>[...g.items]).find(i=>i[0]===page)?.[1]??({feedback:'Feedback',support:'Поддержать разработчика',privacy:'Конфиденциальность',shared:'Общая практика'}[page]||'Настройки');
  return <div className="app-shell"><a className="skip" href="#main">К содержимому</a>{menu&&<div className="nav-overlay" onClick={()=>setMenu(false)}/>}
  <aside className={`sidebar ${menu?'open':''}`} aria-label="Основная навигация"><button className="brand" onClick={()=>go('dashboard')}><img className="brand-logo" src={`${import.meta.env.BASE_URL}favicon.svg`} alt=""/><span>HanziSprint<span className="brand-sub">A LITTLE, EVERY DAY</span></span></button><button className="mobile-close icon-btn" aria-label="Закрыть меню" onClick={()=>setMenu(false)}><X/></button>
  <button className="course-switch" onClick={()=>go('settings')}><span className="course-icon"><BookOpen size={18}/></span><span><strong>{activeCourse.title}</strong><small>Авторский курс · A0–A1</small></span><ChevronDown size={15}/></button>
@@ -42,6 +44,6 @@ export default function App(){
  <div className="main-shell"><header className="topbar"><div className="topbar-left"><button className="icon-btn mobile-menu" aria-label="Открыть меню" onClick={()=>setMenu(true)}><Menu/></button><PanelLeftClose className="desktop-panel" size={18}/><span className="breadcrumb">Моё обучение <span>/</span> <strong>{title}</strong></span></div><div className="top-actions"><LanguagePicker/><span className="offline-status">{!online?<WifiOff size={15}/>:<CheckCircle2 size={15}/>}<span>{!online?'Офлайн':cached?'Доступно офлайн':'Локальное приложение'}</span></span><button className="icon-btn" aria-label="Переключить тему" onClick={()=>setState(s=>({...s,settings:{...s.settings,theme:s.settings.theme==='light'?'dark':'light'}}))}>{state.settings.theme==='light'?<Moon size={18}/>:<Sun size={18}/>}</button></div></header>
  {saveError&&<div role="alert" className="save-error">{saveError}</div>}
  <ConsentBanner/><main id="main" tabIndex={-1} key={`${page}:${routeHash}`}><Suspense fallback={<div className="panel" role="status">Загружаем раздел…</div>}>
- {page==='dashboard'&&<Dashboard go={go}/>}{page==='dictionary'&&<Dictionary go={go}/>}{page==='cards'&&<Flashcards/>}{page==='grammar'&&<Grammar/>}{page==='chat'&&<Conversations/>}{(page==='tests'||page==='exam')&&<Assessment exam={page==='exam'}/>}{page==='tones'&&<Pronunciation/>}{page==='writing'&&<Writing/>}{page==='sprint'&&<Sprint go={go}/>}{page==='settings'&&<SettingsPage/>}{page==='support'&&<Support/>}{page==='privacy'&&<PrivacyPage/>}{page==='shared'&&<SharedPage/>}
- </Suspense></main><footer className="app-footer"><span>HanziSprint · <a href="#privacy">Конфиденциальность</a></span><span>一点一滴，每天进步。 <span className="footer-translation">Шаг за шагом, каждый день.</span></span></footer></div></div>;
+ {page==='dashboard'&&<Dashboard go={go}/>}{page==='dictionary'&&<Dictionary go={go}/>}{page==='cards'&&<Flashcards/>}{page==='grammar'&&<Grammar/>}{page==='chat'&&<Conversations/>}{(page==='tests'||page==='exam')&&<Assessment exam={page==='exam'}/>}{page==='tones'&&<Pronunciation/>}{page==='writing'&&<Writing/>}{page==='sprint'&&<Sprint go={go}/>}{page==='settings'&&<SettingsPage/>}{page==='support'&&<Support/>}{page==='privacy'&&<PrivacyPage/>}{page==='shared'&&<SharedPage/>}{page==='feedback'&&<Feedback/>}
+ </Suspense></main><footer className="app-footer"><span>HanziSprint · <FeedbackLink/> · <a href="#privacy">Конфиденциальность</a></span><span>一点一滴，每天进步。 <span className="footer-translation">Шаг за шагом, каждый день.</span></span></footer></div></div>;
 }
