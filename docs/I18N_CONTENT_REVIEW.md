@@ -67,6 +67,14 @@ than relying on a future model to reproduce them.
   prompts and seven shared exercise templates per language. These full later
   lexical and grammar edits take precedence over the earlier samples.
 
+A final interface pass rewrote all 589 canonical Korean and Thai UI strings
+from the edited English interface, preserving the 60 existing core overrides
+for each language. This covers navigation, exercise instructions, voices,
+privacy, voluntary support, import/export and error messages. Four additional
+pre-existing UI keys per language were retained, so those runtime override
+files contain 593 keys. Source Chinese spans, tone-marked pinyin, numbered
+placeholders and the preserved core values were checked after this pass.
+
 These are machine-assisted translations reviewed by coding agents, **not an
 independent human teacher or professional translation service**. Coverage and
 preserved placeholders do not prove semantic accuracy. Remaining native-speaker

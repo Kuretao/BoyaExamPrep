@@ -9,7 +9,8 @@ const tokens=text=>[...text.matchAll(/\{\d+\}/g)].map(x=>x[0]).sort().join('|');
 for(const lang of ['en','zh','ko','vi','th','es']){
  const learning=json(`src/i18n/content/${lang}.json`);
  const overrides=json(`src/i18n/ui/${lang}.json`);
- const display={...(existsSync(`src/i18n/generated-ui/${lang}.json`)?json(`src/i18n/generated-ui/${lang}.json`):{}),...overrides};
+ const display=overrides;
+ for(const extra of ['Язык','Перевод на русский','Перевод на китайский','дн.'])check(typeof overrides[extra]==='string'&&!/[а-яё]/i.test(overrides[extra]),`${lang}: missing auxiliary interface label ${extra}`);
  for(const [keys,catalog,kind] of [[content,learning,'learning'],[ui,display,'interface']]){
   for(const key of keys){const value=catalog[key];
    if(typeof value!=='string'||!value.trim()){failures.push(`${lang}/${kind}: missing ${key}`);continue;}
@@ -23,7 +24,7 @@ for(const lang of ['en','zh','ko','vi','th','es']){
 }
 const reviewed=json('scripts/i18n-content-overrides.json');
 for(const path of ['src/i18n/review-corrections.json','src/i18n/review-extra-corrections.json'])if(existsSync(path))for(const [lang,values] of Object.entries(json(path)))reviewed[lang]={...reviewed[lang],...values};
-for(const [lang,paths] of Object.entries({ko:['src/i18n/review-vocabulary-ko.json'],vi:['src/i18n/review-vocabulary-vi.json'],th:['scripts/i18n-content-glosses.th.json','scripts/i18n-content-grammar.th.json']}))for(const path of paths)reviewed[lang]={...reviewed[lang],...json(path)};
+for(const [lang,paths] of Object.entries({es:['src/i18n/review-grammar-es.json'],ko:['src/i18n/review-vocabulary-ko.json'],vi:['src/i18n/review-vocabulary-vi.json'],th:['scripts/i18n-content-glosses.th.json','scripts/i18n-content-grammar.th.json']}))for(const path of paths)reviewed[lang]={...reviewed[lang],...json(path)};
 for(const [lang,corrections] of Object.entries(reviewed)){const actual=json(`src/i18n/content/${lang}.json`);for(const [key,value] of Object.entries(corrections))if(content.includes(key))check(actual[key]===value,`${lang}: unapplied final reviewed correction: ${key}`);}
 const site=json('marketing/site-content.json');
 check(Object.keys(site.landing).length===7,'Expected 7 localized landing pages');

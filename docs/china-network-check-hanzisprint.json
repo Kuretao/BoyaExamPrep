@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-05T03:21:49.531Z",
+  "measurementId": "2UrtA4VinckHizRBI00021cwD",
+  "apiUrl": "https://api.globalping.io/v1/measurements/2UrtA4VinckHizRBI00021cwD",
+  "url": "https://kuretao.github.io/BoyaExamPrep/",
+  "release": "6ae211aa2db4f49d56100f4afb2aac6edfeac4b1",
+  "status": "finished",
+  "probes": [
+    {
+      "country": "CN",
+      "city": "Chengdu",
+      "asn": 9808,
+      "network": "China Mobile Communications Group",
+      "status": "finished",
+      "httpStatus": 200,
+      "hasHanziSprintHtml": true,
+      "tlsAuthorized": true,
+      "tlsProtocol": "TLSv1.3",
+      "totalMs": 1076
+    },
+    {
+      "country": "CN",
+      "city": "Shanghai",
+      "asn": 4837,
+      "network": "CHINA UNICOM China169 Backbone",
+      "status": "finished",
+      "httpStatus": 200,
+      "hasHanziSprintHtml": true,
+      "tlsAuthorized": true,
+      "tlsProtocol": "TLSv1.3",
+      "totalMs": 881
+    },
+    {
+      "country": "CN",
+      "city": "Guangzhou",
+      "asn": 4134,
+      "network": "Chinanet Backbone",
+      "status": "finished",
+      "httpStatus": 200,
+      "hasHanziSprintHtml": true,
+      "tlsAuthorized": true,
+      "tlsProtocol": "TLSv1.3",
+      "totalMs": 344
+    }
+  ],
+  "limits": [
+    "HTTP/TLS probes, not full interactive browser tests",
+    "A point-in-time result for three participating networks, not all mainland China networks",
+    "No assertion about future VPN-free availability"
+  ]
+}

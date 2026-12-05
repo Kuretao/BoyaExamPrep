@@ -19,6 +19,7 @@ def load_review_maps(root=Path('.')):
                     corrections.setdefault(locale, {}).update(values)
     # The final full lexical/grammar edits supersede earlier sampled reviews.
     for locale, relatives in {
+        'es': ['src/i18n/review-grammar-es.json'],
         'ko': ['src/i18n/review-vocabulary-ko.json'],
         'vi': ['src/i18n/review-vocabulary-vi.json'],
         'th': ['scripts/i18n-content-glosses.th.json',

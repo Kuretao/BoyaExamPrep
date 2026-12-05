@@ -5,7 +5,7 @@
   "interfaceKeysPerLocale": 589,
   "sourceInventorySha256": "a6e925bfba5eadb0549a1032fee7cb6c09610b9f0750bdd0ca6a891a4ab0f3a1",
   "interfaceInventorySha256": "b10cca0992d39c9271b78def444d9c587a74923878ae0fbaf588a7ff3f57e825",
-  "reviewLevel": "Machine-assisted drafts with documented full lexical/core-grammar and sampled contextual revision by coding agents; no independent human or native-teacher review.",
+  "reviewLevel": "All 589 UI strings per locale reviewed by coding agents; full lexical/core-grammar and sampled contextual educational revisions documented separately; no independent human or native-teacher review.",
   "checks": {
     "exactSourceCoverage": true,
     "nonemptyValues": true,
@@ -29,7 +29,9 @@
       "draftModel": "translate-ru_en-1_9",
       "draftModelSha256": "026d5f34266b4235c13fc29c665f151b88d0c1b02b0be7f87734fe9c511e20bc",
       "lexicalEntriesReviewed": 434,
-      "distinctLexicalGlosses": 433
+      "distinctLexicalGlosses": 433,
+      "canonicalInterfaceKeysRewritten": 589,
+      "runtimeInterfaceKeysIncludingExistingExtras": 593
     },
     "zh": {
       "contentKeys": 2119,
@@ -38,7 +40,9 @@
       "draftModelSha256": "1a039114d9456b6528fabb65b455b6f156319634a0f984b1f6018f7737d67598",
       "lexicalEntriesReviewed": 434,
       "distinctLexicalGlosses": 433,
-      "lexicalReviewMethod": "Original-headword baseline for every word; curated monolingual definitions for reviewed function words and sampled senses."
+      "lexicalReviewMethod": "Original-headword baseline for every word; curated monolingual definitions for reviewed function words and sampled senses.",
+      "canonicalInterfaceKeysRewritten": 589,
+      "runtimeInterfaceKeysIncludingExistingExtras": 593
     },
     "ko": {
       "contentKeys": 2119,
@@ -47,7 +51,10 @@
       "draftModelSha256": "3ad29824a57f3842b165c87513bc8723deb1486f91dbb154137be6dc2fa0a777",
       "lexicalEntriesReviewed": 434,
       "distinctLexicalGlosses": 433,
-      "finalFullReviewKeys": 622
+      "finalFullReviewKeys": 622,
+      "canonicalInterfaceKeysRewritten": 589,
+      "runtimeInterfaceKeysIncludingExistingExtras": 593,
+      "existingCoreInterfaceOverridesPreserved": 60
     },
     "vi": {
       "contentKeys": 2119,
@@ -56,7 +63,9 @@
       "draftModelSha256": "32e13c96db538f77fc7773596de75b1b4ca5e3f933a26c2cf67311f4c16ff9c8",
       "lexicalEntriesReviewed": 434,
       "distinctLexicalGlosses": 433,
-      "finalFullReviewKeys": 622
+      "finalFullReviewKeys": 622,
+      "canonicalInterfaceKeysRewritten": 589,
+      "runtimeInterfaceKeysIncludingExistingExtras": 593
     },
     "th": {
       "contentKeys": 2119,
@@ -65,7 +74,10 @@
       "draftModelSha256": "5c46a0c60cf4e7d41ca632201b9cb4233f5b17555bdfffa6e82f7adfb3b73991",
       "lexicalEntriesReviewed": 434,
       "distinctLexicalGlosses": 433,
-      "finalFullReviewKeys": 622
+      "finalFullReviewKeys": 622,
+      "canonicalInterfaceKeysRewritten": 589,
+      "runtimeInterfaceKeysIncludingExistingExtras": 593,
+      "existingCoreInterfaceOverridesPreserved": 60
     },
     "es": {
       "contentKeys": 2119,
@@ -73,7 +85,10 @@
       "draftModel": "en_es",
       "draftModelSha256": "d5771f823c9dd7eedcf9367c116aede65613a194f761a81826351e2bccb194c4",
       "lexicalEntriesReviewed": 434,
-      "distinctLexicalGlosses": 433
+      "distinctLexicalGlosses": 433,
+      "canonicalInterfaceKeysRewritten": 589,
+      "runtimeInterfaceKeysIncludingExistingExtras": 593,
+      "finalGrammarReviewKeys": 189
     }
   },
   "limitations": [

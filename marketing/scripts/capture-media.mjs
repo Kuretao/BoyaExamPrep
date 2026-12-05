@@ -18,6 +18,7 @@ try{
  // Localized screenshots use genuine locale switching in separate clean profiles.
  for(const locale of ['en','zh']){
   const localized=await browser.newContext({viewport:{width:390,height:844},locale:locale==='zh'?'zh-CN':'en-US',reducedMotion:'reduce'});
+  await localized.addInitScript(()=>localStorage.setItem('hanzisprint-analytics-consent','declined'));
   const lp=await localized.newPage();await lp.goto(`${base.replace(/\/$/,'')}/#${locale==='zh'?'grammar':'cards'}`,{waitUntil:'networkidle'});
   await lp.locator('main h1').waitFor();await lp.screenshot({path:`${out}/screenshots/${locale==='zh'?'grammar':'cards'}-${locale}-mobile.png`});
   await localized.close();

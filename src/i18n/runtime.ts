@@ -4,7 +4,7 @@ export type Locale=typeof locales[number];
 export const localeNames:Record<Locale,string>={ru:'Русский',en:'English',zh:'中文',ko:'한국어',vi:'Tiếng Việt',th:'ไทย',es:'Español'};
 export const languageTags:Record<Locale,string>={ru:'ru',en:'en',zh:'zh-CN',ko:'ko',vi:'vi',th:'th',es:'es'};
 type Catalog=Record<string,string>;
-const modules=import.meta.glob< {default:Catalog}>(['./{content,generated-ui,ui}/*.json','!./generated-ui/en.json','!./content/source.json']);
+const modules=import.meta.glob< {default:Catalog}>(['./{content,ui}/*.json','!./content/source.json']);
 const loaded=new Map<Locale,Catalog>([['ru',{}]]);
 let active:Locale='ru';
 let patterns:{expression:RegExp;target:string}[]=[];
@@ -13,7 +13,7 @@ let trie:Trie={next:new Map()};
 const escape=(x:string)=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 export function getLocale(){return active;}
 export function isLocale(value:unknown):value is Locale{return locales.includes(value as Locale);}
-export async function prepareLocale(locale:Locale){if(!loaded.has(locale)){let catalog:Catalog={};for(const folder of ['content','generated-ui','ui']){const loader=modules[`./${folder}/${locale}.json`];if(loader)catalog={...catalog,...(await loader()).default};}loaded.set(locale,catalog);}}
+export async function prepareLocale(locale:Locale){if(!loaded.has(locale)){let catalog:Catalog={};for(const folder of ['content','ui']){const loader=modules[`./${folder}/${locale}.json`];if(loader)catalog={...catalog,...(await loader()).default};}loaded.set(locale,catalog);}}
 export async function loadLocale(locale:Locale){
  await prepareLocale(locale);
  active=locale;patterns=[];trie={next:new Map()};

@@ -1,0 +1,192 @@
+{
+  "checkedAt": "2026-12-05T03:21:56.890Z",
+  "url": "https://kuretao.github.io/BoyaExamPrep/",
+  "mocked": false,
+  "requestsBeforeConsent": 0,
+  "requestsAfterRevocation": 0,
+  "events": [
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "ru",
+        "screen": "400x800",
+        "url": "/app/settings/ru",
+        "title": "HanziSprint / settings",
+        "referrer": "",
+        "data": {
+          "section": "settings",
+          "language": "ru",
+          "source": "direct",
+          "visit": "new"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "ru",
+        "screen": "400x800",
+        "url": "/app/support/ru",
+        "title": "HanziSprint / support",
+        "referrer": "",
+        "name": "support_open",
+        "data": {
+          "section": "support",
+          "language": "ru",
+          "source": "direct"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "ru",
+        "screen": "400x800",
+        "url": "/app/support/ru",
+        "title": "HanziSprint / support",
+        "referrer": "",
+        "data": {
+          "section": "support",
+          "language": "ru",
+          "source": "direct",
+          "visit": "new"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "ru",
+        "screen": "400x800",
+        "url": "/app/tests/ru",
+        "title": "HanziSprint / tests",
+        "referrer": "",
+        "data": {
+          "section": "tests",
+          "language": "ru",
+          "source": "direct",
+          "visit": "new"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "ru",
+        "screen": "400x800",
+        "url": "/app/tests/ru",
+        "title": "HanziSprint / tests",
+        "referrer": "",
+        "name": "exam_completed",
+        "data": {
+          "section": "tests",
+          "language": "ru",
+          "source": "direct",
+          "mode": "test"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "en",
+        "screen": "400x800",
+        "url": "/app/tests/en",
+        "title": "HanziSprint / tests",
+        "referrer": "",
+        "data": {
+          "section": "tests",
+          "language": "en",
+          "source": "direct",
+          "visit": "new"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "en",
+        "screen": "400x800",
+        "url": "/app/tests/en",
+        "title": "HanziSprint / tests",
+        "referrer": "",
+        "name": "language_changed",
+        "data": {
+          "section": "tests",
+          "language": "en",
+          "source": "direct"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "en",
+        "screen": "400x800",
+        "url": "/landing/en",
+        "title": "HanziSprint / landing",
+        "referrer": "",
+        "data": {
+          "section": "landing",
+          "language": "en",
+          "source": "direct",
+          "visit": "new"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "payload": {
+        "website": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+        "hostname": "kuretao.github.io",
+        "language": "en",
+        "screen": "400x800",
+        "url": "/app/settings/en",
+        "title": "HanziSprint / settings",
+        "referrer": "",
+        "data": {
+          "section": "settings",
+          "language": "en",
+          "source": "direct",
+          "visit": "new"
+        }
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "dashboardConfirmation": {
+    "checkedAt": "2026-12-05T03:24:47.128Z",
+    "method": "Read the existing signed-in owner browser dashboard",
+    "visitors": 1,
+    "visits": 1,
+    "customEvents": 3,
+    "counts": {
+      "support_open": 1,
+      "exam_completed": 1,
+      "language_changed": 1
+    },
+    "note": "Explicitly consented QA traffic, not organic visitors. No account identifiers or session tokens copied."
+  },
+  "limits": [
+    "This is an explicitly consented QA visit, not organic traffic",
+    "No payment_outbound event because real payments remain disabled"
+  ],
+  "release": "6ae211aa2db4f49d56100f4afb2aac6edfeac4b1",
+  "browser": "Headed desktop Google Chrome, fresh test profile"
+}

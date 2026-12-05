@@ -73,6 +73,14 @@ Examples of removed defects include “subject” translated as 제목 (title), 
 
 Validation confirmed all 622 source keys exist in the English catalog, all vocabulary and grammar fields listed above are covered, all Chinese fragments from the source keys remain present, pinyin tokens with tone marks are preserved, and no Cyrillic remains in these Korean values. The full Korean map takes precedence over the earlier sample corrections when catalogs are assembled. After integration, all 622 overrides were verified against the generated 2,119-key Korean catalog; the full catalog had zero missing source-key Chinese fragments, zero Cyrillic and zero `▁` artifacts. This expanded pass does **not** claim a complete rewrite of Korean example translations, dialogue turns or the 114 grammar exercises.
 
+## Full Chinese interface pass
+
+The final UI review covered all **589 extracted interface strings** using the original Russian and manually edited English catalog. `src/i18n/ui/zh.json` now supplies **593 reviewed entries**: the complete 589-key interface plus four existing auxiliary keys. All 60 previously correct manual entries were retained. The generated catalog and extraction source were not changed.
+
+This pass corrected grammar/lesson terminology, stroke and tone terminology, progress and assessment messages, settings, import errors, sharing, support and privacy text. It replaced such false friends as “Chinese group” for Chinese sentence structure, “lessons learned” for a lesson topic, “quick citation” for a quick reference, “stroke” rendered as a medical condition, and “free speech” rendered as freedom of expression. Privacy text preserves consent gating, device-local learning data, approximate visitor counts, lack of automatic pronunciation assessment, disabled payments, and the distinction between payment-link clicks and confirmed donations. Product and provider names, CSV/JSON field identifiers, Chinese examples, pinyin and dynamic placeholders remain intact.
+
+Validation found complete coverage of both the English UI and generated Chinese UI key sets, preserved placeholders/Chinese fragments/pinyin, and no Cyrillic or model-token artifacts. This is an AI editorial pass; it is not native-speaker certification.
+
 ## Limits and release wording
 
 - This is a deterministic sample plus full grammar/metadata review, not an exhaustive editorial review of every educational string. The 114 grammar exercise prompts were curated by the translation author; this independent pass did not reread every one of them.

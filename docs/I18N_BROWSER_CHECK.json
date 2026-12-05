@@ -1,8 +1,9 @@
 {
-  "checkedAt": "2026-12-05T02:54:20.204Z",
+  "checkedAt": "2026-12-05T03:25:54.285Z",
   "locales": 6,
   "routesPerLocale": 13,
+  "checks": 78,
   "viewport": "390x844",
   "failures": [],
-  "limitations": "Initial state of each route in Chromium; does not prove semantic quality or every dialogue branch."
+  "limitations": "Initial state of each route in Chromium; ignores the intentional Russian language autonym in the language selector; does not prove semantic quality or every dialogue branch."
 }
