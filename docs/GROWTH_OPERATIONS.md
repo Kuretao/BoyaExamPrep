@@ -10,7 +10,7 @@ Triage: acknowledge a valid report, reproduce against the material ID, check the
 
 ## Campaign attribution
 
-Links use `utm_campaign=first1000`, `utm_medium=community|video|partner`, a fixed source from `public/campaign-attribution.js`, and `utm_content=c001…c150|v01…v15`. Only these public codes are accepted. Unknown sources, campaigns, content codes, arbitrary URL parameters and fragments are never forwarded to Umami. No campaign visitor ID is generated.
+Links use `utm_campaign=first1000`, `utm_medium=community|video|partner`, a fixed source from `public/campaign-attribution.js`, and `utm_content=c001…c150|v01…v15`. Code `c150` is reserved for technical QA and must be excluded from acquisition reports. Only these public codes are accepted. Unknown sources, campaigns, content codes, arbitrary URL parameters and fragments are never forwarded to Umami. No campaign visitor ID is generated.
 
 Before consent there is no attribution storage or analytics request. Valid nonpersonal campaign codes are carried on internal landing links. After consent they are kept in sessionStorage with a 30-minute inactivity expiry and included as `campaign`, `campaign_source`, `campaign_medium`, `campaign_content` event properties. Revoking consent clears this storage. DNT/GPC still prevents tracking. The same consent gate applies to landing and app pages.
 
