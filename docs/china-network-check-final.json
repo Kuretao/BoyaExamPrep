@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-05T03:30:48.144Z",
+  "measurementId": "2H7VRwxAl4R6gu2Xb00021cwM",
+  "apiUrl": "https://api.globalping.io/v1/measurements/2H7VRwxAl4R6gu2Xb00021cwM",
+  "url": "https://kuretao.github.io/BoyaExamPrep/",
+  "release": "9485d8a3c32ac385e6f4ff49228d4fc1362fc5be",
+  "status": "finished",
+  "requestedNodes": 3,
+  "returnedNodes": 2,
+  "probes": [
+    {
+      "country": "CN",
+      "city": "Chengdu",
+      "asn": 9808,
+      "network": "China Mobile Communications Group",
+      "status": "finished",
+      "httpStatus": 200,
+      "hasHanziSprintHtml": true,
+      "asset": "assets/index-DNaEn1_W.js",
+      "tlsAuthorized": true,
+      "tlsProtocol": "TLSv1.3",
+      "totalMs": 989
+    },
+    {
+      "country": "CN",
+      "city": "Shanghai",
+      "asn": 4837,
+      "network": "CHINA UNICOM China169 Backbone",
+      "status": "finished",
+      "httpStatus": 200,
+      "hasHanziSprintHtml": true,
+      "asset": "assets/index-DNaEn1_W.js",
+      "tlsAuthorized": true,
+      "tlsProtocol": "TLSv1.3",
+      "totalMs": 633
+    }
+  ],
+  "limits": [
+    "Only two of the three requested network probes were available in the final run; the earlier candidate was checked from all three",
+    "HTTP/TLS checks, not complete interactive browsers",
+    "Does not guarantee all networks or future VPN-free access"
+  ],
+  "probeCorrection": "An intermediate check put a query in the API path field and received 404; repeated here with the exact supported application path."
+}

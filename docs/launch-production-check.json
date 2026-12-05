@@ -1,0 +1,85 @@
+{
+  "offlineSpeech": {
+    "state": "ended",
+    "lang": "zh-CN",
+    "voice": "Mei-Jia",
+    "voiceLang": "zh-TW",
+    "local": true
+  },
+  "offlineReload": {
+    "heading": "Ваш темп. Ваш план.",
+    "networkControl": {
+      "blocked": true,
+      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://kuretao.github.io/?hanzisprint-offline-control=1"
+    },
+    "navigatorReportedOffline": false,
+    "interpretation": "The persistent Chrome profile kept navigator.onLine=true during emulation. An uncached request outside the PWA scope failed with ERR_INTERNET_DISCONNECTED; cached app reload and local speech completed under the same network block."
+  },
+  "checkedAt": "2026-12-05T03:37:41.691Z",
+  "url": "https://kuretao.github.io/BoyaExamPrep/",
+  "httpStatus": 200,
+  "finalUrl": "https://kuretao.github.io/BoyaExamPrep/",
+  "title": "HanziSprint — Free Chinese Practice",
+  "manifest": {
+    "url": "https://kuretao.github.io/BoyaExamPrep/manifest.webmanifest",
+    "start_url": "/BoyaExamPrep/",
+    "scope": "/BoyaExamPrep/",
+    "display": "standalone",
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "errors": []
+  },
+  "installability": {
+    "installabilityErrors": []
+  },
+  "runtime": {
+    "secureContext": true,
+    "serviceWorker": "https://kuretao.github.io/BoyaExamPrep/sw.js",
+    "caches": [
+      {
+        "name": "workbox-precache-v2-https://kuretao.github.io/BoyaExamPrep/",
+        "entries": 54
+      }
+    ],
+    "navigationMs": 1485,
+    "mobileOverflow": false
+  },
+  "speech": {
+    "state": "ended",
+    "lang": "zh-CN",
+    "voice": "Mei-Jia",
+    "voiceLang": "zh-TW",
+    "local": true,
+    "availableMandarinVoices": 2,
+    "notice": []
+  },
+  "requestOrigins": [
+    "https://kuretao.github.io"
+  ],
+  "consoleErrors": [],
+  "limits": [
+    "No physical iPhone or Android install performed",
+    "No acoustic assessment of speech",
+    "Network exit location must be verified separately; this probe cannot establish mainland China reachability"
+  ],
+  "release": "9485d8a3c32ac385e6f4ff49228d4fc1362fc5be",
+  "asset": "assets/index-DNaEn1_W.js",
+  "workflow": {
+    "url": "https://github.com/Kuretao/BoyaExamPrep/actions/runs/47473229023",
+    "conclusion": "success",
+    "unitTests": 46,
+    "productionBrowserTests": 52
+  }
+}
