@@ -5,15 +5,19 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "node scripts/bundle-hanzi.mjs && tsc -b && vite build",
+    "build": "node scripts/build-public.mjs && node scripts/bundle-hanzi.mjs && tsc -b && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "validate:content": "tsx scripts/validate-content.ts",
-    "check": "npm run validate:content && npm test && npm run build",
+    "check": "npm run validate:content && npm run validate:launch && npm test && npm run build",
     "phone": "node scripts/phone-server.mjs",
     "audit:pinyin": "tsx scripts/audit-pinyin.ts",
-    "check:publish": "node scripts/check-publish.mjs"
+    "check:publish": "node scripts/check-publish.mjs",
+    "i18n:extract": "node scripts/extract-ui.mjs",
+    "brand:build": "node scripts/brand-assets.mjs",
+    "support:configure": "node scripts/configure-support.mjs",
+    "validate:launch": "node scripts/validate-launch.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

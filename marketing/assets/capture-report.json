@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-05T02:35:21.214Z",
+  "source": "http://localhost:4173/",
+  "screenshots": [
+    "dashboard",
+    "cards",
+    "grammar",
+    "chat",
+    "exam",
+    "writing",
+    "tones",
+    "settings",
+    "support"
+  ],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "bannerSize": {
+    "width": 1080,
+    "height": 1920
+  },
+  "personalData": false,
+  "sourceSessions": "Fresh local demonstration sessions",
+  "consoleErrors": [],
+  "limits": [
+    "Desktop Chromium with mobile viewport",
+    "Banners use matching RU/EN/ZH interface screenshots and localized ad copy",
+    "No endorsements or user performance claims"
+  ]
+}

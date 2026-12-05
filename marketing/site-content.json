@@ -1,0 +1,440 @@
+{
+  "landing": {
+    "ru": {
+      "title": "HanziSprint — бесплатная практика китайского каждый день",
+      "description": "Повторяйте китайские слова, разбирайте грамматику, тренируйте иероглифы и проходите пробные экзамены. Бесплатно, без регистрации, с сохранением прогресса на устройстве.",
+      "eyebrow": "Китайский понемногу, каждый день",
+      "headline": "От первого слова к уверенному ответу",
+      "subhead": "Карточки, диалоги, иероглифы и самостоятельные проверки в одном спокойном учебном пространстве. Выберите небольшую задачу и начните практику.",
+      "cta": "Начать бесплатно",
+      "secondaryCta": "Посмотреть карточки",
+      "features": [
+        {"title": "Слова в контексте", "body": "Смотрите иероглифы, пиньинь и значение. Проверяйте себя до открытия ответа и возвращайтесь к трудным словам."},
+        {"title": "Понятная грамматика", "body": "Разбирайте конструкции на примерах и сразу применяйте их в небольших упражнениях."},
+        {"title": "Диалоги с выбором", "body": "Практикуйте повседневные ситуации и замечайте, как меняется разговор после вашего ответа."},
+        {"title": "Порядок черт", "body": "Следите за написанием иероглифа, затем пробуйте повторить его самостоятельно."},
+        {"title": "Тоны и слушание", "body": "Слушайте фразы через китайский голос устройства. Его наличие и качество зависят от вашей системы."},
+        {"title": "Пробные экзамены", "body": "Проверяйте изученное, разбирайте ошибки и планируйте следующее повторение без платных ограничений."}
+      ],
+      "howTitle": "Одна небольшая учебная сессия",
+      "steps": ["Выберите несколько слов или одну грамматическую конструкцию.", "Ответьте самостоятельно, затем проверьте и разберите ошибку.", "Вернитесь к трудным заданиям в следующий раз — прогресс сохранится на устройстве."],
+      "faq": [
+        {"q": "Нужна ли регистрация или оплата?", "a": "Нет. Учебные функции бесплатны, аккаунт не нужен. Здесь нет рекламы, подписок или платного доступа к заданиям."},
+        {"q": "Можно ли заниматься без интернета?", "a": "Да, после первоначальной загрузки и готовности офлайн-режима. Для офлайн-озвучивания нужен установленный китайский голос. Внешние ссылки требуют подключения."},
+        {"q": "Как перенести прогресс на другой телефон?", "a": "Экспортируйте JSON-копию в настройках и импортируйте её на другом устройстве. Автоматической синхронизации нет. Очистка данных браузера может удалить локальный прогресс."},
+        {"q": "Это официальный курс Boya или экзамен университета?", "a": "Нет. HanziSprint — самостоятельный проект с оригинальной практикой. Он не представляет издательство или университет и не заменяет их программу и требования."},
+        {"q": "Насколько проверены материалы?", "a": "Материалы и переводы подготовлены с помощью ИИ и проверяются на согласованность. Полная независимая рецензия преподавателей и носителей всех языков пока не завершена. О спорном примере можно сообщить через репозиторий."}
+      ],
+      "disclaimer": "Независимый учебный проект. Никакого официального партнёрства с Boya, издательствами или университетами. Результат тренировки не является сертификатом.",
+      "supportText": "Поддержка разработчика полностью добровольна. Реальные платежи пока отключены до проверки правовых условий и правил провайдеров. Все учебные функции остаются бесплатными.",
+      "privacyText": "Учебный прогресс хранится в вашем браузере. Внешняя аналитика подключается только с настоящими настройками сервиса и вашим согласием; без согласия приложение доступно полностью. Подробнее — в политике конфиденциальности."
+    },
+    "en": {
+      "title": "HanziSprint — free Chinese practice, a little every day",
+      "description": "Practise Chinese vocabulary, grammar, handwriting and sample exams. Free learning tools with no account required and progress saved on your device.",
+      "eyebrow": "A little Chinese, every day",
+      "headline": "Turn your next few minutes into Chinese practice",
+      "subhead": "Flashcards, branching dialogues, character practice and self-checks in one focused space. Pick one manageable task and start learning.",
+      "cta": "Start learning free",
+      "secondaryCta": "Explore flashcards",
+      "features": [
+        {"title": "Vocabulary in context", "body": "Connect characters, pinyin and meaning. Try to recall each answer before revealing it, then revisit difficult words."},
+        {"title": "Grammar you can use", "body": "Study sentence patterns through examples and put them to work in short exercises."},
+        {"title": "Conversations with choices", "body": "Practise everyday situations and see how a different reply changes the conversation."},
+        {"title": "Character stroke order", "body": "Watch how a character is written, then try writing it yourself."},
+        {"title": "Tones and listening", "body": "Hear Chinese phrases with your device’s speech voice. Voice availability and quality depend on your system."},
+        {"title": "Practice exams", "body": "Check what you have learned, review mistakes and choose your next study task without a paywall."}
+      ],
+      "howTitle": "Make one small session count",
+      "steps": ["Choose a few words or one sentence pattern.", "Try an answer yourself, then check it and understand the correction.", "Return to difficult items next time; your progress stays on your device."],
+      "faq": [
+        {"q": "Do I need an account or a paid plan?", "a": "No. Learning features are free and require no account. There are no ads, subscriptions or locked exercises."},
+        {"q": "Can I study offline?", "a": "Yes, after the first download finishes and offline mode is ready. Offline speech requires an installed Chinese voice. External links still need a connection."},
+        {"q": "Can I move my progress to another device?", "a": "Export a JSON backup in settings, then import it on your other device. There is no automatic cloud sync. Clearing browser data can remove local progress."},
+        {"q": "Is this an official Boya or university course?", "a": "No. HanziSprint is an independent project with original practice materials. It does not represent a publisher or university, and their course and exam requirements remain separate."},
+        {"q": "How are the learning materials reviewed?", "a": "Materials and translations were prepared with AI assistance and receive consistency checks. A complete independent review by teachers and native speakers of every language has not yet been completed. You can report a questionable example through the repository."}
+      ],
+      "disclaimer": "An independent learning project, with no official affiliation to Boya, publishers or universities. Practice results are not certificates.",
+      "supportText": "Supporting the developer is entirely optional. Real payments remain disabled until legal requirements and provider terms are confirmed. Every learning feature stays free.",
+      "privacyText": "Study progress stays in your browser. External analytics requires a real service configuration and your consent; declining it does not limit learning. See the privacy policy for details."
+    },
+    "zh": {
+      "title": "HanziSprint — 每天一点，免费练习中文",
+      "description": "通过词汇卡片、语法练习、情景对话、汉字书写和模拟测试巩固中文。无需注册，免费使用，学习进度保存在设备上。",
+      "eyebrow": "每天一点，学以致用",
+      "headline": "从记住一个词，到说出一句话",
+      "subhead": "把词汇卡片、分支对话、汉字练习和自测放在同一个学习空间里。选一个小目标，现在就开始练习。",
+      "cta": "免费开始学习",
+      "secondaryCta": "看看词汇卡片",
+      "features": [
+        {"title": "结合语境记词", "body": "把汉字、拼音和词义联系起来。先回想，再查看答案，并复习不熟悉的词。"},
+        {"title": "学会使用语法", "body": "通过例句理解句式，再用简短练习检查自己是否掌握。"},
+        {"title": "选择对话中的回答", "body": "练习日常生活情景，观察不同回答如何影响对话。"},
+        {"title": "练习汉字笔顺", "body": "先看汉字的书写过程，再尝试自己写一遍。"},
+        {"title": "声调与听力", "body": "使用设备的中文语音朗读词句。可用的声音和朗读质量取决于设备系统。"},
+        {"title": "模拟测试与复习", "body": "检查所学内容，分析错题，再安排下一次复习。学习功能不设付费门槛。"}
+      ],
+      "howTitle": "从一次小练习开始",
+      "steps": ["选择几个词或一个句式。", "先独立作答，再核对答案并理解错误。", "下次继续复习难点，学习进度会保存在当前设备上。"],
+      "faq": [
+        {"q": "需要注册或付费吗？", "a": "不需要。所有学习功能均可免费使用，无需账号，没有广告、订阅或付费解锁的练习。"},
+        {"q": "可以离线学习吗？", "a": "可以。首次下载完成并显示离线模式已就绪后，即可离线练习。离线朗读需要设备已安装中文语音包。外部链接仍需联网。"},
+        {"q": "如何把进度转移到另一台设备？", "a": "在设置中导出 JSON 备份，再在另一台设备上导入。没有自动云同步。清除浏览器数据可能会删除本地学习进度。"},
+        {"q": "这是《博雅汉语》或大学的官方课程吗？", "a": "不是。HanziSprint 是独立学习项目，提供原创练习，不代表出版社或大学。正式课程安排和考试要求请以相关机构的信息为准。"},
+        {"q": "学习材料经过怎样的审核？", "a": "材料和译文在人工智能辅助下编写，并接受一致性检查。目前尚未完成由教师和各语言母语者进行的全面独立审核。如发现有疑问的例句，可通过代码仓库反馈。"}
+      ],
+      "disclaimer": "独立学习项目，与《博雅汉语》、出版社或大学没有官方合作关系。练习成绩不属于资格证书。",
+      "supportText": "支持开发者完全自愿。在法律要求及支付平台规则确认前，实际支付保持关闭。所有学习功能始终免费。",
+      "privacyText": "学习进度保存在浏览器中。外部统计需要真实的服务配置及您的同意；拒绝统计不会影响学习功能。详情请查看隐私政策。"
+    },
+    "ko": {
+      "title": "HanziSprint — 매일 조금씩, 무료 중국어 연습",
+      "description": "단어 카드, 문법, 대화, 한자 쓰기와 모의시험으로 중국어를 연습하세요. 회원가입 없이 무료로 이용하고 학습 진도를 기기에 저장할 수 있습니다.",
+      "eyebrow": "매일 조금씩 중국어",
+      "headline": "단어 하나에서 자신 있는 문장까지",
+      "subhead": "단어 카드, 선택형 대화, 한자 연습과 자기 점검을 한곳에서 이용하세요. 부담 없는 작은 목표를 정하고 시작해 보세요.",
+      "cta": "무료로 학습 시작",
+      "secondaryCta": "단어 카드 둘러보기",
+      "features": [
+        {"title": "문맥 속에서 익히는 단어", "body": "한자, 병음, 뜻을 연결해 보세요. 답을 보기 전에 먼저 떠올리고 어려운 단어를 다시 복습하세요."},
+        {"title": "바로 써 보는 문법", "body": "예문으로 문장 구조를 이해하고 짧은 문제로 연습하세요."},
+        {"title": "답을 고르는 상황 대화", "body": "일상생활 속 상황을 연습하며 선택한 답에 따라 대화가 어떻게 달라지는지 살펴보세요."},
+        {"title": "한자 획순 연습", "body": "한자가 쓰이는 순서를 확인한 다음 직접 따라 써 보세요."},
+        {"title": "성조와 듣기", "body": "기기의 중국어 음성으로 단어와 문장을 들어 보세요. 음성 지원 여부와 품질은 운영체제에 따라 달라집니다."},
+        {"title": "모의시험과 복습", "body": "배운 내용을 점검하고 틀린 문제를 살펴보세요. 다음 학습 목표를 정하는 데 유료 기능은 필요하지 않습니다."}
+      ],
+      "howTitle": "작은 연습을 꾸준히",
+      "steps": ["단어 몇 개나 문장 구조 하나를 고르세요.", "먼저 스스로 답한 다음 정답과 설명을 확인하세요.", "다음에는 어려웠던 항목을 다시 연습하세요. 진도는 현재 기기에 저장됩니다."],
+      "faq": [
+        {"q": "회원가입이나 결제가 필요한가요?", "a": "아니요. 모든 학습 기능은 무료이며 계정이 필요하지 않습니다. 광고, 구독이나 유료로 잠긴 문제도 없습니다."},
+        {"q": "인터넷 없이도 학습할 수 있나요?", "a": "첫 다운로드가 끝나고 오프라인 모드가 준비되면 가능합니다. 오프라인 음성 재생에는 설치된 중국어 음성이 필요합니다. 외부 링크는 인터넷 연결이 필요합니다."},
+        {"q": "다른 기기로 진도를 옮길 수 있나요?", "a": "설정에서 JSON 백업을 내보낸 다음 다른 기기에서 가져오세요. 자동 클라우드 동기화는 없습니다. 브라우저 데이터를 삭제하면 기기에 저장된 진도가 사라질 수 있습니다."},
+        {"q": "Boya나 대학의 공식 과정인가요?", "a": "아니요. HanziSprint는 자체 연습 자료를 제공하는 독립 프로젝트입니다. 출판사나 대학을 대표하지 않으며 공식 교육과정과 시험 요건을 대신하지 않습니다."},
+        {"q": "학습 자료는 어떻게 검토하나요?", "a": "자료와 번역은 AI의 도움을 받아 작성했으며 일관성을 점검합니다. 교사와 모든 지원 언어의 원어민이 진행하는 전체 독립 검토는 아직 완료되지 않았습니다. 의문이 있는 예문은 코드 저장소를 통해 알려 주세요."}
+      ],
+      "disclaimer": "Boya, 출판사 또는 대학과 공식 제휴 관계가 없는 독립 학습 프로젝트입니다. 연습 결과는 자격증이 아닙니다.",
+      "supportText": "개발자 후원은 전적으로 선택 사항입니다. 법적 요건과 결제 서비스 약관을 확인하기 전까지 실제 결제는 비활성화됩니다. 모든 학습 기능은 계속 무료입니다.",
+      "privacyText": "학습 진도는 브라우저에 저장됩니다. 외부 통계 수집에는 실제 서비스 설정과 사용자의 동의가 필요하며, 동의하지 않아도 모든 학습 기능을 이용할 수 있습니다. 자세한 내용은 개인정보 처리방침을 확인하세요."
+    },
+    "vi": {
+      "title": "HanziSprint — luyện tiếng Trung miễn phí mỗi ngày",
+      "description": "Luyện từ vựng, ngữ pháp, hội thoại, viết chữ Hán và làm bài thi thử. Miễn phí, không cần tài khoản, lưu tiến độ trên thiết bị của bạn.",
+      "eyebrow": "Mỗi ngày một chút tiếng Trung",
+      "headline": "Từ một từ mới đến một câu trả lời tự tin",
+      "subhead": "Thẻ từ vựng, hội thoại có lựa chọn, luyện chữ Hán và bài tự kiểm tra trong cùng một không gian học tập. Chọn một mục tiêu nhỏ và bắt đầu.",
+      "cta": "Bắt đầu học miễn phí",
+      "secondaryCta": "Khám phá thẻ từ vựng",
+      "features": [
+        {"title": "Học từ trong ngữ cảnh", "body": "Kết nối chữ Hán, pinyin và nghĩa. Thử nhớ lại trước khi xem đáp án, rồi ôn những từ còn khó."},
+        {"title": "Ngữ pháp để sử dụng", "body": "Hiểu cấu trúc câu qua ví dụ và áp dụng ngay trong các bài tập ngắn."},
+        {"title": "Hội thoại có lựa chọn", "body": "Luyện các tình huống thường ngày và xem cuộc hội thoại thay đổi theo câu trả lời của bạn."},
+        {"title": "Luyện thứ tự nét", "body": "Quan sát cách viết chữ Hán, sau đó tự thử viết lại."},
+        {"title": "Thanh điệu và nghe", "body": "Nghe từ và câu bằng giọng đọc tiếng Trung của thiết bị. Khả năng hỗ trợ và chất lượng giọng đọc tùy thuộc vào hệ thống."},
+        {"title": "Thi thử và ôn tập", "body": "Kiểm tra kiến thức, xem lại lỗi và chọn nội dung cần ôn tiếp theo. Không có rào cản trả phí."}
+      ],
+      "howTitle": "Bắt đầu bằng một buổi học ngắn",
+      "steps": ["Chọn vài từ hoặc một cấu trúc câu.", "Tự trả lời trước, rồi kiểm tra đáp án và tìm hiểu lỗi sai.", "Lần sau, quay lại những nội dung còn khó. Tiến độ được lưu trên thiết bị hiện tại."],
+      "faq": [
+        {"q": "Có cần đăng ký hoặc trả phí không?", "a": "Không. Các tính năng học tập đều miễn phí và không cần tài khoản. Không có quảng cáo, gói thuê bao hay bài tập bị khóa để thu phí."},
+        {"q": "Tôi có thể học khi không có mạng không?", "a": "Có, sau khi tải lần đầu hoàn tất và chế độ ngoại tuyến đã sẵn sàng. Để nghe ngoại tuyến, thiết bị cần cài giọng đọc tiếng Trung. Các liên kết bên ngoài vẫn cần kết nối mạng."},
+        {"q": "Làm sao chuyển tiến độ sang thiết bị khác?", "a": "Xuất bản sao lưu JSON trong phần cài đặt rồi nhập vào thiết bị khác. Không có đồng bộ đám mây tự động. Xóa dữ liệu trình duyệt có thể làm mất tiến độ lưu trên máy."},
+        {"q": "Đây có phải khóa học chính thức của Boya hoặc trường đại học không?", "a": "Không. HanziSprint là dự án độc lập với bài luyện tập tự biên soạn. Dự án không đại diện cho nhà xuất bản hay trường đại học và không thay thế chương trình hoặc yêu cầu thi chính thức."},
+        {"q": "Tài liệu học được kiểm tra như thế nào?", "a": "Tài liệu và bản dịch được biên soạn với sự hỗ trợ của AI và được kiểm tra tính nhất quán. Việc thẩm định độc lập toàn bộ nội dung bởi giáo viên và người bản ngữ của từng ngôn ngữ chưa hoàn tất. Bạn có thể báo ví dụ chưa rõ qua kho mã nguồn."}
+      ],
+      "disclaimer": "Dự án học tập độc lập, không có quan hệ đối tác chính thức với Boya, nhà xuất bản hoặc trường đại học. Kết quả luyện tập không phải chứng chỉ.",
+      "supportText": "Ủng hộ nhà phát triển hoàn toàn tự nguyện. Thanh toán thực tế vẫn bị tắt cho đến khi xác nhận yêu cầu pháp lý và điều khoản của nhà cung cấp. Mọi tính năng học tập luôn miễn phí.",
+      "privacyText": "Tiến độ học được lưu trong trình duyệt. Việc phân tích bên ngoài chỉ hoạt động khi có cấu hình dịch vụ thật và sự đồng ý của bạn; từ chối không làm hạn chế việc học. Xem chính sách quyền riêng tư để biết thêm."
+    },
+    "th": {
+      "title": "HanziSprint — ฝึกภาษาจีนฟรี วันละนิด",
+      "description": "ฝึกคำศัพท์ ไวยากรณ์ บทสนทนา การเขียนอักษรจีน และทำข้อสอบฝึกหัด ใช้ฟรีโดยไม่ต้องสมัครสมาชิก พร้อมบันทึกความคืบหน้าไว้ในอุปกรณ์",
+      "eyebrow": "ภาษาจีนวันละนิด",
+      "headline": "จากคำศัพท์คำแรก สู่คำตอบที่มั่นใจ",
+      "subhead": "รวมบัตรคำ บทสนทนาแบบเลือกคำตอบ การฝึกอักษรจีน และแบบทดสอบไว้ในพื้นที่เดียว เลือกเป้าหมายเล็ก ๆ แล้วเริ่มฝึกได้เลย",
+      "cta": "เริ่มเรียนฟรี",
+      "secondaryCta": "ดูบัตรคำศัพท์",
+      "features": [
+        {"title": "เรียนคำศัพท์ในบริบท", "body": "เชื่อมโยงอักษรจีน พินอิน และความหมาย ลองนึกคำตอบก่อนเปิดดู แล้วกลับมาทบทวนคำที่ยังจำไม่ได้"},
+        {"title": "ไวยากรณ์ที่นำไปใช้ได้", "body": "ทำความเข้าใจโครงสร้างประโยคผ่านตัวอย่าง แล้วฝึกใช้ในแบบฝึกหัดสั้น ๆ"},
+        {"title": "บทสนทนาที่เลือกคำตอบได้", "body": "ฝึกสถานการณ์ในชีวิตประจำวัน และดูว่าบทสนทนาเปลี่ยนไปอย่างไรตามคำตอบของคุณ"},
+        {"title": "ฝึกลำดับขีดอักษรจีน", "body": "ดูวิธีเขียนอักษรแต่ละตัว แล้วลองเขียนด้วยตัวเอง"},
+        {"title": "วรรณยุกต์และการฟัง", "body": "ฟังคำและประโยคด้วยเสียงภาษาจีนของอุปกรณ์ เสียงที่ใช้ได้และคุณภาพขึ้นอยู่กับระบบของคุณ"},
+        {"title": "ข้อสอบฝึกหัดและการทบทวน", "body": "ตรวจสอบสิ่งที่เรียน ทบทวนข้อผิดพลาด และเลือกสิ่งที่จะฝึกต่อได้โดยไม่มีข้อจำกัดแบบเสียเงิน"}
+      ],
+      "howTitle": "เริ่มจากการฝึกสั้น ๆ หนึ่งครั้ง",
+      "steps": ["เลือกคำศัพท์ไม่กี่คำหรือโครงสร้างประโยคหนึ่งแบบ", "ลองตอบด้วยตัวเอง แล้วตรวจคำตอบและทำความเข้าใจข้อผิดพลาด", "ครั้งหน้ากลับมาฝึกจุดที่ยังยาก ความคืบหน้าจะบันทึกไว้ในอุปกรณ์นี้"],
+      "faq": [
+        {"q": "ต้องสมัครสมาชิกหรือจ่ายเงินไหม?", "a": "ไม่ต้อง ฟังก์ชันการเรียนทั้งหมดใช้ฟรีและไม่ต้องมีบัญชี ไม่มีโฆษณา การสมัครแบบเสียเงิน หรือแบบฝึกหัดที่ต้องจ่ายเงินเพื่อปลดล็อก"},
+        {"q": "เรียนโดยไม่เชื่อมต่ออินเทอร์เน็ตได้ไหม?", "a": "ได้ หลังจากดาวน์โหลดครั้งแรกเสร็จและโหมดออฟไลน์พร้อมใช้งาน การฟังแบบออฟไลน์ต้องมีเสียงภาษาจีนติดตั้งไว้ในอุปกรณ์ ส่วนลิงก์ภายนอกยังต้องใช้อินเทอร์เน็ต"},
+        {"q": "ย้ายความคืบหน้าไปอุปกรณ์อื่นได้อย่างไร?", "a": "ส่งออกไฟล์สำรอง JSON จากการตั้งค่า แล้วนำเข้าในอีกอุปกรณ์หนึ่ง ไม่มีการซิงก์ผ่านคลาวด์อัตโนมัติ การล้างข้อมูลเบราว์เซอร์อาจลบความคืบหน้าที่บันทึกไว้"},
+        {"q": "เป็นหลักสูตรอย่างเป็นทางการของ Boya หรือมหาวิทยาลัยหรือไม่?", "a": "ไม่ใช่ HanziSprint เป็นโครงการอิสระที่จัดทำแบบฝึกหัดขึ้นเอง ไม่ได้เป็นตัวแทนของสำนักพิมพ์หรือมหาวิทยาลัย และไม่ใช้แทนหลักสูตรหรือข้อกำหนดการสอบอย่างเป็นทางการ"},
+        {"q": "เนื้อหาได้รับการตรวจสอบอย่างไร?", "a": "เนื้อหาและคำแปลจัดทำโดยมี AI ช่วยและมีการตรวจสอบความสอดคล้อง แต่ยังตรวจทานอย่างอิสระโดยครูและเจ้าของภาษาของทุกภาษาที่รองรับไม่ครบทั้งหมด หากพบตัวอย่างที่สงสัย สามารถแจ้งผ่านคลังซอร์สโค้ดได้"}
+      ],
+      "disclaimer": "โครงการเรียนรู้อิสระ ไม่มีความร่วมมืออย่างเป็นทางการกับ Boya สำนักพิมพ์ หรือมหาวิทยาลัย ผลการฝึกไม่ใช่ใบรับรองคุณวุฒิ",
+      "supportText": "การสนับสนุนผู้พัฒนาเป็นความสมัครใจทั้งหมด การชำระเงินจริงยังปิดอยู่จนกว่าจะยืนยันข้อกำหนดทางกฎหมายและเงื่อนไขของผู้ให้บริการ ฟังก์ชันการเรียนทุกอย่างยังคงฟรี",
+      "privacyText": "ความคืบหน้าการเรียนเก็บไว้ในเบราว์เซอร์ การวิเคราะห์ข้อมูลภายนอกต้องมีการตั้งค่าบริการจริงและได้รับความยินยอมจากคุณก่อน การปฏิเสธไม่จำกัดการเรียน ดูรายละเอียดในนโยบายความเป็นส่วนตัว"
+    },
+    "es": {
+      "title": "HanziSprint — practica chino gratis, un poco cada día",
+      "description": "Practica vocabulario, gramática, diálogos, escritura de caracteres y exámenes de prueba. Gratis, sin crear una cuenta y con el progreso guardado en tu dispositivo.",
+      "eyebrow": "Un poco de chino cada día",
+      "headline": "De tu primera palabra a una respuesta con confianza",
+      "subhead": "Tarjetas, diálogos con opciones, práctica de caracteres y autoevaluaciones en un mismo espacio. Elige una tarea pequeña y empieza a practicar.",
+      "cta": "Empezar gratis",
+      "secondaryCta": "Explorar las tarjetas",
+      "features": [
+        {"title": "Vocabulario en contexto", "body": "Relaciona caracteres, pinyin y significado. Intenta recordar la respuesta antes de verla y repasa las palabras difíciles."},
+        {"title": "Gramática para usar", "body": "Comprende las estructuras con ejemplos y aplícalas en ejercicios breves."},
+        {"title": "Diálogos con opciones", "body": "Practica situaciones cotidianas y observa cómo cambia la conversación según tu respuesta."},
+        {"title": "Orden de los trazos", "body": "Observa cómo se escribe un carácter y después intenta escribirlo por tu cuenta."},
+        {"title": "Tonos y comprensión oral", "body": "Escucha frases con la voz china de tu dispositivo. Su disponibilidad y calidad dependen del sistema."},
+        {"title": "Exámenes de práctica", "body": "Comprueba lo aprendido, revisa los errores y elige qué repasar después. Sin funciones educativas de pago."}
+      ],
+      "howTitle": "Aprovecha una sesión breve",
+      "steps": ["Elige unas pocas palabras o una estructura de frase.", "Responde por tu cuenta; después comprueba la solución y entiende la corrección.", "Retoma las dificultades en la próxima sesión. El progreso se guarda en tu dispositivo."],
+      "faq": [
+        {"q": "¿Necesito una cuenta o un plan de pago?", "a": "No. Las funciones de aprendizaje son gratuitas y no requieren una cuenta. No hay anuncios, suscripciones ni ejercicios bloqueados."},
+        {"q": "¿Puedo estudiar sin conexión?", "a": "Sí, cuando termine la primera descarga y el modo sin conexión esté listo. Para escuchar sin internet necesitas una voz china instalada. Los enlaces externos requieren conexión."},
+        {"q": "¿Cómo paso mi progreso a otro dispositivo?", "a": "Exporta una copia JSON desde los ajustes e impórtala en el otro dispositivo. No hay sincronización automática en la nube. Borrar los datos del navegador puede eliminar el progreso local."},
+        {"q": "¿Es un curso oficial de Boya o de una universidad?", "a": "No. HanziSprint es un proyecto independiente con ejercicios originales. No representa a ninguna editorial ni universidad y no sustituye sus programas o requisitos de examen."},
+        {"q": "¿Cómo se revisan los materiales?", "a": "Los materiales y las traducciones se han preparado con ayuda de IA y se someten a comprobaciones de coherencia. La revisión independiente completa por docentes y hablantes nativos de todos los idiomas aún no ha terminado. Puedes señalar un ejemplo dudoso en el repositorio."}
+      ],
+      "disclaimer": "Proyecto de aprendizaje independiente, sin afiliación oficial con Boya, editoriales o universidades. Los resultados de práctica no son certificados.",
+      "supportText": "Apoyar al desarrollador es totalmente voluntario. Los pagos reales permanecen desactivados hasta confirmar los requisitos legales y las condiciones de los proveedores. Todas las funciones de aprendizaje siguen siendo gratuitas.",
+      "privacyText": "El progreso se guarda en tu navegador. La analítica externa requiere una configuración real del servicio y tu consentimiento; rechazarla no limita el aprendizaje. Consulta la política de privacidad."
+    }
+  },
+  "topics": [
+    {
+      "slug": "chinese-for-beginners",
+      "locale": "en",
+      "title": "Chinese for beginners: build your first useful sentences | HanziSprint",
+      "description": "Start Chinese with three useful patterns: introduce yourself, ask a yes-or-no question and order a drink. Original examples with pinyin and a practical study routine.",
+      "heading": "Chinese for beginners: make a small sentence your first goal",
+      "intro": "A first Chinese study session can feel crowded: unfamiliar characters, pinyin, tones and new word order all appear together. Give yourself one clear task instead of trying to master everything at once. Learn to say who you are, turn a statement into a question, then request something simple. The examples below are original beginner practice. They are a starting point for active use, not a complete syllabus or a promise that you will become fluent on a deadline.",
+      "sections": [
+        {
+          "heading": "1. Connect a word to a sentence you understand",
+          "paragraph": "Start with 我 (wǒ, I), 是 (shì, to be) and 学生 (xuésheng, student). In this sentence, 是 connects a person to a noun describing their identity. Read the full sentence, cover the translation, and say what it means. Then change only one piece: replace 学生 with 老师 (lǎoshī, teacher). This makes the structure visible without introducing too much vocabulary. Do not turn this into a rule that every English sentence with ‘am’ needs 是: 我很忙 means ‘I am busy’ and uses a different pattern. Keep characters and pinyin together at first, then briefly hide pinyin to see what you recognise. The neutral final syllable in xuésheng has no tone mark; copying that distinction is part of learning the word.",
+          "exampleZh": "我是学生。",
+          "examplePinyin": "Wǒ shì xuésheng.",
+          "exampleTranslation": "I am a student."
+        },
+        {
+          "heading": "2. Ask one question and prepare a real reply",
+          "paragraph": "A statement can become a basic yes-or-no question by adding 吗 (ma). Compare 你是学生 with 你是学生吗. Keep the word order and add the question particle at the end. Prepare both replies: 是，我是学生 and 不是，我是老师. In ordinary speech, 不 before a fourth tone is pronounced with a rising tone, so 不是 is commonly heard as bú shì. Listen for this instead of treating every syllable as isolated. Now imagine an actual introduction: ask the question, pause, and answer aloud in a different role. Being able to recognise the sentence on a screen and being able to produce a reply are different checks. Do both. If a recording sounds unclear, use the text to locate the difficult word rather than guessing repeatedly.",
+          "exampleZh": "你是学生吗？",
+          "examplePinyin": "Nǐ shì xuésheng ma?",
+          "exampleTranslation": "Are you a student?"
+        },
+        {
+          "heading": "3. Finish with a phrase you can reuse",
+          "paragraph": "Use a short request to bring vocabulary, pronunciation and word order together. 我想喝茶 literally expresses ‘I want to drink tea’. Change 茶 (chá, tea) to 水 (shuǐ, water) while keeping the rest of the sentence. Listen once, repeat at a comfortable speed, then say the request without looking. If you need pinyin, reveal it, practise, and try again; a helpful prompt is not a failure. Finish by writing down what you still confuse: the meaning, a tone, a character or the sentence order. In HanziSprint, use the dictionary to inspect a word and cards to test recall, then try a short dialogue. Return to the same small set before adding many new words. A Chinese system voice helps with listening, but it is not an automatic assessment of your pronunciation.",
+          "exampleZh": "我想喝茶。",
+          "examplePinyin": "Wǒ xiǎng hē chá.",
+          "exampleTranslation": "I would like to drink tea."
+        }
+      ],
+      "appRoute": "#dashboard",
+      "relatedSlugs": ["chinese-vocabulary-flashcards", "chinese-listening-exercises"]
+    },
+    {
+      "slug": "chinese-vocabulary-flashcards",
+      "locale": "en",
+      "title": "Chinese vocabulary flashcards: practise recall in both directions | HanziSprint",
+      "description": "Use Chinese flashcards to connect meaning, characters and pronunciation. Learn how to check recall, handle measure words and review confusing vocabulary with original examples.",
+      "heading": "Chinese vocabulary flashcards that lead to usable words",
+      "intro": "A card is a small test, not just a place to reread a translation. Chinese vocabulary has several parts: meaning, sound, written form and the way a word fits into a sentence. You may recognise a character but forget its pronunciation, or remember a translation without being able to use the word. Decide which part you are testing before revealing an answer. The three examples below show how a simple card can support more than one useful check.",
+      "sections": [
+        {
+          "heading": "1. Separate recognition from recall",
+          "paragraph": "Look at 图书馆 without its translation and try to say túshūguǎn and ‘library’. That is recognition from written Chinese. Now hide the Chinese and start with ‘library’: can you recall the spoken word? Writing the characters from memory is another task again. Do not call all three mastered because the translation looked familiar. Use a short sentence to connect the word to an action: 我去图书馆. After checking, say what you actually missed. Perhaps you knew the meaning but confused the third tone on 馆. A precise observation tells you what to practise next. In HanziSprint, answer before revealing the card and rate your recall honestly. An incorrect attempt that identifies a weak point is more useful than clicking through answers you never tried to retrieve.",
+          "exampleZh": "我去图书馆。",
+          "examplePinyin": "Wǒ qù túshūguǎn.",
+          "exampleTranslation": "I am going to the library."
+        },
+        {
+          "heading": "2. Learn a useful combination, not every dictionary detail",
+          "paragraph": "A noun becomes easier to use when you learn a common combination with it. For 书 (shū, book), practise 一本书, where 本 is the measure word. In 我要一本书, the 一 is pronounced yì before the third-tone 本. The sentence gives you something to say, while the shorter combination makes a compact review item. Test one new feature at a time: first recognise ‘book’, then recall the spoken word, then build the full phrase. Do not crowd a beginner card with ten rare definitions or a long paragraph. If a word has several common meanings, add a clear context that tells you which one is intended. The goal is an answer you can check fairly. A vague prompt with several possible answers makes self-assessment unnecessarily frustrating.",
+          "exampleZh": "我要一本书。",
+          "examplePinyin": "Wǒ yào yì běn shū.",
+          "exampleTranslation": "I would like a book."
+        },
+        {
+          "heading": "3. Turn a confusing pair into a contrast",
+          "paragraph": "When two words keep swapping places in your memory, use them in one short contrast. 买 (mǎi) means ‘buy’; 卖 (mài) means ‘sell’. They differ in tone and written form. Read the example, identify who buys and who sells, then cover it and reconstruct the sentence. You can also listen without text and check whether you heard the two verbs correctly. Avoid endlessly replaying an answer while it remains visible: pause and attempt recall again. Keep the next review manageable, with time for difficult cards as well as new ones. Study progress is stored in your browser, so export a backup before changing devices or clearing data. The number of reviewed cards is a record of activity; being able to use a word in a fresh sentence is a separate achievement.",
+          "exampleZh": "我买书，他卖书。",
+          "examplePinyin": "Wǒ mǎi shū, tā mài shū.",
+          "exampleTranslation": "I buy books; he sells books."
+        }
+      ],
+      "appRoute": "#cards",
+      "relatedSlugs": ["chinese-for-beginners", "chinese-exam-preparation"]
+    },
+    {
+      "slug": "chinese-exam-preparation",
+      "locale": "en",
+      "title": "Chinese exam preparation: turn practice mistakes into a review plan | HanziSprint",
+      "description": "Prepare for a Chinese exam with a clear self-check routine: inspect the prompt, practise question forms, review errors and retry. Original examples, without claims of official exam equivalence.",
+      "heading": "Chinese exam preparation starts with understanding your mistakes",
+      "intro": "A practice score is useful when it helps you decide what to study next. It cannot tell you everything about your speaking ability or predict a result on a different examination. First obtain the actual requirements from your teacher or exam provider: topics, permitted aids, timing and task types. Then use independent practice to find weak points. HanziSprint provides self-checks and sample exams; these are not official Boya, university or HSK papers, and no equivalence to a specific examination is claimed.",
+      "sections": [
+        {
+          "heading": "1. Read for the information the question requests",
+          "paragraph": "Before choosing an answer, identify the job of the question. 你几点上课 asks for a time. A place, a person or a reason may be sensible in the wider conversation but does not answer 几点. Try answering with 我九点上课, then change the time without changing the rest of the sentence. This small step checks comprehension as well as production. If you miss a question in a test, do not immediately label it a vocabulary problem: perhaps you understood each word but overlooked the question word. During untimed review, underline that word and explain what type of answer it needs. During a timed attempt, use the same habit briefly and avoid translating every familiar sentence from the beginning each time.",
+          "exampleZh": "你几点上课？",
+          "examplePinyin": "Nǐ jǐ diǎn shàngkè?",
+          "exampleTranslation": "What time do you start class?"
+        },
+        {
+          "heading": "2. Distinguish patterns that look like the same task",
+          "paragraph": "A yes-or-no question and an alternative question require different responses. 你喝茶还是喝水 asks which drink you choose. A complete answer can be 我喝茶. In this pattern, 还是 presents alternatives; adding 吗 as though it were a basic yes-or-no question is not the pattern being practised. Compare it with 你喝茶吗, which asks whether you drink tea. When reviewing a multiple-choice error, say why the correct option fits and why the tempting option does not. Then create a similar question with different vocabulary. You have a stronger check if you can explain the structure without memorising the position of the correct button. This is particularly helpful when practising from a question bank whose items you may see more than once.",
+          "exampleZh": "你喝茶还是喝水？",
+          "examplePinyin": "Nǐ hē chá háishi hē shuǐ?",
+          "exampleTranslation": "Do you want tea or water?"
+        },
+        {
+          "heading": "3. Use a short repair cycle after the attempt",
+          "paragraph": "Group mistakes into a few concrete categories: unknown word, confused sound, sentence structure, misunderstood instruction or rushed response. For a word-order mistake, rebuild one useful example rather than rereading the whole course. In 我明天去学校, 明天 comes before the verb phrase; 明天我去学校 is also a normal arrangement. Avoid treating every different ordering as automatically wrong without checking what the exercise is asking. After studying a correction, close the explanation and answer a fresh example. Leave time before trying the original task again so that remembering the button does not masquerade as understanding. Finish with a small plan: perhaps five difficult cards and one grammar pattern. Export a progress backup if changing devices. Treat every sample exam as learning evidence, not a certificate or an assurance of passing.",
+          "exampleZh": "我明天去学校。",
+          "examplePinyin": "Wǒ míngtiān qù xuéxiào.",
+          "exampleTranslation": "I am going to school tomorrow."
+        }
+      ],
+      "appRoute": "#exam",
+      "relatedSlugs": ["chinese-vocabulary-flashcards", "boya-chinese-practice"]
+    },
+    {
+      "slug": "boya-chinese-practice",
+      "locale": "en",
+      "title": "Boya Chinese practice: an independent companion study routine | HanziSprint",
+      "description": "Use independent Chinese exercises alongside your own Boya course. Practise location, questions and polite requests with original examples and clear limits on textbook alignment.",
+      "heading": "Independent Chinese practice alongside your Boya course",
+      "intro": "If you study with Boya Chinese, extra practice can help you use a pattern outside the example where you first met it. HanziSprint is an independent project, not an official companion endorsed by the publisher or a university. Its exercises are original and are not scans, copied dialogues or an answer key to the textbook. Editions and teaching plans can differ, so use your own book and teacher’s syllabus to choose relevant topics. Do not assume an app lesson number is the same as your textbook chapter.",
+      "sections": [
+        {
+          "heading": "1. Match a language goal, not just a chapter label",
+          "paragraph": "Start by stating what your current lesson is teaching you to do. For example: locate a place, ask where something is, or describe what is nearby. A location pattern such as 图书馆在学校旁边 combines a place, 在 and a location phrase. Check each element, then change 图书馆 to another place you know. If that vocabulary is outside your current course, keep the original example and focus only on the structure. This method lets you use supplementary practice without claiming it follows a particular edition line by line. Write a brief personal note such as ‘describe a place with 在’ rather than treating an unverified chapter mapping as authoritative. You can then select grammar or dialogue practice that matches the same practical goal.",
+          "exampleZh": "图书馆在学校旁边。",
+          "examplePinyin": "Túshūguǎn zài xuéxiào pángbiān.",
+          "exampleTranslation": "The library is beside the school."
+        },
+        {
+          "heading": "2. Change the communicative task while keeping the pattern",
+          "paragraph": "After stating a location, ask for one: 请问，洗手间在哪儿. The question uses 在哪儿 to ask where something is, and 请问 introduces the request politely. Read it, listen if a Chinese voice is available, then ask it without looking. To practise an answer, choose a simple location you can express, rather than creating a long sentence full of unknown words. For example, 洗手间在那儿 means ‘The restroom is over there’. This is a transfer exercise: you move from recognising a pattern in a lesson to using it for a purpose. It does not reproduce a textbook conversation. If an app explanation differs from what your teacher expects in a particular assignment, keep the assignment requirements separate and ask about the difference instead of treating either source as interchangeable.",
+          "exampleZh": "请问，洗手间在哪儿？",
+          "examplePinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+          "exampleTranslation": "Excuse me, where is the restroom?"
+        },
+        {
+          "heading": "3. Keep a useful repair phrase ready",
+          "paragraph": "A successful conversation also includes asking for help. 请再说一遍 asks someone to repeat what they said. 一遍 counts one complete repetition, and 一 is pronounced yí before the fourth-tone 遍. Practise the phrase as a whole so it is available when you lose track of a conversation. A short routine can now follow your regular class: identify one goal, practise one original example, try a new question and review one mistake. Keep your licensed textbook for its own texts, recordings and assignments. Do not upload textbook pages, teacher answer keys or classmates’ information to public issues or shared results. When reporting a problem with HanziSprint, identify the app exercise and explain the issue in your own words. Your class requirements, any institutional examination and independent practice scores remain distinct.",
+          "exampleZh": "请再说一遍。",
+          "examplePinyin": "Qǐng zài shuō yí biàn.",
+          "exampleTranslation": "Please say it again."
+        }
+      ],
+      "appRoute": "#grammar",
+      "relatedSlugs": ["chinese-exam-preparation", "chinese-for-beginners"]
+    },
+    {
+      "slug": "chinese-listening-exercises",
+      "locale": "en",
+      "title": "Chinese listening exercises: hear meaning before revealing text | HanziSprint",
+      "description": "Practise Chinese listening with three focused tasks: hear a price, spot a time change and distinguish a request for repetition. Original pinyin examples and honest device voice limits.",
+      "heading": "Chinese listening exercises with a clear listening goal",
+      "intro": "Listening practice is easier to assess when you know what you are trying to hear. Instead of replaying a sentence until it becomes familiar, set a small target: a price, a change of plan or a polite request. First listen without reading the text, then compare what you heard with the transcript. HanziSprint uses your device’s Chinese speech voice. It is useful for repeatable practice, but it is not a recording of spontaneous conversation and does not replace exposure to different human speakers.",
+      "sections": [
+        {
+          "heading": "1. Listen for one piece of information",
+          "paragraph": "Use the price example to check a specific detail: how much is the tea? Listen once and write the number you think you heard. On the second listen, notice where the quantity phrase ends and the price begins. Reveal the Chinese only after you have attempted an answer. If you recognised 十 but lost 块, practise the price phrase 十块钱 separately, then return to the whole sentence. A transcript is a tool for locating the difficulty; leaving it visible throughout changes the activity into reading with audio. Once the sentence is clear, create a fresh version with a different price and ask someone to read it, or practise another available item. Recognising one memorised recording is a narrower skill than understanding an unfamiliar price.",
+          "exampleZh": "这杯茶十块钱。",
+          "examplePinyin": "Zhè bēi chá shí kuài qián.",
+          "exampleTranslation": "This cup of tea costs ten yuan."
+        },
+        {
+          "heading": "2. Notice the words that change the message",
+          "paragraph": "In 我今天不去，明天去, the contrast is between today and tomorrow, and 不 reverses the first part. Missing that small word changes the plan completely. Before revealing the text, answer two questions: is the speaker going today, and when will they go? Then replay and identify the negative word. In the pinyin below, bú reflects the common tone change before the fourth-tone 去. Connected speech does not always sound like a row of dictionary entries, so practise short phrases as well as individual tones. Repeat at a comfortable pace without racing the voice. If a device produces an unusual pause or pronunciation, do not use that single output as the final authority. Compare it with a trusted recording or ask a teacher when you can.",
+          "exampleZh": "我今天不去，明天去。",
+          "examplePinyin": "Wǒ jīntiān bú qù, míngtiān qù.",
+          "exampleTranslation": "I am not going today; I am going tomorrow."
+        },
+        {
+          "heading": "3. Practise asking for a slower repetition",
+          "paragraph": "Understanding every word immediately is not the only way to manage a conversation. 请说慢一点 asks the other person to slow down. Listen to the phrase, repeat it, and then practise using it after an unfamiliar sentence rather than simply stopping. You can follow with 请再说一遍, ‘Please say it again’. Keep your practice focused: one listening attempt, a second attempt for a detail, a transcript check and one spoken response. This also makes it easier to tell whether a mistake came from unknown vocabulary or from decoding familiar sounds. Offline practice requires the app to finish caching first, and offline audio requires an installed Chinese voice. Some systems use network voices or have no suitable voice. The app’s play button is not a guarantee of offline audio on every phone, and no automatic pronunciation grade is claimed.",
+          "exampleZh": "请说慢一点。",
+          "examplePinyin": "Qǐng shuō màn yìdiǎn.",
+          "exampleTranslation": "Please speak a little more slowly."
+        }
+      ],
+      "appRoute": "#tones",
+      "relatedSlugs": ["chinese-for-beginners", "chinese-exam-preparation"]
+    },
+    {
+      "slug": "kitayskiy-s-nulya",
+      "locale": "ru",
+      "title": "Китайский язык с нуля: первые вопросы и ответы | HanziSprint",
+      "description": "Начните китайский с трёх понятных задач: спросить имя, сказать, что изучаете, и задать вопрос с 吗. Оригинальные примеры с пиньинем и переводом.",
+      "heading": "Китайский язык с нуля: начните с короткого разговора",
+      "intro": "В начале легко решить, что сначала нужно выучить все тоны, затем сотни иероглифов и только потом пробовать говорить. Для первой осмысленной практики достаточно меньшей задачи: понять короткий вопрос и самостоятельно ответить на него. Ниже — три конструкции для знакомства и разговора об учёбе. Не пытайтесь запомнить сразу все объяснения. Прочитайте один пример, разберите смысл, произнесите его и измените одну деталь. Это самостоятельная вводная практика, а не обещание полного курса или быстрого достижения свободной речи.",
+      "sections": [
+        {
+          "heading": "1. Учитесь слышать вопрос, а не только читать перевод",
+          "paragraph": "Фраза 你叫什么名字 спрашивает имя собеседника. В ней 你 — «ты», 叫 — «зваться», 什么 — «что; какой», 名字 — «имя». Начните с целой фразы, а затем найдите в ней знакомые части. Пиньинь помогает понять произношение, но не заменяет звук: если на устройстве установлен китайский голос, послушайте пример и повторите его. Ответ строится иначе: 我叫… — «Меня зовут…». Подставьте своё имя устно, не отправляя его никуда. Затем закройте перевод и проверьте, понимаете ли вопрос. Не добавляйте 吗 к каждому предложению, которое по-русски является вопросом: здесь вопрос уже задаёт 什么. Такая проверка полезнее, чем просто несколько раз перечитать одинаковую карточку. Отметьте, что оказалось трудным: вспомнить слова, различить звуки или удержать всю фразу в памяти. Для следующей попытки выберите именно этот небольшой затрудняющий элемент.",
+          "exampleZh": "你叫什么名字？",
+          "examplePinyin": "Nǐ jiào shénme míngzi?",
+          "exampleTranslation": "Как тебя зовут?"
+        },
+        {
+          "heading": "2. Соберите простое утверждение",
+          "paragraph": "我学中文 означает «Я изучаю китайский язык». Здесь легко увидеть основу: кто — действие — что. Сначала прочитайте 我 отдельно, затем 学中文 вместе, после чего соедините их. Поменяйте 我 на 你: получится 你学中文 — «Ты изучаешь китайский». Не пытайтесь сразу вывести из одного примера правило для всех китайских предложений. Позже появятся конструкции с временем, местом и другими элементами. Сейчас задача проще: уверенно связать смысл и форму именно этой фразы. Для запоминания слова 中文 используйте карточку, но после ответа обязательно вернитесь к предложению: так проверяется употребление, а не только узнавание перевода. Попробуйте произнести утверждение без подсказки и затем проверить себя. Если получилось только с пиньинем, это нормальный промежуточный результат; постепенно скрывайте его на короткое время и смотрите, какие иероглифы уже узнаёте.",
+          "exampleZh": "我学中文。",
+          "examplePinyin": "Wǒ xué Zhōngwén.",
+          "exampleTranslation": "Я изучаю китайский язык."
+        },
+        {
+          "heading": "3. Превратите знакомую фразу в вопрос",
+          "paragraph": "Добавьте 吗 в конец утверждения 你学中文 — получится вопрос, на который можно ответить утвердительно или отрицательно. Подготовьте оба ответа: 我学中文 и 我不学中文. Не переводите русскую вопросительную интонацию в произвольное изменение порядка слов. Сравните этот пример с вопросом об имени: в одном случае используется 吗, в другом уже есть 什么. Теперь разыграйте короткое знакомство: спросите имя, ответьте, спросите об изучении китайского и снова ответьте. В HanziSprint можно продолжить карточками, грамматикой и диалогами. Учебный прогресс хранится в браузере, а для переноса на другой телефон нужна экспортированная копия. Не ориентируйтесь только на число выполненных заданий: проверьте, можете ли вы повторить разговор без экрана. Системный голос помогает слушать, но не оценивает вашу речь и не заменяет обратную связь преподавателя. Все три примера здесь оригинальные; официальную программу своего курса проверяйте отдельно.",
+          "exampleZh": "你学中文吗？",
+          "examplePinyin": "Nǐ xué Zhōngwén ma?",
+          "exampleTranslation": "Ты изучаешь китайский язык?"
+        }
+      ],
+      "appRoute": "#dashboard",
+      "relatedSlugs": ["trenazher-ieroglifov", "chinese-vocabulary-flashcards"]
+    },
+    {
+      "slug": "trenazher-ieroglifov",
+      "locale": "ru",
+      "title": "Тренажёр китайских иероглифов: от порядка черт к памяти | HanziSprint",
+      "description": "Как тренировать китайские иероглифы: смотреть порядок черт, писать по памяти, сравнивать похожие знаки и возвращать их в слова. Оригинальные примеры и понятные ограничения проверки.",
+      "heading": "Тренажёр иероглифов: смотрите, пробуйте, вспоминайте",
+      "intro": "Повторить линию поверх подсказки и написать знакомый иероглиф по памяти — разные задачи. Хорошая учебная сессия включает обе: сначала понять устройство знака, затем попробовать воспроизвести его без опоры. Начните с нескольких иероглифов, которые уже встречаются в ваших словах. Тогда написание связано со смыслом, а не превращается в копирование случайного рисунка. В HanziSprint можно следить за порядком черт и тренироваться, но автоматическая проверка в приложении не является экспертной оценкой почерка или каллиграфии.",
+      "sections": [
+        {
+          "heading": "1. Разделите наблюдение и самостоятельную попытку",
+          "paragraph": "Возьмите 人 — «человек». Посмотрите, как выполняются две черты, а затем попробуйте написать знак самостоятельно. Следите не только за направлением движения, но и за тем, где черты начинаются и как расходятся. После попытки сравните результат с образцом. Не нужно ускоряться ради числа повторений: сначала назовите одно различие и исправьте его в следующей попытке. Затем верните знак в слово 人口 — «население», чтобы связать форму со значением и произношением. Подсказка полезна при знакомстве, но хотя бы одну попытку сделайте без неё. При работе на маленьком экране точность пальца ограничена; не считайте любой отклонённый штрих доказательством плохого знания иероглифа. Если хотите потренировать обычный почерк, повторите знак ручкой на бумаге и оцените читаемость отдельно от результата экранного упражнения.",
+          "exampleZh": "人口",
+          "examplePinyin": "rénkǒu",
+          "exampleTranslation": "население"
+        },
+        {
+          "heading": "2. Сравнивайте похожие знаки по конкретному признаку",
+          "paragraph": "Для 木 и 本 удобно обратить внимание на дополнительную короткую горизонтальную черту у 本. Не ограничивайтесь мыслью «они похожи»: назовите, что именно нужно сохранить при письме. 木 встречается, например, в 木头 — «древесина», а 本 используется как счётное слово для книг. В 一本书 посмотрите на каждый знак по очереди, затем напишите всё сочетание. Произношение 一 здесь yì из-за следующего третьего тона в 本. Таким образом, одна короткая запись позволяет повторить не только форму, но и знакомое словосочетание. Не делайте из визуальной подсказки неподтверждённую историю происхождения: учебная ассоциация и историческая этимология — разные вещи. После сравнения закройте образец и проверьте, не потерялась ли отличительная черта. Если знаки всё ещё путаются, уменьшите набор для тренировки, а не добавляйте к нему ещё десяток похожих символов.",
+          "exampleZh": "一本书",
+          "examplePinyin": "yì běn shū",
+          "exampleTranslation": "одна книга"
+        },
+        {
+          "heading": "3. Проверяйте память внутри короткой фразы",
+          "paragraph": "После работы с отдельными знаками запишите короткое предложение, смысл которого понимаете. 我写汉字 — «Я пишу иероглифы». Сначала прочитайте его и убедитесь, что знаете слова. Затем закройте образец, попробуйте написать и сравните результат по частям. Если забыли один знак, разберите именно его, после чего снова восстановите всю фразу. Такая проверка отличается от непрерывного обведения: она показывает, что удаётся извлечь из памяти. Для следующего занятия оставьте небольшой список трудных знаков и повторите их до знакомства с новыми. Данные порядка черт загружаются вместе с приложением для офлайн-практики; перед отключением интернета дождитесь готовности офлайн-режима. Прогресс хранится на устройстве, поэтому сохраняйте экспортированную копию. Не публикуйте чужие тетради или страницы учебника ради сравнения: для обратной связи достаточно собственного примера и описания трудности.",
+          "exampleZh": "我写汉字。",
+          "examplePinyin": "Wǒ xiě hànzì.",
+          "exampleTranslation": "Я пишу иероглифы."
+        }
+      ],
+      "appRoute": "#writing",
+      "relatedSlugs": ["kitayskiy-s-nulya", "chinese-vocabulary-flashcards"]
+    }
+  ]
+}

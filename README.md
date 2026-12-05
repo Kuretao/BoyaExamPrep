@@ -1,8 +1,10 @@
-# Boya Exam Prep
+# HanziSprint
 
-Личное приложение для подготовки к китайскому языку в SWUFE, Chengdu: словарь, интервальные повторения, грамматика, разговоры, контрольные и тренировочные экзамены. Интерфейс — русский, китайский — упрощённый.
+Независимый бесплатный тренажёр китайского: словарь, интервальные повторения, грамматика, диалоги, письмо и тренировочные экзамены. Интерфейс и учебные пояснения доступны на русском, английском, китайском, корейском, вьетнамском, тайском и испанском. Регистрация не нужна.
 
 **Публичная версия:** [kuretao.github.io/BoyaExamPrep](https://kuretao.github.io/BoyaExamPrep/). Хостинг GitHub Pages Free, HTTPS и автоматическая публикация из `main`; компьютер владельца не нужен. [Установка на телефон, QR-код, лимиты и перенос прогресса](docs/DEPLOYMENT.md).
+
+**Публичный запуск:** [Landing page](https://kuretao.github.io/BoyaExamPrep/welcome/ru/) · [Поддержка](https://kuretao.github.io/BoyaExamPrep/#support) · [Маркетинговый комплект](marketing/README.md) · [Отчёт выпуска](docs/LAUNCH_READINESS.md). Все учебные функции бесплатны; реальные платежи выключены. Umami подключается только после добровольного согласия посетителя.
 
 **Локальный адрес:** [http://localhost:4173/](http://localhost:4173/). Проект находится в `~/Desktop/BoyaExamPrep`.
 
@@ -135,13 +137,13 @@ npm run test:e2e
 npm run audit:pinyin
 ```
 
-`check` запускает валидатор контента, Vitest, TypeScript и production build. Playwright использует Chrome по пути `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`; на другой машине задайте `CHROME_PATH` до исполняемого файла Chromium/Chrome. Тесты сами поднимают preview, если порт 4173 свободен.
+`check` запускает валидаторы учебных данных, локализации и маркетингового комплекта, Vitest, TypeScript и production build. Playwright использует Chrome по пути `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`; на другой машине задайте `CHROME_PATH` до исполняемого файла Chromium/Chrome. Тесты сами поднимают preview, если порт 4173 свободен.
 
 Подробные результаты: [TEST_REPORT.md](docs/TEST_REPORT.md). Источники и лицензии: [SOURCES.md](SOURCES.md). Снимки интерфейса: [desktop](docs/desktop.png), [mobile](docs/mobile.png), [dark](docs/dark.png).
 
-Публичная версия дополнительно проверена на GitHub Pages: [PRODUCTION_TEST_REPORT.md](docs/PRODUCTION_TEST_REPORT.md). Есть фактический экспорт/импорт между отдельными браузерными контекстами и внешние HTTP-измерения из трёх сетей материкового Китая. Текущий E2E-набор расширен до 32 проверок; результаты каждого деплоя доступны в GitHub Actions.
+Публичная версия дополнительно проверена на GitHub Pages: [PRODUCTION_TEST_REPORT.md](docs/PRODUCTION_TEST_REPORT.md). Есть фактический экспорт/импорт между отдельными браузерными контекстами и внешние HTTP-измерения из трёх сетей материкового Китая. Актуальные результаты desktop/mobile проверок и публикации HanziSprint перечислены в [LAUNCH_READINESS.md](docs/LAUNCH_READINESS.md); отчёты каждого деплоя доступны в GitHub Actions.
 
-Проверенный результат: **40 unit-тестов и 30 E2E-проверок пройдены**, production build успешен, офлайн-перезагрузка проверена. Итоговая автоматическая проверка структуры учебных данных: **0 ошибок**.
+Unit-набор: **46 проверок**. Проверки запуска также контролируют 2 119 учебных и 589 интерфейсных ключей в каждой из шести переводных локалей, сохранность китайских примеров и маркетинговые материалы. Семантическая корректность не доказывается полнотой ключей: [объём редакторской проверки](docs/I18N.md).
 
 ## Архитектура и расширение
 
@@ -164,3 +166,5 @@ React 19 + TypeScript + Vite, Tailwind CSS 4, Lucide, Hanzi Writer, vite-plugin-
 | `scripts/`, `tests/` | Валидаторы, локальный HTTPS, автоматические проверки |
 
 `vocabulary.txt` и `vocabulary-extra.txt` — исходные авторские заготовки; приложение читает `vocabulary-data.json`. Для изменения существующих материалов UI менять не нужно. Сохраняйте стабильные ID и порядок словаря: карточки привязаны к ID `w1…w434`. Новые записи добавляйте в конец. После редактирования запустите проверки и пересоберите приложение.
+
+Документы публичного продукта: [бренд](docs/BRAND.md), [платежи и QR](docs/SUPPORT_CONFIGURATION.md), [аналитика](docs/ANALYTICS.md), [языковые каталоги](docs/I18N.md), [добавление курсов](docs/COURSES.md), [исследование условий запуска](docs/LAUNCH_RESEARCH.md).

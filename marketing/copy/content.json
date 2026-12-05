@@ -1,0 +1,1905 @@
+{
+  "brand": "HanziSprint",
+  "url": "https://kuretao.github.io/BoyaExamPrep/",
+  "editorialDate": "2026-12-05",
+  "posts": {
+    "ru": [
+      {
+        "id": 1,
+        "title": "Одно предложение вместо длинного списка",
+        "route": "dictionary",
+        "body": "Сегодня достаточно научиться представляться: 我叫安娜。Wǒ jiào Ānnà. — «Меня зовут Анна». Подставьте своё имя после 叫 и произнесите фразу целиком. В HanziSprint я собираю короткую практику китайского: слова с примерами, карточки и диалоги. Приложением можно пользоваться бесплатно и без регистрации; это независимый учебный проект.",
+        "cta": "Откройте словарь и найдите 叫. Затем попробуйте представиться без подсказки."
+      },
+      {
+        "id": 2,
+        "title": "Помните перевод — а фразу можете собрать?",
+        "route": "cards",
+        "body": "学生 xuésheng — «учащийся, студент». Теперь добавим контекст: 我是学生。Wǒ shì xuésheng. — «Я студент». До переворота карточки попробуйте вспомнить не только перевод, но и всё предложение. Я использую такой шаг в HanziSprint: сначала попытка ответа, затем подсказка и честная оценка. Ошибка здесь полезна: она показывает, что повторить.",
+        "cta": "Попробуйте одну короткую сессию карточек. Оценивайте то, что вспомнили сами."
+      },
+      {
+        "id": 3,
+        "title": "Вопрос из одного дополнительного слова",
+        "route": "grammar",
+        "body": "你喝茶。Nǐ hē chá. — «Ты пьёшь чай». Добавляем 吗: 你喝茶吗？Nǐ hē chá ma? — «Ты пьёшь чай?» В таком вопросе ответ может быть утвердительным или отрицательным. 吗 не нужно добавлять к вопросу «кто?» или «где?» по этой же схеме. В HanziSprint правило можно сразу закрепить упражнением.",
+        "cta": "Составьте свой вопрос с 吗, а затем проверьте тему в грамматике."
+      },
+      {
+        "id": 4,
+        "title": "不 и 没: начните с двух конкретных примеров",
+        "route": "grammar",
+        "body": "我不喝咖啡。Wǒ bù hē kāfēi. — «Я не пью кофе». 我没吃早饭。Wǒ méi chī zǎofàn. — «Я не завтракал». В первом примере речь о привычке, во втором — о действии, которое не произошло. Это полезная отправная точка, а не правило «不 всегда настоящее, 没 всегда прошедшее». В моём тренажёре можно разбирать грамматику на предложениях, а не только по названиям времён.",
+        "cta": "Прочитайте оба примера вслух и найдите упражнения на отрицание."
+      },
+      {
+        "id": 5,
+        "title": "Фраза, которую удобно знать до поездки",
+        "route": "chat",
+        "body": "请问，洗手间在哪儿？Qǐngwèn, xǐshǒujiān zài nǎr? — «Скажите, пожалуйста, где туалет?» 请问 помогает вежливо начать вопрос, а 在哪儿 спрашивает о местоположении. В HanziSprint есть бытовые диалоги с выбором реплик. Это учебные сценарии, а не разговор с живым человеком — можно спокойно ошибаться и пробовать другую ветку.",
+        "cta": "Откройте диалоги и потренируйте одну бытовую ситуацию."
+      },
+      {
+        "id": 6,
+        "title": "Чай заказываем вместе со счётным словом",
+        "route": "dictionary",
+        "body": "我要一杯茶。Wǒ yào yì bēi chá. — «Я хочу одну чашку чая». 杯 bēi здесь считает чашки или стаканы. В сочетании 一杯 первый слог обычно произносится yì: тон 一 меняется перед первым тоном. Мы показываем pinyin, но лучше повторять всё короткое предложение. HanziSprint использует китайский голос вашего устройства; доступность и качество зависят от системы.",
+        "cta": "Найдите 茶, включите озвучивание и повторите фразу в своём темпе."
+      },
+      {
+        "id": 7,
+        "title": "Пять минут без связи — тоже время для практики",
+        "route": "cards",
+        "body": "我每天学习中文。Wǒ měitiān xuéxí Zhōngwén. — «Я каждый день учу китайский». 每天 означает «каждый день», но заниматься идеально каждый день не обязательно. HanziSprint работает офлайн после первоначальной загрузки и готовности кэша. Откройте его заранее, дождитесь индикатора офлайн-готовности и повторяйте карточки по дороге. Для звука без сети нужен локальный китайский голос.",
+        "cta": "Сначала дождитесь офлайн-готовности, затем попробуйте открыть карточки в авиарежиме."
+      },
+      {
+        "id": 8,
+        "title": "Иероглиф — не только картинка",
+        "route": "writing",
+        "body": "字 zì — «письменный знак, иероглиф»; 汉字 Hànzì — «китайские иероглифы». В HanziSprint можно посмотреть порядок черт и написать знак пальцем или мышью. Проверка черт помогает заметить порядок и направление; красивый почерк она не оценивает. Начните с одного знакомого иероглифа вместо длинного списка.",
+        "cta": "Откройте тренажёр письма: посмотрите анимацию, затем попробуйте сами."
+      },
+      {
+        "id": 9,
+        "title": "«Я знаю слово» бывает по-разному",
+        "route": "tones",
+        "body": "妈妈 māma — «мама», 马 mǎ — «лошадь». В 妈妈 второй слог обычно нейтральный; в 马 нужен третий тон. Разница в тоне меняет слово. В HanziSprint есть схемы тонов и прослушивание фраз. Запись собственного голоса доступна для сравнения на слух: приложение не выставляет автоматическую оценку произношения.",
+        "cta": "Прослушайте пример, повторите и сравните запись сами."
+      },
+      {
+        "id": 10,
+        "title": "Пробный экзамен нужен и для разбора ошибок",
+        "route": "exam",
+        "body": "现在几点？Xiànzài jǐ diǎn? — «Который сейчас час?» Если слова знакомы, но на вопросе хочется остановиться, это полезный сигнал для повторения. Я добавил в HanziSprint тренировочные экзамены с таймером и разбором. Их результат относится к заданиям приложения; это не официальный экзамен университета или HSK и не обещание сдачи.",
+        "cta": "Выберите подходящий диапазон, пройдите вариант и разберите одну ошибку до следующей попытки."
+      },
+      {
+        "id": 11,
+        "title": "Нужна медленная речь? Скажите об этом",
+        "route": "chat",
+        "body": "可以慢一点吗？Kěyǐ màn yì diǎn ma? — «Можно немного помедленнее?» 一点 здесь смягчает просьбу: «немного». Это полезная фраза для настоящего разговора, а не признание неудачи. В HanziSprint можно пройти учебный диалог с подсказками, затем повторить без образца ответа.",
+        "cta": "Сохраните фразу и попробуйте один диалог в режиме обучения."
+      },
+      {
+        "id": 12,
+        "title": "Где вы занимаетесь?",
+        "route": "grammar",
+        "body": "我在图书馆学习。Wǒ zài túshūguǎn xuéxí. — «Я занимаюсь в библиотеке». Здесь 在图书馆 сообщает место и стоит перед 学习. Для первой практики сохраните эту структуру и замените место: 我在家学习。Wǒ zài jiā xuéxí. — «Я занимаюсь дома». Так одно правило превращается в две собственные фразы.",
+        "cta": "Откройте грамматику и найдите примеры с 在."
+      },
+      {
+        "id": 13,
+        "title": "Кому принадлежит книга?",
+        "route": "grammar",
+        "body": "这本书是我的。Zhè běn shū shì wǒ de. — «Эта книга моя». После 我的 не обязательно повторять 书, когда из контекста понятно, о чём речь. А 本 běn — счётное слово для книг. В HanziSprint такие небольшие конструкции соседствуют с примерами и упражнениями: можно разобрать одну и сразу применить.",
+        "cta": "Придумайте ответ на вопрос «Чья это книга?» и проверьте конструкцию с 的."
+      },
+      {
+        "id": 14,
+        "title": "Не оставляйте прогресс только на одном телефоне",
+        "route": "settings",
+        "body": "我的手机 wǒ de shǒujī — «мой телефон». В HanziSprint учебный прогресс хранится на вашем устройстве, без аккаунта. Это удобно, но очистка данных браузера может удалить результаты. В настройках есть экспорт и импорт JSON: сохраните копию в своём хранилище и перенесите её на другое устройство. Автоматической облачной синхронизации сейчас нет.",
+        "cta": "После сегодняшнего занятия экспортируйте резервную копию прогресса."
+      },
+      {
+        "id": 15,
+        "title": "Небольшой план на завтра",
+        "route": "sprint",
+        "body": "明天见！Míngtiān jiàn! — «До завтра!» А что вы хотите повторить завтра: слова, грамматику или один диалог? В HanziSprint есть Exam Sprint на 1, 3, 7 и 14 дней. План помогает распределить повторение, но не заменяет программу преподавателя и не гарантирует результат экзамена. Начните с доступного вам времени.",
+        "cta": "Выберите длительность спринта и посмотрите первый шаг."
+      },
+      {
+        "id": 16,
+        "title": "Прослушать дважды — нормальная стратегия",
+        "route": "tones",
+        "body": "请再说一遍。Qǐng zài shuō yí biàn. — «Повторите, пожалуйста, ещё раз». 遍 biàn считает полный повтор действия. Перед четвёртым тоном в 一遍 слышим yí. В аудиопрактике HanziSprint можно менять скорость. Сначала попробуйте понять смысл без текста; после просмотра текста прослушайте ещё раз.",
+        "cta": "Проведите один короткий цикл: слушаю → проверяю → слушаю снова."
+      },
+      {
+        "id": 17,
+        "title": "Три разных слова для «хочу / умею / люблю»",
+        "route": "dictionary",
+        "body": "我想去中国。Wǒ xiǎng qù Zhōngguó. — «Я хочу поехать в Китай». 我会说中文。Wǒ huì shuō Zhōngwén. — «Я умею говорить по-китайски». 我喜欢看书。Wǒ xǐhuan kàn shū. — «Я люблю читать». 想, 会 и 喜欢 помогают сказать разные вещи. Сохраните пример, который нужен именно вам, и проговорите его без перевода.",
+        "cta": "Найдите эти три слова в словаре и сравните примеры."
+      },
+      {
+        "id": 18,
+        "title": "Результат контрольной — отправная точка",
+        "route": "tests",
+        "body": "我不知道。Wǒ bù zhīdào. — «Я не знаю». В учебной практике это хороший честный ответ: он точнее показывает пробел, чем случайная догадка. В моём бесплатном HanziSprint есть короткие контрольные и разбор заданий. После попытки выберите одну слабую тему; повторять всё сразу необязательно.",
+        "cta": "Пройдите небольшую контрольную и запишите один следующий шаг."
+      },
+      {
+        "id": 19,
+        "title": "Самостоятельная практика рядом с учебником",
+        "route": "dictionary",
+        "body": "我学过中文。Wǒ xuéguo Zhōngwén. — «Я уже изучал китайский». 过 здесь указывает на опыт. Если возвращаетесь к занятиям, начать можно с знакомых слов и одного диалога. HanziSprint — мой независимый проект с оригинальными тематическими заданиями. Это не официальный продукт издательства Boya или университета и не полная цифровая копия учебника.",
+        "cta": "Откройте бесплатный тренажёр и выберите посильную тему."
+      },
+      {
+        "id": 20,
+        "title": "Что в тренажёре действительно мешает учиться?",
+        "route": "dashboard",
+        "body": "别着急。Bié zháojí. — «Не торопись / не волнуйся». Хорошее напоминание и ученику, и разработчику. Я делаю HanziSprint бесплатным учебным инструментом без рекламы и обязательной регистрации. Хочу понять реальные затруднения: слишком длинные задания, непонятная инструкция или неудобный экран? Если решите поделиться, не отправляйте личные данные или резервную копию прогресса.",
+        "cta": "Попробуйте один раздел. В комментарии к этой публикации можно описать один конкретный неудобный момент."
+      }
+    ],
+    "en": [
+      {
+        "id": 1,
+        "title": "Start with a sentence you can actually use",
+        "route": "dictionary",
+        "body": "我叫安娜。Wǒ jiào Ānnà. means “My name is Anna.” Replace 安娜 with your name, then try saying the sentence without looking. I’m building HanziSprint around small pieces of Chinese practice: examples, flashcards, grammar and conversations. It is an independent project, free to use without an account.",
+        "cta": "Open the dictionary and try one useful sentence today."
+      },
+      {
+        "id": 2,
+        "title": "Before you flip the card",
+        "route": "cards",
+        "body": "学生 xuésheng means “student.” Can you make a sentence with it? 我是学生。Wǒ shì xuésheng. — “I’m a student.” Give yourself a moment to retrieve the answer before revealing it. HanziSprint’s flashcards let you rate what you remembered and revisit vocabulary over time. A difficult card is information, not a verdict on your ability.",
+        "cta": "Try a short set, and rate your recall honestly."
+      },
+      {
+        "id": 3,
+        "title": "A tiny word that asks a question",
+        "route": "grammar",
+        "body": "你喝茶。Nǐ hē chá. — “You drink tea.” 你喝茶吗？Nǐ hē chá ma? — “Do you drink tea?” In this pattern, 吗 turns the statement into a yes/no question. It is not a universal ending for every question: a question containing “who” or “where” works differently. I’ve put examples and exercises together in HanziSprint.",
+        "cta": "Make your own 吗 question, then practise the pattern."
+      },
+      {
+        "id": 4,
+        "title": "Two negatives, two useful examples",
+        "route": "grammar",
+        "body": "我不喝咖啡。Wǒ bù hē kāfēi. — “I don’t drink coffee.” 我没吃早饭。Wǒ méi chī zǎofàn. — “I haven’t had breakfast.” The first describes a habit; the second says an action hasn’t happened. Avoid turning this into “不 = present, 没 = past”: the grammar is more flexible than that. Start with the meaning of each sentence.",
+        "cta": "Compare both examples in HanziSprint’s grammar practice."
+      },
+      {
+        "id": 5,
+        "title": "A useful first question on a trip",
+        "route": "chat",
+        "body": "请问，洗手间在哪儿？Qǐngwèn, xǐshǒujiān zài nǎr? — “Excuse me, where is the restroom?” 请问 is a polite way to begin a question. In HanziSprint, everyday dialogue practice lets you choose replies and explore different branches. These are authored learning scenarios, so you can pause and try again without keeping a real person waiting.",
+        "cta": "Try one conversation with hints, then replay it without them."
+      },
+      {
+        "id": 6,
+        "title": "Order tea with its measure word",
+        "route": "dictionary",
+        "body": "我要一杯茶。Wǒ yào yì bēi chá. — “I’d like a cup of tea.” 杯 bēi counts cups or glasses. Listen for yì in 一杯: 一 changes tone here. HanziSprint uses your device’s Chinese speech voice, so voice availability and quality vary. For a useful practice step, repeat the whole sentence instead of isolating each syllable.",
+        "cta": "Find 茶, play an example and repeat at a comfortable pace."
+      },
+      {
+        "id": 7,
+        "title": "A little practice when the connection disappears",
+        "route": "cards",
+        "body": "我每天学习中文。Wǒ měitiān xuéxí Zhōngwén. — “I study Chinese every day.” 每天 means “every day,” but your routine does not need to be perfect. HanziSprint can work offline after its first load and caching are complete. A local Chinese voice is needed for offline speech. Load it before travelling, rather than discovering that you need it after losing your connection.",
+        "cta": "Wait for offline readiness, then try a card session in airplane mode."
+      },
+      {
+        "id": 8,
+        "title": "Watch a character, then write it",
+        "route": "writing",
+        "body": "字 zì means a written character; 汉字 Hànzì means Chinese characters. HanziSprint shows stroke animations and lets you practise with a finger or mouse. Stroke checking helps you notice order and direction. It does not judge artistic handwriting. One character, observed carefully and then written from memory, is a manageable place to begin.",
+        "cta": "Open writing practice and try one familiar character."
+      },
+      {
+        "id": 9,
+        "title": "The tone is part of the word",
+        "route": "tones",
+        "body": "妈妈 māma means “mum”; 马 mǎ means “horse.” The second syllable in 妈妈 is normally neutral, while 马 has a third tone. HanziSprint includes tone diagrams, listening and a recording tool for your own comparison. It does not automatically grade your accent or pronunciation.",
+        "cta": "Listen, repeat, and compare your recording yourself."
+      },
+      {
+        "id": 10,
+        "title": "What will you review after a practice exam?",
+        "route": "exam",
+        "body": "现在几点？Xiànzài jǐ diǎn? — “What time is it?” Recognising the words and answering under time pressure can feel different. HanziSprint has timed practice exams and a review of your answers. Scores describe performance on these exercises; they are not an official university or HSK score and do not predict a guaranteed pass.",
+        "cta": "Choose a suitable range, take a practice exam and review one mistake carefully."
+      },
+      {
+        "id": 11,
+        "title": "You can ask someone to slow down",
+        "route": "chat",
+        "body": "可以慢一点吗？Kěyǐ màn yì diǎn ma? — “Could you slow down a little?” 一点 means “a little” here and softens the request. Keep this sentence available for real conversations. In HanziSprint, try a dialogue with learning hints first, then return without looking at the sample answer.",
+        "cta": "Practise asking for a slower pace before you need to."
+      },
+      {
+        "id": 12,
+        "title": "Put the place before the action",
+        "route": "grammar",
+        "body": "我在图书馆学习。Wǒ zài túshūguǎn xuéxí. — “I study in the library.” In this sentence, 在图书馆 gives the location before 学习. Change just the place: 我在家学习。Wǒ zài jiā xuéxí. — “I study at home.” Two personal examples can make a grammar pattern easier to use than a rule alone.",
+        "cta": "Find 在 in the grammar section and build a sentence about your own routine."
+      },
+      {
+        "id": 13,
+        "title": "You don’t have to say “book” twice",
+        "route": "grammar",
+        "body": "这本书是我的。Zhè běn shū shì wǒ de. — “This book is mine.” In context, 我的 can stand for “mine,” without repeating 书. 本 běn is the measure word used here for books. HanziSprint pairs explanations with exercises so you can try a small pattern as soon as you read it.",
+        "cta": "Say whose book it is, then practise the 的 pattern."
+      },
+      {
+        "id": 14,
+        "title": "Your progress deserves a backup",
+        "route": "settings",
+        "body": "我的手机 wǒ de shǒujī means “my phone.” Your HanziSprint progress lives on your device, without an account. Clearing browser data can remove it. Export a JSON backup in Settings and import it on another device when needed. There is no automatic cloud sync, so keep a copy somewhere you control.",
+        "cta": "After your next study session, export a progress backup."
+      },
+      {
+        "id": 15,
+        "title": "A plan that fits the time you have",
+        "route": "sprint",
+        "body": "明天见！Míngtiān jiàn! — “See you tomorrow!” Decide what you want to return to: vocabulary, grammar, or a conversation. HanziSprint offers 1-, 3-, 7- and 14-day review sprints. They organise practice; they do not replace your teacher’s syllabus or guarantee an exam result.",
+        "cta": "Choose a sprint length and look at the first step."
+      },
+      {
+        "id": 16,
+        "title": "Listening twice is a valid strategy",
+        "route": "tones",
+        "body": "请再说一遍。Qǐng zài shuō yí biàn. — “Please say it again.” 遍 counts a complete repetition, and 一 is pronounced yí before its fourth tone. In HanziSprint, you can adjust playback speed. Try listening without the text, check what you missed, then listen again with that context.",
+        "cta": "Try one listen → check → listen cycle."
+      },
+      {
+        "id": 17,
+        "title": "Wanting, knowing how, and liking",
+        "route": "dictionary",
+        "body": "我想去中国。Wǒ xiǎng qù Zhōngguó. — “I want to go to China.” 我会说中文。Wǒ huì shuō Zhōngwén. — “I can speak Chinese.” 我喜欢看书。Wǒ xǐhuan kàn shū. — “I like reading.” 想, 会 and 喜欢 do different jobs. Pick the sentence you would actually use and practise saying it without translating word by word.",
+        "cta": "Look up the three words and compare their examples."
+      },
+      {
+        "id": 18,
+        "title": "“I don’t know” can be a useful result",
+        "route": "tests",
+        "body": "我不知道。Wǒ bù zhīdào. — “I don’t know.” In practice, an honest gap tells you more than a lucky guess. I built short quizzes into HanziSprint so you can find something specific to review. After a quiz, choose one weak area and work on it before starting another attempt.",
+        "cta": "Take a short quiz and write down one next step."
+      },
+      {
+        "id": 19,
+        "title": "Returning to Chinese after a break?",
+        "route": "dictionary",
+        "body": "我学过中文。Wǒ xuéguo Zhōngwén. — “I have studied Chinese before.” 过 marks experience here. A few familiar words and one short dialogue can help you restart. HanziSprint is my independent project with original thematic exercises. It is not an official Boya or university product, and it is not a complete digital copy of a textbook.",
+        "cta": "Open the free practice app and choose a comfortable starting point."
+      },
+      {
+        "id": 20,
+        "title": "Tell me where the practice gets awkward",
+        "route": "dashboard",
+        "body": "别着急。Bié zháojí. — “Don’t rush / don’t worry.” A useful reminder for learners and developers. I’m building HanziSprint as a free study tool without advertising or a required account. If an instruction is confusing or a screen makes practice awkward, a specific example helps. Please leave out personal details and do not share your progress backup.",
+        "cta": "Try one section. If you want, describe one concrete issue in a reply to this post."
+      }
+    ],
+    "zh": [
+      {
+        "id": 1,
+        "title": "先学一句真正用得上的中文",
+        "route": "dictionary",
+        "body": "我叫安娜。Wǒ jiào Ānnà. 意思是“My name is Anna”。把“安娜”换成自己的名字，再试着不看提示说一遍。我正在开发 HanziSprint，把词汇例句、卡片、语法和对话练习放在一个地方。它是独立学习项目，免费使用，无需注册账号。",
+        "cta": "打开词典，今天先练好一句自我介绍。"
+      },
+      {
+        "id": 2,
+        "title": "翻开卡片前，先给自己一点时间",
+        "route": "cards",
+        "body": "学生 xuésheng，意思是“student”。试着把它放进句子：我是学生。Wǒ shì xuésheng. 看见词就翻答案，和自己想起答案，是两种不同的练习。HanziSprint 的卡片可以根据记忆情况安排复习。忘记一个词不代表学不好，它只是提醒你：这里还需要练习。",
+        "cta": "试一小组卡片，按实际记住的程度给自己评分。"
+      },
+      {
+        "id": 3,
+        "title": "一个“吗”，把陈述变成提问",
+        "route": "grammar",
+        "body": "你喝茶。Nǐ hē chá. 你喝茶吗？Nǐ hē chá ma? 在这个句型中，句末加“吗”就变成了是非问句。但“吗”不是所有问句都需要的结尾；带“谁”“哪儿”等疑问词的问句，不能照搬这个办法。HanziSprint 把简短说明和练习放在一起，学完就能试一试。",
+        "cta": "用“吗”造一个自己的问句，再打开语法练习核对。"
+      },
+      {
+        "id": 4,
+        "title": "“不”和“没”，先从意思不同的例句开始",
+        "route": "grammar",
+        "body": "我不喝咖啡。Wǒ bù hē kāfēi. 表示一种习惯或选择。我没吃早饭。Wǒ méi chī zǎofàn. 表示吃早饭这件事没有发生。不要简单记成“不是现在，没是过去”。先理解具体句子的意思，再逐步学习更多用法。我的 HanziSprint 也采用例句加练习的方式。",
+        "cta": "读一遍这两个例子，再练习否定句。"
+      },
+      {
+        "id": 5,
+        "title": "出门前，可以先练会这一句",
+        "route": "chat",
+        "body": "请问，洗手间在哪儿？Qǐngwèn, xǐshǒujiān zài nǎr? “请问”让提问更有礼貌，“在哪儿”询问位置。HanziSprint 提供日常情境对话，可以选择不同回答，看看对话如何继续。它们是编写好的学习场景，不是真人聊天；你可以停下来想，也可以重新尝试。",
+        "cta": "先带提示练一个情境，再试一次不看示范回答。"
+      },
+      {
+        "id": 6,
+        "title": "点茶的时候，别漏掉量词",
+        "route": "dictionary",
+        "body": "我要一杯茶。Wǒ yào yì bēi chá. “杯”bēi 在这里是量词。注意“一杯”的“一”通常读 yì，这是“一”的变调。HanziSprint 使用设备提供的中文语音，声音是否可用、效果如何，会因系统而异。练习时可以先听完整句子，再跟读，而不是只记单个音节。",
+        "cta": "在词典里找到“茶”，听一个例句，再按自己的节奏跟读。"
+      },
+      {
+        "id": 7,
+        "title": "没有网络，也可以安排一点复习",
+        "route": "cards",
+        "body": "我每天学习中文。Wǒ měitiān xuéxí Zhōngwén. “每天”就是“every day”，但学习计划不必追求完美。HanziSprint 首次加载并完成缓存后，可以离线使用。离线朗读还需要设备安装本地中文语音。出发前先打开应用，等离线准备完成，再在路上复习。",
+        "cta": "确认离线可用后，试着在飞行模式下练一组卡片。"
+      },
+      {
+        "id": 8,
+        "title": "看懂笔顺，再自己写一遍",
+        "route": "writing",
+        "body": "字 zì，指书写符号；汉字 Hànzì，就是中文使用的汉字。HanziSprint 可以播放笔顺，也可以用手指或鼠标练写。笔画检查帮助你注意顺序和方向，不是书法打分。先选一个熟悉的字：看一遍动画，关掉提示，再写一次。",
+        "cta": "打开写字练习，从一个字开始。"
+      },
+      {
+        "id": 9,
+        "title": "声调也是词的一部分",
+        "route": "tones",
+        "body": "妈妈 māma，第二个“妈”通常读轻声；马 mǎ，则是第三声。同样的声母和韵母，声调不同，意思也可能不同。HanziSprint 有声调示意、例句朗读和录音回听功能。录音用于自己比较，应用不会自动判断口音好坏，也不会给发音打分。",
+        "cta": "听一次、跟读一次，再自己比较录音。"
+      },
+      {
+        "id": 10,
+        "title": "做完练习考试，先看一道错题",
+        "route": "exam",
+        "body": "现在几点？Xiànzài jǐ diǎn? 认识这些词，和在限时练习里快速理解它们，并不完全一样。HanziSprint 提供带计时和讲解的练习考试。分数只反映这套练习中的表现，不是大学或 HSK 的官方成绩，也不保证正式考试通过。",
+        "cta": "选合适的范围做一套练习，再认真分析一道错题。"
+      },
+      {
+        "id": 11,
+        "title": "听不清时，可以礼貌地请对方放慢",
+        "route": "chat",
+        "body": "可以慢一点吗？Kěyǐ màn yì diǎn ma? “一点”在这里表示程度，也让请求更委婉。这句话在真实交流中很实用。HanziSprint 的对话练习可以先看提示，再不看参考回答重练，给自己留一点思考时间。",
+        "cta": "把这句请求读熟，再练一个日常对话。"
+      },
+      {
+        "id": 12,
+        "title": "先说地点，再说动作",
+        "route": "grammar",
+        "body": "我在图书馆学习。Wǒ zài túshūguǎn xuéxí. 这里“在图书馆”放在“学习”前面，说明动作发生的地点。换一个地点就有新句子：我在家学习。Wǒ zài jiā xuéxí. 用自己的生活造句，比只背结构名称更具体。",
+        "cta": "在语法部分找到“在”的例句，写一句自己的日常安排。"
+      },
+      {
+        "id": 13,
+        "title": "“这本书是我的”为什么不用再说一次“书”？",
+        "route": "grammar",
+        "body": "这本书是我的。Zhè běn shū shì wǒ de. 当上下文已经清楚时，“我的”后面可以不再重复“书”。“本”běn 是这里用于书的量词。HanziSprint 用简短说明配合练习，帮助学习者把一个小结构真正用起来。",
+        "cta": "试着回答“这是谁的书？”，再练习“的”的用法。"
+      },
+      {
+        "id": 14,
+        "title": "学习记录，也值得留一份备份",
+        "route": "settings",
+        "body": "我的手机 wǒ de shǒujī，意思是“my phone”。HanziSprint 不要求注册，学习记录保存在使用的设备上。如果清除浏览器数据，记录可能丢失。你可以在设置里导出 JSON 备份，也可以把它导入另一台设备。目前没有自动云同步，请把备份保存在自己控制的位置。",
+        "cta": "今天练习结束后，导出一次学习进度。"
+      },
+      {
+        "id": 15,
+        "title": "明天练什么，今天先选好",
+        "route": "sprint",
+        "body": "明天见！Míngtiān jiàn! 明天回来时，你想复习词汇、语法，还是练一个对话？HanziSprint 提供 1、3、7、14 天的复习计划，帮助安排练习。计划不替代老师的教学要求，也不承诺考试成绩。先按自己能投入的时间选择。",
+        "cta": "选一个复习周期，看看第一步要做什么。"
+      },
+      {
+        "id": 16,
+        "title": "再听一遍，不是失败",
+        "route": "tones",
+        "body": "请再说一遍。Qǐng zài shuō yí biàn. “遍”表示动作从头到尾的一次重复；“一”在第四声“遍”前读 yí。HanziSprint 支持调整朗读速度。可以先不看文字听一次，再核对文本，最后带着理解重新听。",
+        "cta": "试一个简单循环：先听、核对、再听。"
+      },
+      {
+        "id": 17,
+        "title": "“想”“会”“喜欢”，说的是不同的事",
+        "route": "dictionary",
+        "body": "我想去中国。Wǒ xiǎng qù Zhōngguó. 表达愿望。我会说中文。Wǒ huì shuō Zhōngwén. 表达掌握的技能。我喜欢看书。Wǒ xǐhuan kàn shū. 表达喜好。把三个词放进完整句子，更容易分清它们的作用。选一句与你有关的，再脱离翻译说一遍。",
+        "cta": "在词典里查这三个词，比较各自的例句。"
+      },
+      {
+        "id": 18,
+        "title": "“我不知道”，也能帮你找到下一步",
+        "route": "tests",
+        "body": "我不知道。Wǒ bù zhīdào. 练习时，诚实地发现不会的地方，比碰巧猜对更能说明问题。我在 HanziSprint 里加入了短测验和题目讲解。做完后不必马上重刷整套题，先挑一个薄弱点复习就可以。",
+        "cta": "做一次短测验，写下接下来要复习的一件事。"
+      },
+      {
+        "id": 19,
+        "title": "中断了一段时间，还可以从熟悉的内容重新开始",
+        "route": "dictionary",
+        "body": "我学过中文。Wǒ xuéguo Zhōngwén. “过”在这里表示曾经有过学习中文的经历。如果你正在重新开始，可以先复习几个熟悉的词，再练一个短对话。HanziSprint 是我制作的独立项目，使用原创主题练习，不是《博雅汉语》出版社或大学的官方产品，也不是整本教材的电子复制版。",
+        "cta": "打开免费练习工具，选一个适合自己的起点。"
+      },
+      {
+        "id": 20,
+        "title": "哪一步操作让你不想继续练习？",
+        "route": "dashboard",
+        "body": "别着急。Bié zháojí. 这句话也提醒我：把工具做好，需要认真处理具体问题。我正在把 HanziSprint 做成免费、无广告、无需强制注册的学习工具。如果说明不好懂，或某个页面操作不方便，具体例子会很有帮助。反馈时请不要附上个人信息或学习记录备份。",
+        "cta": "试用一个部分；如果愿意，可以在这条帖子的评论里描述一个具体问题。"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": 1,
+      "title": "Представьтесь за одну фразу",
+      "chinese": "我叫安娜。",
+      "pinyin": "Wǒ jiào Ānnà.",
+      "ru": "Меня зовут Анна.",
+      "en": "My name is Anna.",
+      "note": "叫 jiào в этом предложении вводит имя. 安娜 — пример имени, а не данные пользователя.",
+      "route": "dictionary",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Карточка имени «Анна» меняется на «安娜».",
+          "screen": "Как представиться по-китайски?",
+          "voice": "Как представиться по-китайски?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我叫安娜。 / Wǒ jiào Ānnà. / Меня зовут Анна.",
+          "voice": "我叫安娜。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "我叫 + имя",
+          "voice": "После 我叫 назовите своё имя. Здесь 叫 означает «зовут»."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Напечатайте своё имя на бумаге; рядом оставьте 我叫.",
+          "screen": "Назовите своё имя без подсказки",
+          "voice": "Подставьте своё имя и произнесите всю фразу."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Найдите 叫 в словаре",
+          "voice": "Найдите 叫 в словаре"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #dictionary с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Найдите 叫 в словаре",
+      "caption": "Начните с фразы, которая нужна именно вам. HanziSprint — бесплатная самостоятельная практика без аккаунта."
+    },
+    {
+      "id": 2,
+      "title": "Не спешите переворачивать карточку",
+      "chinese": "我是学生。",
+      "pinyin": "Wǒ shì xuésheng.",
+      "ru": "Я студент.",
+      "en": "I am a student.",
+      "note": "学生 — учащийся, включая школьника или студента. 生 в 学生 обычно нейтральный.",
+      "route": "cards",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Карточка 学生 закрывает перевод на две секунды.",
+          "screen": "Вспомнить — до подсказки",
+          "voice": "Вспомнить — до подсказки"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我是学生。 / Wǒ shì xuésheng. / Я студент.",
+          "voice": "我是学生。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "学生 → 我是学生",
+          "voice": "学生 — студент или учащийся. Добавьте 我是 и получите предложение."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать карточку: пауза, ответ, затем честная оценка.",
+          "screen": "Сначала ответ → потом проверка",
+          "voice": "Не угадывайте по ответу. Попробуйте вспомнить, затем переверните карточку."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Попробуйте короткую сессию карточек",
+          "voice": "Попробуйте короткую сессию карточек"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #cards с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Попробуйте короткую сессию карточек",
+      "caption": "Одна попытка вспомнить важнее красивой статистики. Показываем реальную сессию, без выдуманных результатов."
+    },
+    {
+      "id": 3,
+      "title": "Один слог превращает фразу в вопрос",
+      "chinese": "你喝茶吗？",
+      "pinyin": "Nǐ hē chá ma?",
+      "ru": "Ты пьёшь чай?",
+      "en": "Do you drink tea?",
+      "note": "吗 используется здесь в вопросе да/нет. В вопросах с 谁/哪儿 такое добавление обычно не нужно.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "В конце 你喝茶 появляется отдельная плитка 吗.",
+          "screen": "Что изменит один слог?",
+          "voice": "Что изменит один слог?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "你喝茶吗？ / Nǐ hē chá ma? / Ты пьёшь чай?",
+          "voice": "你喝茶吗？"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "你喝茶。→ 你喝茶吗？",
+          "voice": "Добавим 吗 к этому утверждению: получится вопрос «Ты пьёшь чай?»."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать правило 吗 и один пример, не прокручивая быстро.",
+          "screen": "Какой ответ вы бы дали?",
+          "voice": "Это вопрос да или нет. Попробуйте задать его вслух."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Откройте тему 吗",
+          "voice": "Откройте тему 吗"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Откройте тему 吗",
+      "caption": "Маленький слог, полезная конструкция. Не добавляйте 吗 автоматически ко всем вопросам."
+    },
+    {
+      "id": 4,
+      "title": "不: говорить о привычке",
+      "chinese": "我不喝咖啡。",
+      "pinyin": "Wǒ bù hē kāfēi.",
+      "ru": "Я не пью кофе.",
+      "en": "I do not drink coffee.",
+      "note": "不 перед 喝 сохраняет четвёртый тон. Пример про привычку, а не полное описание всех случаев 不.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Чашка кофе появляется рядом с фразой без 不; затем добавляется 不.",
+          "screen": "Как сказать «не пью кофе»?",
+          "voice": "Как сказать «не пью кофе»?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我不喝咖啡。 / Wǒ bù hē kāfēi. / Я не пью кофе.",
+          "voice": "我不喝咖啡。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "我 + 不 + 喝咖啡",
+          "voice": "Здесь 不 отрицает привычку: я не пью кофе."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "В грамматике остановиться на отрицательном примере.",
+          "screen": "А чай вы пьёте?",
+          "voice": "Замените 咖啡 на 茶, если хотите сказать «Я не пью чай»."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Повторите отрицание в грамматике",
+          "voice": "Повторите отрицание в грамматике"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Повторите отрицание в грамматике",
+      "caption": "Учимся на конкретном примере. Не сводим 不 и 没 только к настоящему и прошедшему времени."
+    },
+    {
+      "id": 5,
+      "title": "没: действие не произошло",
+      "chinese": "我没吃早饭。",
+      "pinyin": "Wǒ méi chī zǎofàn.",
+      "ru": "Я не завтракал.",
+      "en": "I have not had breakfast.",
+      "note": "没 отрицает совершение действия в этом контексте. 早饭 — завтрак.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Пустая тарелка; крупно 吃早饭, затем перед ней 没.",
+          "screen": "Завтрак не состоялся — как сказать?",
+          "voice": "Завтрак не состоялся — как сказать?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我没吃早饭。 / Wǒ méi chī zǎofàn. / Я не завтракал.",
+          "voice": "我没吃早饭。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "没 + 吃早饭",
+          "voice": "吃早饭 — завтракать. 没 показывает: в этом случае действие не произошло."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Сопоставить два титра: 不喝咖啡 / 没吃早饭.",
+          "screen": "Не привычка, а этот случай",
+          "voice": "Произнесите фразу целиком и объясните себе её смысл."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Сравните 不 и 没",
+          "voice": "Сравните 不 и 没"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Сравните 不 и 没",
+      "caption": "Два отрицания лучше разбирать в контексте. Ещё примеры — в бесплатной практике HanziSprint."
+    },
+    {
+      "id": 6,
+      "title": "Вежливый вопрос в новом городе",
+      "chinese": "请问，洗手间在哪儿？",
+      "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+      "ru": "Скажите, пожалуйста, где туалет?",
+      "en": "Excuse me, where is the restroom?",
+      "note": "哪儿 nǎr — один эризованный слог. 请问 — вежливое начало вопроса.",
+      "route": "chat",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Указатели «洗手间» и вопросительный знак; без съёмки прохожих.",
+          "screen": "Эту фразу удобно знать заранее",
+          "voice": "Эту фразу удобно знать заранее"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "请问，洗手间在哪儿？ / Qǐngwèn, xǐshǒujiān zài nǎr? / Скажите, пожалуйста, где туалет?",
+          "voice": "请问，洗手间在哪儿？"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "请问 + место + 在哪儿？",
+          "voice": "请问 — вежливое начало. 洗手间在哪儿 — где туалет?"
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Запустить бытовой диалог; показать один выбор реплики.",
+          "screen": "Скажите вопрос целиком",
+          "voice": "Прочитайте сначала с pinyin, затем закройте его."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Потренируйте бытовой диалог",
+          "voice": "Потренируйте бытовой диалог"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #chat с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Потренируйте бытовой диалог",
+      "caption": "Диалоги в HanziSprint — учебные сценарии с разными ветками. Их можно спокойно повторять."
+    },
+    {
+      "id": 7,
+      "title": "Сколько это стоит?",
+      "chinese": "多少钱？",
+      "pinyin": "Duōshao qián?",
+      "ru": "Сколько стоит?",
+      "en": "How much is it?",
+      "note": "少 в 多少 обычно нейтральный. Цена на экране — учебный пример, не стоимость приложения.",
+      "route": "chat",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Титр 多少钱？ рядом с нейтральным рисунком яблока без бренда магазина.",
+          "screen": "Нужны всего три иероглифа",
+          "voice": "Нужны всего три иероглифа"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "多少钱？ / Duōshao qián? / Сколько стоит?",
+          "voice": "多少钱？"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "多少 + 钱",
+          "voice": "多少 — сколько. 钱 — деньги. Вместе: сколько стоит?"
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать карточку вопроса и паузу для ответа зрителя.",
+          "screen": "多少钱？",
+          "voice": "Попробуйте спросить вслух, не читая перевод."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Откройте разговорную практику",
+          "voice": "Откройте разговорную практику"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #chat с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Откройте разговорную практику",
+      "caption": "Простая фраза для реальной ситуации. Сам HanziSprint бесплатен; ценник в ролике не нужен."
+    },
+    {
+      "id": 8,
+      "title": "Закажите чашку чая",
+      "chinese": "我要一杯茶。",
+      "pinyin": "Wǒ yào yì bēi chá.",
+      "ru": "Я хочу одну чашку чая.",
+      "en": "I would like a cup of tea.",
+      "note": "杯 — счётное слово для чашек/стаканов. 一 перед первым тоном 杯 произносится yì.",
+      "route": "dictionary",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Три плитки 我要 / 一杯 / 茶 складываются рядом с чашкой.",
+          "screen": "Чего не хватает между 一 и 茶?",
+          "voice": "Чего не хватает между 一 и 茶?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我要一杯茶。 / Wǒ yào yì bēi chá. / Я хочу одну чашку чая.",
+          "voice": "我要一杯茶。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "一杯茶 · yì bēi chá",
+          "voice": "杯 считает чашки или стаканы. 一杯茶 — одна чашка чая."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Найти 茶 в словаре; показать пример и кнопку озвучивания.",
+          "screen": "Повторите всё предложение",
+          "voice": "Слушайте фразу целиком, затем повторите в удобном темпе."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Найдите 茶 в словаре",
+          "voice": "Найдите 茶 в словаре"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #dictionary с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Найдите 茶 в словаре",
+      "caption": "Счётное слово проще запомнить вместе с предметом. Звук зависит от китайского голоса на устройстве."
+    },
+    {
+      "id": 9,
+      "title": "Расскажите о том, что любите",
+      "chinese": "我喜欢看书。",
+      "pinyin": "Wǒ xǐhuan kàn shū.",
+      "ru": "Я люблю читать.",
+      "en": "I like reading.",
+      "note": "欢 в 喜欢 обычно нейтральный. 看书 — читать книги, а не просто смотреть на книгу.",
+      "route": "dictionary",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Открытая книга и три блока 我 / 喜欢 / 看书.",
+          "screen": "喜欢 — что идёт дальше?",
+          "voice": "喜欢 — что идёт дальше?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我喜欢看书。 / Wǒ xǐhuan kàn shū. / Я люблю читать.",
+          "voice": "我喜欢看书。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "喜欢 + занятие",
+          "voice": "喜欢 — любить, нравиться. 看书 — читать. Получается «Я люблю читать»."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать словарную статью 喜欢 и проговорить пример.",
+          "screen": "Назовите занятие, которое любите",
+          "voice": "Сначала повторите пример, затем подумайте о своей фразе."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Найдите 喜欢 в словаре",
+          "voice": "Найдите 喜欢 в словаре"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #dictionary с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Найдите 喜欢 в словаре",
+      "caption": "Не просто слово «любить», а маленькое предложение о себе."
+    },
+    {
+      "id": 10,
+      "title": "Спросите день недели",
+      "chinese": "今天星期几？",
+      "pinyin": "Jīntiān xīngqī jǐ?",
+      "ru": "Какой сегодня день недели?",
+      "en": "What day of the week is it today?",
+      "note": "星期几 спрашивает день недели; 几月几号 — дату. Эти вопросы не смешиваются.",
+      "route": "chat",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Календарь без личных событий: подсвечивается строка дней недели.",
+          "screen": "День недели — это не дата",
+          "voice": "День недели — это не дата"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "今天星期几？ / Jīntiān xīngqī jǐ? / Какой сегодня день недели?",
+          "voice": "今天星期几？"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "今天 + 星期几？",
+          "voice": "今天 — сегодня. 星期几 спрашивает, какой день недели."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать фразу на карточке; рядом 星期一 · xīngqīyī.",
+          "screen": "星期一 = понедельник",
+          "voice": "Спросите день недели, затем произнесите ответ «понедельник»."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Потренируйте вопрос в диалогах",
+          "voice": "Потренируйте вопрос в диалогах"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #chat с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Потренируйте вопрос в диалогах",
+      "caption": "今天星期几？ Один полезный вопрос на сегодня."
+    },
+    {
+      "id": 11,
+      "title": "Который час?",
+      "chinese": "现在几点？",
+      "pinyin": "Xiànzài jǐ diǎn?",
+      "ru": "Который сейчас час?",
+      "en": "What time is it now?",
+      "note": "几点 спрашивает время; 点 в этом контексте обозначает часы.",
+      "route": "tests",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Нарисованные часы без реального личного расписания.",
+          "screen": "Узнаёте слова — успеете понять вопрос?",
+          "voice": "Узнаёте слова — успеете понять вопрос?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "现在几点？ / Xiànzài jǐ diǎn? / Который сейчас час?",
+          "voice": "现在几点？"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "现在几点？",
+          "voice": "现在 — сейчас. 几点 — который час? Соединяем в один вопрос."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать раздел коротких контрольных, не выдавая демонстрационный балл за пользовательский.",
+          "screen": "Произнесите вопрос без текста",
+          "voice": "Прикройте pinyin и задайте вопрос ещё раз."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Попробуйте короткую контрольную",
+          "voice": "Попробуйте короткую контрольную"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #tests с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Попробуйте короткую контрольную",
+      "caption": "Контрольная показывает, что повторить. Она не является официальным экзаменом."
+    },
+    {
+      "id": 12,
+      "title": "Привычка без идеальной серии дней",
+      "chinese": "我每天学习中文。",
+      "pinyin": "Wǒ měitiān xuéxí Zhōngwén.",
+      "ru": "Я каждый день учу китайский.",
+      "en": "I study Chinese every day.",
+      "note": "每天 — каждый день. Фраза для практики, не требование непрерывной серии занятий.",
+      "route": "dashboard",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Три календарных клетки; одна пустая, затем снова небольшая отметка.",
+          "screen": "Пропущенный день не отменяет обучение",
+          "voice": "Пропущенный день не отменяет обучение"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我每天学习中文。 / Wǒ měitiān xuéxí Zhōngwén. / Я каждый день учу китайский.",
+          "voice": "我每天学习中文。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "每天 · měitiān · каждый день",
+          "voice": "每天 означает каждый день. Но пропуск не мешает вернуться к следующему занятию."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "На главной показать небольшой дневной план без личной истории.",
+          "screen": "Сегодня: один посильный шаг",
+          "voice": "Выберите карточки, правило или один диалог."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Откройте свой учебный план",
+          "voice": "Откройте свой учебный план"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #dashboard с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Откройте свой учебный план",
+      "caption": "HanziSprint помогает выбрать следующую практику. Без обещаний выучить язык за определённое число дней."
+    },
+    {
+      "id": 13,
+      "title": "Сколько человек в семье?",
+      "chinese": "我家有三个人。",
+      "pinyin": "Wǒ jiā yǒu sān ge rén.",
+      "ru": "В моей семье три человека.",
+      "en": "There are three people in my family.",
+      "note": "家 здесь семья/дом; 个 после числительного обычно нейтральный. Число — вымышленный учебный пример.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Три простых силуэта без фотографий реальных людей.",
+          "screen": "有 — как сказать, что кто-то есть?",
+          "voice": "有 — как сказать, что кто-то есть?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我家有三个人。 / Wǒ jiā yǒu sān ge rén. / В моей семье три человека.",
+          "voice": "我家有三个人。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "我家 + 有 + 三个人",
+          "voice": "我家 — моя семья. 有 показывает наличие. 三个人 — три человека."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать пример 有 в грамматике; число 三 выделить.",
+          "screen": "Подставьте другое число",
+          "voice": "Это учебный пример. Свои семейные данные публиковать не нужно."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Повторите конструкцию с 有",
+          "voice": "Повторите конструкцию с 有"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Повторите конструкцию с 有",
+      "caption": "Один образец помогает потренировать числа, счётное слово и 有."
+    },
+    {
+      "id": 14,
+      "title": "Умею немного говорить по-китайски",
+      "chinese": "我会说一点中文。",
+      "pinyin": "Wǒ huì shuō yì diǎn Zhōngwén.",
+      "ru": "Я немного умею говорить по-китайски.",
+      "en": "I can speak a little Chinese.",
+      "note": "会 здесь — приобретённое умение; 一点 смягчает объём. 一 перед третьим тоном 点 произносится yì.",
+      "route": "chat",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Уровни и рейтинги не показываются; на экране одна простая реплика.",
+          "screen": "Как сказать о своём уровне без баллов?",
+          "voice": "Как сказать о своём уровне без баллов?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我会说一点中文。 / Wǒ huì shuō yì diǎn Zhōngwén. / Я немного умею говорить по-китайски.",
+          "voice": "我会说一点中文。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "会 + 说一点中文",
+          "voice": "会 здесь означает уметь. 一点中文 — немного китайского."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Начать учебный диалог о знакомстве; остановиться на короткой реплике.",
+          "screen": "Скажите это о себе — если подходит",
+          "voice": "Повторите пример и подумайте, где он вам пригодится."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Откройте диалог знакомства",
+          "voice": "Откройте диалог знакомства"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #chat с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Откройте диалог знакомства",
+      "caption": "Можно начать разговор даже с небольшим запасом слов. Учебная фраза — не оценка уровня."
+    },
+    {
+      "id": 15,
+      "title": "Попросите говорить помедленнее",
+      "chinese": "可以慢一点吗？",
+      "pinyin": "Kěyǐ màn yì diǎn ma?",
+      "ru": "Можно немного помедленнее?",
+      "en": "Could you slow down a little?",
+      "note": "В просьбе о темпе речи глагол 说 можно опустить, когда контекст понятен.",
+      "route": "chat",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Бегущие точки замедляются; текст не мелькает слишком быстро.",
+          "screen": "Не поняли темп? Есть полезная просьба",
+          "voice": "Не поняли темп? Есть полезная просьба"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "可以慢一点吗？ / Kěyǐ màn yì diǎn ma? / Можно немного помедленнее?",
+          "voice": "可以慢一点吗？"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "慢一点 · màn yì diǎn",
+          "voice": "慢一点 — немного медленнее. Можно попросить об этом вежливо."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать обучение в диалоге и образец ответа без имитации живого собеседника.",
+          "screen": "可以慢一点吗？",
+          "voice": "Теперь произнесите просьбу целиком."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Повторите её в диалоге",
+          "voice": "Повторите её в диалоге"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #chat с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Повторите её в диалоге",
+      "caption": "Просить собеседника замедлиться — нормальная часть разговора."
+    },
+    {
+      "id": 16,
+      "title": "Где происходит действие?",
+      "chinese": "我在图书馆学习。",
+      "pinyin": "Wǒ zài túshūguǎn xuéxí.",
+      "ru": "Я занимаюсь в библиотеке.",
+      "en": "I study in the library.",
+      "note": "在图书馆 — обстоятельство места перед глаголом в данном базовом предложении; не универсальная позиция 在 для всех конструкций.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Плитки 我 / 在图书馆 / 学习 выстраиваются слева направо.",
+          "screen": "Место стоит до действия",
+          "voice": "Место стоит до действия"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我在图书馆学习。 / Wǒ zài túshūguǎn xuéxí. / Я занимаюсь в библиотеке.",
+          "voice": "我在图书馆学习。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "кто + где + что делает",
+          "voice": "В этом предложении сначала место, затем 学习 — учиться."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Вместо 图书馆 поставить 家: 我在家学习。",
+          "screen": "我在家学习。",
+          "voice": "Заменили библиотеку на дом — получили новое предложение."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Разберите пример с 在",
+          "voice": "Разберите пример с 在"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Разберите пример с 在",
+      "caption": "Учимся менять одну часть предложения, сохраняя знакомую структуру."
+    },
+    {
+      "id": 17,
+      "title": "Что вы хотите сделать?",
+      "chinese": "我想去中国。",
+      "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+      "ru": "Я хочу поехать в Китай.",
+      "en": "I want to go to China.",
+      "note": "想 перед глагольной группой здесь выражает желание. Китай — направление в учебном примере, не обещание поездки.",
+      "route": "dictionary",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Пустая заметка превращается в фразу; не показывать билеты или личные документы.",
+          "screen": "想 — начало небольшого плана",
+          "voice": "想 — начало небольшого плана"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我想去中国。 / Wǒ xiǎng qù Zhōngguó. / Я хочу поехать в Китай.",
+          "voice": "我想去中国。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "想 + 去中国",
+          "voice": "想 — хотеть. 去中国 — поехать в Китай. Вместе получаем желание."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Открыть словарную статью 想 и пример с глаголом.",
+          "screen": "Какое действие хотите назвать вы?",
+          "voice": "Повторите пример, затем подумайте о своём предложении."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Найдите 想 в словаре",
+          "voice": "Найдите 想 в словаре"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #dictionary с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Найдите 想 в словаре",
+      "caption": "Из знакомых слов собираем фразу о намерении."
+    },
+    {
+      "id": 18,
+      "title": "Эта книга моя",
+      "chinese": "这本书是我的。",
+      "pinyin": "Zhè běn shū shì wǒ de.",
+      "ru": "Эта книга моя.",
+      "en": "This book is mine.",
+      "note": "После 我的 подразумевается книга. 本 — счётное слово для книг.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "На книге нейтральная бумажная закладка «我»; издательские обложки не снимаются.",
+          "screen": "Нужно ли повторять слово «книга»?",
+          "voice": "Нужно ли повторять слово «книга»?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "这本书是我的。 / Zhè běn shū shì wǒ de. / Эта книга моя.",
+          "voice": "这本书是我的。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "这本书 / 是我的",
+          "voice": "这本书 — эта книга. 我的 может означать «моя», если предмет уже понятен."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать 的 в грамматике, затем скрыть перевод.",
+          "screen": "这本书是我的。",
+          "voice": "Прочитайте предложение ещё раз без перевода."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Потренируйте конструкцию с 的",
+          "voice": "Потренируйте конструкцию с 的"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Потренируйте конструкцию с 的",
+      "caption": "Небольшая грамматика, которую легко связать с предметами вокруг."
+    },
+    {
+      "id": 19,
+      "title": "Чей это телефон?",
+      "chinese": "这是谁的手机？",
+      "pinyin": "Zhè shì shéi de shǒujī?",
+      "ru": "Чей это телефон?",
+      "en": "Whose phone is this?",
+      "note": "谁 допускает чтения shéi и shuí; здесь используется распространённое shéi. После 谁 в вопросе 吗 не добавляется.",
+      "route": "settings",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Телефон с чистым демонстрационным экраном, без уведомлений.",
+          "screen": "Один вопрос — и повод сделать резервную копию",
+          "voice": "Один вопрос — и повод сделать резервную копию"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "这是谁的手机？ / Zhè shì shéi de shǒujī? / Чей это телефон?",
+          "voice": "这是谁的手机？"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "谁的 · shéi de · чей",
+          "voice": "谁的 спрашивает «чей». 这是谁的手机 — чей это телефон?"
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "В настройках показать экспорт прогресса; не открывать личный JSON.",
+          "screen": "Прогресс хранится на устройстве",
+          "voice": "Сохраните резервную копию, чтобы потом перенести занятия."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Откройте настройки и экспорт",
+          "voice": "Откройте настройки и экспорт"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #settings с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Откройте настройки и экспорт",
+      "caption": "Языковая мини-практика и полезная привычка: периодически сохраняйте прогресс."
+    },
+    {
+      "id": 20,
+      "title": "Сравнение с 比",
+      "chinese": "我比他高。",
+      "pinyin": "Wǒ bǐ tā gāo.",
+      "ru": "Я выше него.",
+      "en": "I am taller than him.",
+      "note": "高 — высокий; в этой базовой сравнительной конструкции не добавляется 很 перед прилагательным.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Два абстрактных столбика разной высоты вместо фотографий людей.",
+          "screen": "Сравнение в четырёх иероглифах",
+          "voice": "Сравнение в четырёх иероглифах"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我比他高。 / Wǒ bǐ tā gāo. / Я выше него.",
+          "voice": "我比他高。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "A + 比 + B + 高",
+          "voice": "我比他高 — я выше него. 比 связывает два объекта сравнения."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать структуру в грамматике, выделив 比.",
+          "screen": "Кто выше в этом примере?",
+          "voice": "Посмотрите на предложение и проверьте, кто с кем сравнивается."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Разберите сравнения в грамматике",
+          "voice": "Разберите сравнения в грамматике"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Разберите сравнения в грамматике",
+      "caption": "Начните с одной понятной конструкции сравнения."
+    },
+    {
+      "id": 21,
+      "title": "Действие происходит сейчас",
+      "chinese": "我正在做作业。",
+      "pinyin": "Wǒ zhèngzài zuò zuòyè.",
+      "ru": "Я сейчас делаю домашнее задание.",
+      "en": "I am doing homework right now.",
+      "note": "正在 подчёркивает действие в процессе; 做作业 — делать домашнее задание.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Пустая учебная тетрадь и рука, пишущая оригинальную фразу.",
+          "screen": "Что вы делаете прямо сейчас?",
+          "voice": "Что вы делаете прямо сейчас?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我正在做作业。 / Wǒ zhèngzài zuò zuòyè. / Я сейчас делаю домашнее задание.",
+          "voice": "我正在做作业。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "正在 + действие",
+          "voice": "正在 показывает, что действие идёт сейчас. 做作业 — делать домашнее задание."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Выделить 正在 в примере и показать короткое упражнение.",
+          "screen": "我正在做作业。",
+          "voice": "Произнесите предложение, связывая 正在 с действием."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Попробуйте упражнение",
+          "voice": "Попробуйте упражнение"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Попробуйте упражнение",
+      "caption": "Один пример для понимания действия в процессе."
+    },
+    {
+      "id": 22,
+      "title": "Как сказать об опыте",
+      "chinese": "我学过中文。",
+      "pinyin": "Wǒ xuéguo Zhōngwén.",
+      "ru": "Я уже изучал китайский.",
+      "en": "I have studied Chinese before.",
+      "note": "过 как аспектная частица здесь нейтральный: guo. Она указывает на опыт, а не просто заменяет прошедшее время.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Старая нейтральная тетрадь сменяется открытым приложением.",
+          "screen": "Учились раньше? Вот полезная фраза",
+          "voice": "Учились раньше? Вот полезная фраза"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我学过中文。 / Wǒ xuéguo Zhōngwén. / Я уже изучал китайский.",
+          "voice": "我学过中文。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "学过 · xuéguo",
+          "voice": "过 после глагола здесь говорит об опыте: я уже изучал китайский."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать правило 过; не добавлять выдуманную историю пользователя.",
+          "screen": "Можно вернуться с одного примера",
+          "voice": "Повторите фразу и выберите знакомую тему."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Разберите 过 и вернитесь к практике",
+          "voice": "Разберите 过 и вернитесь к практике"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Разберите 过 и вернитесь к практике",
+      "caption": "Возвращение после паузы можно начать без длинной диагностики."
+    },
+    {
+      "id": 23,
+      "title": "Что изменилось с 了?",
+      "chinese": "下雨了。",
+      "pinyin": "Xià yǔ le.",
+      "ru": "Пошёл дождь.",
+      "en": "It has started raining.",
+      "note": "В этом примере финальное 了 указывает на новую ситуацию. 了 не равняется универсальному прошедшему времени.",
+      "route": "grammar",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Окно, затем нарисованные капли дождя; никакой сторонней видеозаписи.",
+          "screen": "了 — это не просто «прошедшее время»",
+          "voice": "了 — это не просто «прошедшее время»"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "下雨了。 / Xià yǔ le. / Пошёл дождь.",
+          "voice": "下雨了。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "下雨了。",
+          "voice": "Здесь смысл: пошёл дождь, ситуация изменилась. У 了 есть разные употребления."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "В грамматике показать контекст, а не отдельное правило без примера.",
+          "screen": "Что изменилось в ситуации?",
+          "voice": "Подумайте о смысле целой фразы, затем прочитайте её."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Разберите пример с 了",
+          "voice": "Разберите пример с 了"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #grammar с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Разберите пример с 了",
+      "caption": "Полезнее понять ситуацию, чем приклеить к 了 один перевод."
+    },
+    {
+      "id": 24,
+      "title": "Фраза для спокойного темпа",
+      "chinese": "别着急。",
+      "pinyin": "Bié zháojí.",
+      "ru": "Не торопись / не волнуйся.",
+      "en": "Do not rush / do not worry.",
+      "note": "别 вводит запрет/просьбу не делать что-либо; 着急 имеет несколько близких значений в зависимости от контекста.",
+      "route": "dashboard",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Рука закрывает длинный список дел и оставляет одну карточку.",
+          "screen": "别着急 — полезно и ученику, и разработчику",
+          "voice": "别着急 — полезно и ученику, и разработчику"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "别着急。 / Bié zháojí. / Не торопись / не волнуйся.",
+          "voice": "别着急。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "别 + 着急",
+          "voice": "别着急 можно перевести «не торопись» или «не волнуйся» — по ситуации."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "На главной выбрать один следующий шаг без длинного прокручивания.",
+          "screen": "Одно занятие за раз",
+          "voice": "Выберите маленькую практику, которую сможете закончить сегодня."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Начните с одного раздела",
+          "voice": "Начните с одного раздела"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #dashboard с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Начните с одного раздела",
+      "caption": "Без обещаний мгновенного прогресса: просто понятный следующий шаг."
+    },
+    {
+      "id": 25,
+      "title": "Попросите повторить",
+      "chinese": "请再说一遍。",
+      "pinyin": "Qǐng zài shuō yí biàn.",
+      "ru": "Повторите, пожалуйста, ещё раз.",
+      "en": "Please say it again.",
+      "note": "一 перед четвёртым тоном 遍 произносится yí. 遍 считает полное повторение действия.",
+      "route": "tones",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Значок повторения рядом с цельной фразой, без эффекта заикания.",
+          "screen": "Повторить — можно и нужно",
+          "voice": "Повторить — можно и нужно"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "请再说一遍。 / Qǐng zài shuō yí biàn. / Повторите, пожалуйста, ещё раз.",
+          "voice": "请再说一遍。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "再 + 说一遍",
+          "voice": "再 — ещё раз. 说一遍 — сказать один раз от начала до конца."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать повторное воспроизведение фразы и выбор скорости.",
+          "screen": "Слушаю → проверяю → слушаю",
+          "voice": "Сначала слушайте без текста, потом проверьте и повторите."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Откройте аудиопрактику",
+          "voice": "Откройте аудиопрактику"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #tones с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Откройте аудиопрактику",
+      "caption": "Короткий цикл слушания помогает разобрать конкретную фразу. Автоматической оценки акцента нет."
+    },
+    {
+      "id": 26,
+      "title": "Не знаю — полезный ответ",
+      "chinese": "我不知道。",
+      "pinyin": "Wǒ bù zhīdào.",
+      "ru": "Я не знаю.",
+      "en": "I do not know.",
+      "note": "不 перед первым тоном 知 сохраняет bù. Фраза не должна использоваться для обесценивания ученика.",
+      "route": "tests",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Два титра: «случайно угадал» и «понял, что повторить»; без оценок личности.",
+          "screen": "Угадать или увидеть пробел?",
+          "voice": "Угадать или увидеть пробел?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "我不知道。 / Wǒ bù zhīdào. / Я не знаю.",
+          "voice": "我不知道。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "我不知道。",
+          "voice": "Можно честно сказать «я не знаю». На тренировке это подсказывает, что повторить."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать разбор одного вопроса без личного результата.",
+          "screen": "Одна ошибка → одна тема для повторения",
+          "voice": "После контрольной выберите один конкретный следующий шаг."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Пройдите короткую контрольную",
+          "voice": "Пройдите короткую контрольную"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #tests с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Пройдите короткую контрольную",
+      "caption": "Практика нужна, чтобы замечать пробелы и возвращаться к ним."
+    },
+    {
+      "id": 27,
+      "title": "Тон меняет слово",
+      "chinese": "妈妈 / 马",
+      "pinyin": "māma / mǎ",
+      "ru": "Мама / лошадь.",
+      "en": "Mum / horse.",
+      "note": "В 妈妈 второй слог обычно нейтральный; 马 — третий тон. Не утверждается, что третий тон всегда произносится полным контуром в потоке речи.",
+      "route": "tones",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "妈 и 马 крупно рядом; ниже аккуратные подписи тонов.",
+          "screen": "Похожие звуки, разные слова",
+          "voice": "Похожие звуки, разные слова"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "妈妈 / 马 / māma / mǎ / Мама / лошадь.",
+          "voice": "妈妈 / 马"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "妈妈 māma ≠ 马 mǎ",
+          "voice": "У 妈妈 второй слог обычно нейтральный. У 马 — третий тон."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Открыть схему тонов и прослушать примеры; звук для ролика записать самостоятельно.",
+          "screen": "Послушайте, затем повторите",
+          "voice": "В приложении можно записать себя и сравнить на слух."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Потренируйте тоны",
+          "voice": "Потренируйте тоны"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #tones с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Потренируйте тоны",
+      "caption": "Приложение не выставляет автоматическую оценку произношения. Слушаем и сравниваем сами."
+    },
+    {
+      "id": 28,
+      "title": "Посмотрите черты — напишите сами",
+      "chinese": "字 / 汉字",
+      "pinyin": "zì / Hànzì",
+      "ru": "Письменный знак / китайские иероглифы.",
+      "en": "Written character / Chinese characters.",
+      "note": "字 — письменный знак, не обязательно только китайский; 汉字 уточняет китайскую систему письма.",
+      "route": "writing",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Один иероглиф на чистом листе, затем та же сетка в приложении.",
+          "screen": "Не угадывайте порядок черт",
+          "voice": "Не угадывайте порядок черт"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "字 / 汉字 / zì / Hànzì / Письменный знак / китайские иероглифы.",
+          "voice": "字 / 汉字"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "字 zì · 汉字 Hànzì",
+          "voice": "字 — письменный знак. 汉字 — китайские иероглифы."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать реальную анимацию и собственную попытку в тренажёре письма.",
+          "screen": "Смотрите → пишите → проверяйте",
+          "voice": "Сначала посмотрите порядок, потом напишите один знак сами."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Попробуйте тренажёр письма",
+          "voice": "Попробуйте тренажёр письма"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #writing с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Попробуйте тренажёр письма",
+      "caption": "Проверка черт помогает заметить направление и порядок, а не выставляет оценку красоте почерка."
+    },
+    {
+      "id": 29,
+      "title": "До завтра — без обязательной серии",
+      "chinese": "明天见！",
+      "pinyin": "Míngtiān jiàn!",
+      "ru": "До завтра!",
+      "en": "See you tomorrow!",
+      "note": "明天 — завтра; 见 — увидеться. Фраза прощания, не календарное обещание приложения.",
+      "route": "sprint",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Закрывается чистая тетрадь, на экране появляется 明天见.",
+          "screen": "Как закончить занятие по-китайски?",
+          "voice": "Как закончить занятие по-китайски?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "明天见！ / Míngtiān jiàn! / До завтра!",
+          "voice": "明天见！"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "明天 + 见",
+          "voice": "明天 — завтра. 明天见 — до завтра."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Открыть Exam Sprint и показать выбор длительности без фиктивного результата.",
+          "screen": "Выберите первый шаг на завтра",
+          "voice": "План помогает организовать повторение, но не гарантирует экзаменационный балл."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Посмотрите план спринта",
+          "voice": "Посмотрите план спринта"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #sprint с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Посмотрите план спринта",
+      "caption": "1, 3, 7 или 14 дней: выбирайте по своему расписанию."
+    },
+    {
+      "id": 30,
+      "title": "Десять минут — это план, а не обещание",
+      "chinese": "每天十分钟。",
+      "pinyin": "Měitiān shí fēnzhōng.",
+      "ru": "Каждый день по десять минут.",
+      "en": "Ten minutes every day.",
+      "note": "Это словосочетание для мини-урока и пример длительности занятия, не гарантия темпа изучения языка.",
+      "route": "dashboard",
+      "scenes": [
+        {
+          "time": "00:00–00:03",
+          "visual": "Три коротких кадра: карточка, одно правило, одна реплика; без ускоренной имитации успеха.",
+          "screen": "Что реально успеете за небольшую паузу?",
+          "voice": "Что реально успеете за небольшую паузу?"
+        },
+        {
+          "time": "00:03–00:09",
+          "visual": "Крупный китайский текст; pinyin ниже; затем плавно появляется перевод. Собственный диктор произносит китайскую фразу один раз.",
+          "screen": "每天十分钟。 / Měitiān shí fēnzhōng. / Каждый день по десять минут.",
+          "voice": "每天十分钟。"
+        },
+        {
+          "time": "00:09–00:18",
+          "visual": "Разделить пример на смысловые части. Подсветить только разбираемое слово или конструкцию.",
+          "screen": "每天 · 十分钟",
+          "voice": "每天 — каждый день. 十分钟 — десять минут. Это возможный план, а не обещание выучить язык за срок."
+        },
+        {
+          "time": "00:18–00:25",
+          "visual": "Показать выбор одного раздела и остановиться на начале занятия.",
+          "screen": "Выберите один понятный шаг",
+          "voice": "HanziSprint бесплатен. Для обучения не нужен аккаунт."
+        },
+        {
+          "time": "00:25–00:30",
+          "visual": "Финальный кадр: HanziSprint, значок выбранного раздела, короткая ссылка. Субтитр «Бесплатно · Без регистрации».",
+          "screen": "Попробуйте одну практику",
+          "voice": "Попробуйте одну практику"
+        }
+      ],
+      "assets": [
+        "Скринкаст текущего раздела #dashboard с чистым демонстрационным профилем",
+        "Оригинальные титры из этого сценария",
+        "Своя запись китайской фразы и русской озвучки"
+      ],
+      "cta": "Попробуйте одну практику",
+      "caption": "Самостоятельный проект с оригинальными упражнениями. Не официальный продукт Boya или университета."
+    }
+  ]
+}

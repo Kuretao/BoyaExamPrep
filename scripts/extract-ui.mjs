@@ -1,0 +1,5 @@
+import ts from 'typescript';
+import {readFileSync,readdirSync,writeFileSync,mkdirSync} from 'node:fs';
+const keys=new Set();const sources={};
+function walk(dir){for(const entry of readdirSync(dir,{withFileTypes:true})){const path=`${dir}/${entry.name}`;if(entry.isDirectory()){if(!['data','i18n'].includes(entry.name))walk(path);}else if(/\.tsx?$/.test(path)){const file=ts.createSourceFile(path,readFileSync(path,'utf8'),ts.ScriptTarget.Latest,true,path.endsWith('tsx')?ts.ScriptKind.TSX:ts.ScriptKind.TS);function add(text){text=text.replace(/\s+/g,' ').trim();if(/[а-яё]/i.test(text)){keys.add(text);(sources[text]??=[]).push(path);}}function visit(n){if(ts.isStringLiteral(n)||ts.isNoSubstitutionTemplateLiteral(n)||ts.isJsxText(n))add(n.text);if(ts.isTemplateExpression(n))add(n.head.text+n.templateSpans.map((s,i)=>`{${i}}${s.literal.text}`).join(''));ts.forEachChild(n,visit);}visit(file);}}}
+walk('src');mkdirSync('src/i18n',{recursive:true});writeFileSync('src/i18n/ui-source.json',JSON.stringify([...keys].sort(),null,2)+'\n');writeFileSync('docs/ui-source-map.json',JSON.stringify(sources,null,2)+'\n');console.log(`${keys.size} interface strings extracted`);

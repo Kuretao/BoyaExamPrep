@@ -1,7 +1,10 @@
-name: Publish Boya Exam Prep
+name: Publish HanziSprint
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "docs/**"
+      - "README.md"
   workflow_dispatch:
 permissions:
   contents: read

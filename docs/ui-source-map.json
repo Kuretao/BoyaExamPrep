@@ -1,0 +1,1807 @@
+{
+  "МОЁ ОБУЧЕНИЕ": [
+    "src/App.tsx"
+  ],
+  "Обзор": [
+    "src/App.tsx"
+  ],
+  "Словарь": [
+    "src/App.tsx"
+  ],
+  "Карточки": [
+    "src/App.tsx"
+  ],
+  "Грамматика": [
+    "src/App.tsx",
+    "src/lib/learning.ts",
+    "src/pages/Dashboard.tsx"
+  ],
+  "Живые диалоги": [
+    "src/App.tsx"
+  ],
+  "ПРАКТИКА И ПРОВЕРКА": [
+    "src/App.tsx"
+  ],
+  "Контрольные": [
+    "src/App.tsx"
+  ],
+  "Пробный экзамен": [
+    "src/App.tsx",
+    "src/pages/Assessment.tsx"
+  ],
+  "Тоны и произношение": [
+    "src/App.tsx"
+  ],
+  "Иероглифы": [
+    "src/App.tsx",
+    "src/pages/Dictionary.tsx"
+  ],
+  "ФИНИШНАЯ ПРЯМАЯ": [
+    "src/App.tsx"
+  ],
+  "Поддержать разработчика": [
+    "src/App.tsx",
+    "src/pages/Support.tsx"
+  ],
+  "Конфиденциальность": [
+    "src/App.tsx",
+    "src/App.tsx"
+  ],
+  "Общая практика": [
+    "src/App.tsx"
+  ],
+  "Настройки": [
+    "src/App.tsx",
+    "src/App.tsx"
+  ],
+  "К содержимому": [
+    "src/App.tsx"
+  ],
+  "Основная навигация": [
+    "src/App.tsx"
+  ],
+  "Закрыть меню": [
+    "src/App.tsx"
+  ],
+  "Авторский курс · A0–A1": [
+    "src/App.tsx"
+  ],
+  "Учись и время от времени": [
+    "src/App.tsx"
+  ],
+  "повторяй изученное.": [
+    "src/App.tsx"
+  ],
+  "Поддержать проект": [
+    "src/App.tsx",
+    "src/pages/Support.tsx"
+  ],
+  "О HanziSprint": [
+    "src/App.tsx"
+  ],
+  "Моё пространство": [
+    "src/App.tsx"
+  ],
+  "Без регистрации · бесплатно": [
+    "src/App.tsx"
+  ],
+  "Прогресс хранится на устройстве": [
+    "src/App.tsx"
+  ],
+  "Открыть меню": [
+    "src/App.tsx"
+  ],
+  "Моё обучение": [
+    "src/App.tsx"
+  ],
+  "Офлайн": [
+    "src/App.tsx"
+  ],
+  "Доступно офлайн": [
+    "src/App.tsx"
+  ],
+  "Локальное приложение": [
+    "src/App.tsx"
+  ],
+  "Переключить тему": [
+    "src/App.tsx"
+  ],
+  "Загружаем раздел…": [
+    "src/App.tsx"
+  ],
+  "Шаг за шагом, каждый день.": [
+    "src/App.tsx"
+  ],
+  "Конфиденциальность и аналитика": [
+    "src/components/Privacy.tsx"
+  ],
+  "Прогресс и ответы хранятся на вашем устройстве. С вашего согласия Umami получает только события использования разделов и язык. Ответы, результаты экзаменов и резервные копии не отправляются.": [
+    "src/components/Privacy.tsx"
+  ],
+  "Посетители и возвращаемость оцениваются приблизительно. Это не учёт личности и не подтверждение донатов.": [
+    "src/components/Privacy.tsx"
+  ],
+  "Общая аналитика пока не подключена. Данные не отправляются.": [
+    "src/components/Privacy.tsx"
+  ],
+  "Ваш браузер запрещает отслеживание: аналитика отключена независимо от выбора ниже.": [
+    "src/components/Privacy.tsx"
+  ],
+  "Не отправлять статистику": [
+    "src/components/Privacy.tsx"
+  ],
+  "Разрешить минимальную статистику": [
+    "src/components/Privacy.tsx"
+  ],
+  "Как используются данные": [
+    "src/components/Privacy.tsx"
+  ],
+  "Выбор аналитики": [
+    "src/components/Privacy.tsx"
+  ],
+  "Разрешить минимальную статистику использования? Учебные ответы остаются на устройстве. Выбор можно изменить в настройках.": [
+    "src/components/Privacy.tsx"
+  ],
+  "Отклонить": [
+    "src/components/Privacy.tsx"
+  ],
+  "Разрешить": [
+    "src/components/Privacy.tsx"
+  ],
+  "Подробнее": [
+    "src/components/Privacy.tsx"
+  ],
+  "Ссылка скопирована.": [
+    "src/components/Share.tsx"
+  ],
+  "Скопируйте ссылку ниже.": [
+    "src/components/Share.tsx"
+  ],
+  "Готово.": [
+    "src/components/Share.tsx"
+  ],
+  "Поделиться заданием": [
+    "src/components/Share.tsx"
+  ],
+  "Поделиться результатом": [
+    "src/components/Share.tsx"
+  ],
+  "Только оценка и число заданий. Без имени, ответов и истории.": [
+    "src/components/Share.tsx"
+  ],
+  "Ссылка для отправки": [
+    "src/components/Share.tsx"
+  ],
+  "ВАШЕ ПРОСТРАНСТВО ДЛЯ ОБУЧЕНИЯ": [
+    "src/components/ui.tsx"
+  ],
+  "Озвучить": [
+    "src/components/ui.tsx"
+  ],
+  "Озвучивание недоступно в этом браузере.": [
+    "src/components/ui.tsx"
+  ],
+  "Установите голос китайского путунхуа (zh-CN) в настройках устройства. Аудио не воспроизведено.": [
+    "src/components/ui.tsx"
+  ],
+  "Этот голос требует интернет. Для офлайн-озвучивания установите локальный китайский голос.": [
+    "src/components/ui.tsx"
+  ],
+  "Голос недоступен. Проверьте китайский языковой пакет устройства.": [
+    "src/components/ui.tsx"
+  ],
+  "Закрыть сообщение": [
+    "src/components/ui.tsx"
+  ],
+  "Запись голоса недоступна. Ответьте текстом.": [
+    "src/components/ui.tsx"
+  ],
+  "Нет доступа к микрофону.": [
+    "src/components/ui.tsx"
+  ],
+  "Остановить запись": [
+    "src/components/ui.tsx"
+  ],
+  "Записать ответ": [
+    "src/components/ui.tsx"
+  ],
+  "Самопроверка записи · до 2 минут · без оценки произношения": [
+    "src/components/ui.tsx"
+  ],
+  "Китайский: первые шаги": [
+    "src/config/courses.ts"
+  ],
+  "Нет локальных данных черт": [
+    "src/lib/hanzi.ts"
+  ],
+  "Нет данных этого иероглифа": [
+    "src/lib/hanzi.ts"
+  ],
+  "В CSV не закрыты кавычки.": [
+    "src/lib/import.ts"
+  ],
+  "Нужен JSON-массив слов.": [
+    "src/lib/import.ts"
+  ],
+  "Не более 5000 слов за один импорт.": [
+    "src/lib/import.ts"
+  ],
+  "Строка {0}: ожидается объект.": [
+    "src/lib/import.ts"
+  ],
+  "Строка {0}: обязательны hanzi, pinyin и ru.": [
+    "src/lib/import.ts"
+  ],
+  "Строка {0}: слишком длинное поле.": [
+    "src/lib/import.ts"
+  ],
+  "Строка {0}: studyLesson от 1 до 30.": [
+    "src/lib/import.ts"
+  ],
+  "не указано": [
+    "src/lib/import.ts"
+  ],
+  "Мои слова": [
+    "src/lib/import.ts"
+  ],
+  "е": [
+    "src/lib/learning.ts",
+    "src/lib/learning.ts"
+  ],
+  "Лексика": [
+    "src/lib/learning.ts",
+    "src/pages/Settings.tsx"
+  ],
+  "Чтение": [
+    "src/lib/learning.ts"
+  ],
+  "Аудирование": [
+    "src/lib/learning.ts",
+    "src/pages/Assessment.tsx"
+  ],
+  "Предложения": [
+    "src/lib/learning.ts"
+  ],
+  "Письмо": [
+    "src/lib/learning.ts"
+  ],
+  "Устная часть": [
+    "src/lib/learning.ts"
+  ],
+  "Неподдерживаемый формат резервной копии.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректные настройки в копии.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректный раздел {0}.": [
+    "src/lib/store.tsx",
+    "src/lib/store.tsx"
+  ],
+  "Некорректная дата экзамена.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректное избранное.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректный пользовательский словарь.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректные повторения.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректная активность.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректные попытки.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректная история тестов.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректная история диалогов.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректная самопроверка диалогов.": [
+    "src/lib/store.tsx"
+  ],
+  "Некорректная история письма.": [
+    "src/lib/store.tsx"
+  ],
+  "Не удалось сохранить прогресс. Экспортируйте резервную копию в настройках.": [
+    "src/lib/store.tsx"
+  ],
+  "Не удалось сохранить незавершённую работу. Не закрывайте вкладку.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "В этом сочетании фильтров нет заданий. Измените фильтр.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "В этом диапазоне не представлены все 7 разделов. Расширьте диапазон для полного экзамена или пройдите контрольную по выбранным темам.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Смешанный экзамен": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Пробный экзамен · вариант {0}": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Смешанная контрольная": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Контрольная · тема {0}": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Контрольные работы": [
+    "src/pages/Assessment.tsx"
+  ],
+  "РЕЗУЛЬТАТ СОХРАНЁН": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Уверенный шаг вперёд.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Теперь понятно, что повторить.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "{0} · {1} из {2} заданий · {3}": [
+    "src/pages/Assessment.tsx"
+  ],
+  "время истекло": [
+    "src/pages/Assessment.tsx"
+  ],
+  "работа завершена": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Новая работа": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Ваш результат": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Каждое задание имеет одинаковый вес. Открытая устная часть оценивается вами по образцу.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Следующий шаг:": [
+    "src/pages/Assessment.tsx"
+  ],
+  "повторите материал через несколько дней": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Разбор ответов": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Верно": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Повторить": [
+    "src/pages/Assessment.tsx"
+  ],
+  "· самопроверка": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Ваш ответ:": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Assessment.tsx",
+    "src/pages/Conversations.tsx"
+  ],
+  "Нет ответа": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Образец:": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Правильный ответ:": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Shared.tsx"
+  ],
+  "Самопроверка открытых ответов": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Автоматическая проверка здесь не может достоверно оценить свободную речь. Сравните смысл и грамматику с образцом.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Оценки ниже войдут в результат с отметкой «самопроверка». Произношение не оценивается.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Возможный ответ:": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Нужно повторить": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Conversations.tsx",
+    "src/pages/Conversations.tsx"
+  ],
+  "Мой ответ подходит": [
+    "src/pages/Assessment.tsx"
+  ],
+  "ЭКЗАМЕН · БЕЗ ПОДСКАЗОК": [
+    "src/pages/Assessment.tsx"
+  ],
+  "ПРОВЕРКА ЗНАНИЙ": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Задание {0} из {1} · {2}": [
+    "src/pages/Assessment.tsx"
+  ],
+  "1 балл": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Прослушать задание": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Shared.tsx"
+  ],
+  "Нажмите, чтобы прослушать": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Очистить": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Ответ на задание": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Shared.tsx"
+  ],
+  "Введите ответ или запишите и кратко передайте его текстом": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Введите ответ": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Назад": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Следующее": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Сдать работу": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Задания": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Задание {0}": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Можно возвращаться к любому заданию. Ответы и таймер сохраняются при перезагрузке.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Завершить работу": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Сдать работу?": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Ответов:": [
+    "src/pages/Assessment.tsx"
+  ],
+  "из": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Dashboard.tsx"
+  ],
+  ". Пустые ответы будут засчитаны как ошибки.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Продолжить": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Сдать и проверить": [
+    "src/pages/Assessment.tsx"
+  ],
+  "模拟考试 · ПОПРОБУЙТЕ СВОИ СИЛЫ": [
+    "src/pages/Assessment.tsx"
+  ],
+  "练习 · ЗНАНИЯ В ДЕЙСТВИИ": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Семь разделов, ограниченное время и подробный разбор после завершения.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "По отдельной теме или всему диапазону. Найдите пробелы до настоящего экзамена.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Структура тренировочная. Официальный формат экзамена SWUFE не предоставлен. Привязка материалов к урокам тематическая.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Настроить экзамен": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Собрать контрольную": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Вариант": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Assessment.tsx"
+  ],
+  "· фиксированный набор для диапазона": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Новый случайный вариант": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Урок": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Dictionary.tsx"
+  ],
+  "Весь диапазон": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Тема урока": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Flashcards.tsx",
+    "src/pages/Grammar.tsx",
+    "src/pages/Grammar.tsx",
+    "src/pages/Grammar.tsx"
+  ],
+  "Тип заданий": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Смешанная работа": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Количество заданий": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Время, минут": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Диапазон:": [
+    "src/pages/Assessment.tsx"
+  ],
+  ". Доступно": [
+    "src/pages/Assessment.tsx"
+  ],
+  "заданий": [
+    "src/pages/Assessment.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "· до 35 в варианте": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Начать": [
+    "src/pages/Assessment.tsx"
+  ],
+  "экзамен": [
+    "src/pages/Assessment.tsx"
+  ],
+  "контрольную": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Что будет на экзамене": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Как работает проверка": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Лексика и pinyin": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Грамматические конструкции": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Чтение небольших текстов": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Составление предложений": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Письменный перевод": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Открытый устный ответ": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Выберите тему и объём": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Ответьте без подсказок": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Посмотрите правильные ответы": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Повторите сложные темы": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Аудирование требует китайского голоса на устройстве. Для офлайн-работы установите локальный голос. Устные ответы проверяются самостоятельно по образцу.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "История работ": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Здесь будут ваши результаты и разборы.": [
+    "src/pages/Assessment.tsx"
+  ],
+  "Ответ отмечен вами как подходящий.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Самопроверка: эту реплику стоит повторить.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "会话 · КИТАЙСКИЙ ДЛЯ ЖИЗНИ": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Давайте поговорим.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Знакомые ситуации, разные собеседники. Без внешнего AI: проверенные реплики и честная самопроверка.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "· Сценарии": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Тема": [
+    "src/pages/Conversations.tsx"
+  ],
+  "реплик": [
+    "src/pages/Conversations.tsx"
+  ],
+  "В выбранном диапазоне нет сценариев этого персонажа. Расширьте диапазон в настройках.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Выберите другой диапазон": [
+    "src/pages/Conversations.tsx"
+  ],
+  "· учебный собеседник": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Начать диалог заново": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Обучение": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Практика": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Контрольная": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Устный экзамен": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Послушайте вопрос": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Послушать вопрос {0}": [
+    "src/pages/Conversations.tsx"
+  ],
+  "печатает": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Разговор завершён": [
+    "src/pages/Conversations.tsx"
+  ],
+  "подтверждённых ответов из": [
+    "src/pages/Conversations.tsx"
+  ],
+  ". Самопроверка:": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Попробуйте другую ветку или следующий сценарий.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Часть ответов ожидает самопроверки ниже. Они не объявлены ошибочными.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Образец для самопроверки:": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Ответ подходит": [
+    "src/pages/Conversations.tsx",
+    "src/pages/Conversations.tsx"
+  ],
+  "Здесь пока тихо": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Выберите персонажа с доступными сценариями.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Скрыть": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Показать текст вопроса": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Раскрыть pinyin и перевод": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Этот ответ пока не проверен.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Это не означает, что он неправильный. Сравните его с образцом:": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Изменить": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Сообщение собеседнику": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Напишите ответ по-китайски…": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Отправить сообщение": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Прослушайте запись перед переходом. Образцы для самопроверки появятся в конце разговора.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Устный ответ (самопроверка)": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Ответил устно — продолжить": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Диалоги авторские; персонажи вымышленные. Произвольные ответы не получают автоматический вердикт о грамматике. Запись голоса остаётся на устройстве и не сохраняется после выхода из раздела.": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Повторить {0} слов": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Познакомиться с новыми словами": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Подошло время повторения": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Начните с 10 карточек": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Разобрать одну конструкцию": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Объяснение и короткая практика": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Поговорить по-китайски": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Один диалог из повседневной жизни": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Каждый день — ближе к цели.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Ваш китайский начинается с маленького шага. Сделаем его сегодня?": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Уроки": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "ВАШ ПУТЬ К ЭКЗАМЕНУ": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Не просто учить.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Начать понимать.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Слова, которые запоминаются.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Разговоры, которые получаются.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Продолжить обучение": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "XUÉ · УЧИТЬСЯ": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Готовность к экзамену": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Продолжайте практику": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Начало пути": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "На основе ваших ответов и повторений. Не является гарантией сдачи.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Назначить дату экзамена": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Дата экзамена наступила": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "До экзамена {0} дн.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Слов изучено": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Два успешных повторения": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Пора повторить": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "слов": [
+    "src/pages/Dashboard.tsx",
+    "src/pages/Dashboard.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "Закрепите, пока не забыли": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Повторения появятся после карточек": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "{0} тем в выбранном диапазоне": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Средний балл": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "По работам в выбранном диапазоне": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Пройдите первую контрольную": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Ваш план на сегодня": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Три небольших шага": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Ежедневная цель": [
+    "src/pages/Dashboard.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "учебных действий": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Практика в реальной жизни": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Ваша подруга из Чэнду": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Привет! О чём хочешь поговорить сегодня?": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Учитесь отвечать, знакомиться и чувствовать себя увереннее в разговоре.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Начать разговор": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Мои уроки": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Открыть словарь": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Названия из оглавления. Наполнение тематических наборов — авторское.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Экзамен уже скоро?": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Соберите главное в план на 1, 3, 7 или 14 дней.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Открыть Exam Sprint": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Зоны внимания": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "% ошибок": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "После первых заданий здесь появятся темы, которым стоит уделить больше времени.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Последние результаты": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Ваша история пока чистая. Начните с короткой контрольной.": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "К контрольным": [
+    "src/pages/Dashboard.tsx"
+  ],
+  "Добавлено {0} слов. Дубликатов пропущено: {1}. Слова вне выбранного диапазона видны после смены диапазона.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Не удалось импортировать файл.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "词汇 · СЛОВА, КОТОРЫЕ ОСТАЮТСЯ С ВАМИ": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Ваш словарь": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "{0} слов в выбранном диапазоне. Найдите, послушайте и закрепите в карточках.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Импорт": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Своё слово": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Поиск в словаре": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Иероглиф, pinyin или перевод…": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Урок словаря": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Все уроки": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Категория": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Все темы": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Избранное": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Закрыть": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Найдено:": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "· Авторские тематические наборы": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Экспорт": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Моё слово": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Тема урока {0}": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "В избранное: {0}": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Скрыть пример": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Пример и значения": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Вы можете добавить пример в исходный файл словаря и импортировать его после удаления дубликата из резервной копии.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Источник:": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "пользовательский импорт": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "авторский материал; словарь урока не подтверждён": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Учить слово": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Слова не найдены": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Попробуйте изменить запрос или фильтры.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Показать ещё 40": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Как импортировать свой словарь": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "CSV: первая строка — названия полей. Обязательные поля: hanzi, pinyin, ru. Дополнительные: studyLesson (1–30), pos, category, example, examplePinyin, exampleRu. JSON: массив объектов с теми же полями. Существующие иероглифы пропускаются, импорт целиком проверяется до сохранения.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "hanzi,pinyin,ru,studyLesson,pos,example,examplePinyin,exampleRu 练习,liànxí,упражняться,5,глагол,我每天练习汉语。,Wǒ měitiān liànxí Hànyǔ.,Я каждый день практикую китайский.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Скачать шаблон CSV": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Новое слово": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Закрыть форму": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Такое слово уже есть в словаре.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Слово добавлено.": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Pinyin с тонами": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Перевод": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Пример (необязательно)": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Pinyin примера": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Перевод примера": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Тематический урок": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Добавить слово": [
+    "src/pages/Dictionary.tsx"
+  ],
+  "Иероглиф → перевод": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Иероглиф → pinyin": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Русский → иероглиф": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Pinyin → иероглиф": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Аудио → перевод": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Аудио → иероглиф": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Ввести перевод": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Выбрать ответ": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "记忆 · ПОНЕМНОГУ, НО КАЖДЫЙ ДЕНЬ": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Карточки для памяти": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Интервальное повторение подстраивается под ваши ответы. Ошибки возвращаются чаще.": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Режим": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Режим карточек": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Включить уже изученные": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Только избранное": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Прослушать слово": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Послушайте и вспомните": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "перевод": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "иероглифы": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "ПЕРЕВЕДИТЕ НА КИТАЙСКИЙ": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "ВСПОМНИТЕ ИЕРОГЛИФЫ": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "ВСПОМНИТЕ ЗНАЧЕНИЕ": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Показать ответ": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Вернуться к вопросу": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Ваш перевод": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Введите русский перевод": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Проверить": [
+    "src/pages/Flashcards.tsx",
+    "src/pages/Practice.tsx",
+    "src/pages/Shared.tsx"
+  ],
+  "Верно!": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Повторим это слово ещё раз.": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Не знаю": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Сложно": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Знаю": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Очень легко": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "через 1 минуту": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "{0} дн.": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Space — показать ответ · 1–4 — оценить запоминание": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Сессия завершена": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Пока нет карточек для повторения": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Вы сделали {0} повторений. Прогресс сохранён. Ошибочные слова появятся снова по расписанию.": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Включите уже изученные слова, измените диапазон или добавьте слова в избранное.": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "Начать новую сессию": [
+    "src/pages/Flashcards.tsx"
+  ],
+  "语法 · ЛОГИКА КИТАЙСКОГО ЯЗЫКА": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Понятная грамматика": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Одна конструкция, простое объяснение, немного практики. Сравнивайте примеры и пробуйте сами.": [
+    "src/pages/Grammar.tsx"
+  ],
+  "К практике": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Шпаргалка": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Тематическая последовательность авторская. Точное место каждой конструкции в уроках третьего издания не подтверждено.": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Посмотрим на примерах": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Частая ошибка": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Ваша очередь": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Ещё раз": [
+    "src/pages/Grammar.tsx"
+  ],
+  "В диапазоне пока нет тем": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Измените диапазон в настройках.": [
+    "src/pages/Grammar.tsx"
+  ],
+  "Первый": [
+    "src/pages/Practice.tsx"
+  ],
+  "мама": [
+    "src/pages/Practice.tsx"
+  ],
+  "Высокий и ровный. Держите голос на одной высоте.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Второй": [
+    "src/pages/Practice.tsx"
+  ],
+  "конопля; онемение": [
+    "src/pages/Practice.tsx"
+  ],
+  "Поднимается от среднего уровня к высокому.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Третий": [
+    "src/pages/Practice.tsx"
+  ],
+  "лошадь": [
+    "src/pages/Practice.tsx"
+  ],
+  "Низкий; в изолированном слоге опускается и поднимается. В связной речи часто без полного подъёма.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Четвёртый": [
+    "src/pages/Practice.tsx"
+  ],
+  "ругать": [
+    "src/pages/Practice.tsx"
+  ],
+  "Быстро падает от высокого уровня к низкому.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Нейтральный": [
+    "src/pages/Practice.tsx"
+  ],
+  "вопросительная частица": [
+    "src/pages/Practice.tsx"
+  ],
+  "Короткий и без ударения. Высота зависит от предыдущего слога.": [
+    "src/pages/Practice.tsx"
+  ],
+  "声调 · УСЛЫШАТЬ РАЗНИЦУ": [
+    "src/pages/Practice.tsx"
+  ],
+  "Голос тоже учится.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Пять тональных форм, понятные схемы и практика слуха. Повторяйте вслух и слушайте себя.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Скорость": [
+    "src/pages/Practice.tsx"
+  ],
+  "Скорость озвучивания": [
+    "src/pages/Practice.tsx"
+  ],
+  "График: {0} тон": [
+    "src/pages/Practice.tsx"
+  ],
+  "Тоны в живой речи": [
+    "src/pages/Practice.tsx"
+  ],
+  "Перед третьим тоном первый третий тон звучит как второй: 你好 nǐ hǎo → ní hǎo. В словаре пишем исходные тоны.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Перед 4-м тоном: 一个 yí ge (个 в счётной группе обычно нейтральный, исходный тон gè). Перед 1-м, 2-м и 3-м: 一天 yì tiān, 一年 yì nián, 一本 yì běn. В изоляции, номерах и порядковых сочетаниях: yī, 第一 dì-yī.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Перед 4-м тоном 不 произносится вторым: 不是 bú shì. В остальных базовых сочетаниях сохраняет четвёртый: 不好 bù hǎo. В A 不 A возможно ослабление.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Попробуйте сами": [
+    "src/pages/Practice.tsx"
+  ],
+  "На слух": [
+    "src/pages/Practice.tsx"
+  ],
+  "Ввод pinyin": [
+    "src/pages/Practice.tsx"
+  ],
+  "Напишите pinyin иероглифа:": [
+    "src/pages/Practice.tsx"
+  ],
+  "Pinyin с тоном": [
+    "src/pages/Practice.tsx"
+  ],
+  "mǎ или ma3": [
+    "src/pages/Practice.tsx"
+  ],
+  ". Для нейтрального тона допустимы 0, 5 или отсутствие цифры.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Определите тон последнего слога в вопросе.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Послушайте слог и определите его тон.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Прослушать тон": [
+    "src/pages/Practice.tsx"
+  ],
+  "тон.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Следующий слог": [
+    "src/pages/Practice.tsx"
+  ],
+  "Инициали и финали": [
+    "src/pages/Practice.tsx"
+  ],
+  "Инициаль — начальный согласный, финаль — оставшаяся часть слога. y и w в орфографии оформляют слоги, начинающиеся с i, u, ü.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Инициали в примерных слогах": [
+    "src/pages/Practice.tsx"
+  ],
+  "Финали и примеры": [
+    "src/pages/Practice.tsx"
+  ],
+  "Что легко перепутать": [
+    "src/pages/Practice.tsx"
+  ],
+  "различайте отсутствие и наличие придыхания, а не русскую звонкость. Поднесите ладонь ко рту: при p, t, k поток сильнее.": [
+    "src/pages/Practice.tsx"
+  ],
+  "в zh ch sh кончик языка отведён назад. j q x образуются ближе к твёрдому нёбу; не заменяйте их русскими «дж», «ч» и «с».": [
+    "src/pages/Practice.tsx"
+  ],
+  "для ü округлите губы, сохранив язык как при «и». После j q x точки не пишутся: ju, qu, xu. nǚ и lǜ сохраняют точки.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Как тренироваться": [
+    "src/pages/Practice.tsx"
+  ],
+  "Сначала слушайте один слог, затем произносите слово и целое предложение. Сравнивайте свою запись с озвучиванием, обращая внимание на высоту и длительность.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Синтез речи — вспомогательный образец, его качество зависит от устройства. Точность произношения и акустические тоны автоматически не оцениваются.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Не удалось загрузить порядок черт. Дождитесь подготовки офлайн-режима.": [
+    "src/pages/Practice.tsx"
+  ],
+  "汉字 · ПОЧУВСТВОВАТЬ КАЖДУЮ ЧЕРТУ": [
+    "src/pages/Practice.tsx"
+  ],
+  "Пишем иероглифы": [
+    "src/pages/Practice.tsx"
+  ],
+  "Посмотрите порядок черт, затем попробуйте сами — мышью или пальцем. Данные хранятся локально.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Иероглиф": [
+    "src/pages/Practice.tsx"
+  ],
+  "Иероглиф для письма": [
+    "src/pages/Practice.tsx"
+  ],
+  "Повторить сложные": [
+    "src/pages/Practice.tsx"
+  ],
+  "иероглифов в диапазоне": [
+    "src/pages/Practice.tsx"
+  ],
+  "Поле для написания {0}": [
+    "src/pages/Practice.tsx"
+  ],
+  "Смотрите на порядок черт.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Порядок черт": [
+    "src/pages/Practice.tsx"
+  ],
+  "Нарисуйте первую черту.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Осталось черт: {0}": [
+    "src/pages/Practice.tsx"
+  ],
+  "Попробуйте эту черту ещё раз. Ошибок: {0}": [
+    "src/pages/Practice.tsx"
+  ],
+  "Готово! Ошибок: {0}. Результат сохранён.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Написать самому": [
+    "src/pages/Practice.tsx"
+  ],
+  "Сбросить написание": [
+    "src/pages/Practice.tsx"
+  ],
+  "Красным выделены черты ключа. Нажмите «Написать самому», чтобы начать проверку.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Из чего состоит": [
+    "src/pages/Practice.tsx"
+  ],
+  "Ключ": [
+    "src/pages/Practice.tsx"
+  ],
+  "Компоненты (IDS)": [
+    "src/pages/Practice.tsx"
+  ],
+  "Черт": [
+    "src/pages/Practice.tsx"
+  ],
+  "⿰ — слева и справа · ⿱ — сверху и снизу · ⿴ — охватывающая часть. Компоненты не всегда являются самостоятельными словами.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Успешных написаний:": [
+    "src/pages/Practice.tsx"
+  ],
+  "Данные: Make Me a Hanzi / Hanzi Writer. Проверяется геометрия и последовательность черт, а не каллиграфический стиль.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Пока нет иероглифов с ошибками. Снимите фильтр, чтобы начать.": [
+    "src/pages/Practice.tsx"
+  ],
+  "Ваши данные — под вашим контролем": [
+    "src/pages/Privacy.tsx"
+  ],
+  "HanziSprint работает без регистрации. Мы собираем только то, что необходимо для выбранной функции.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Учебный прогресс": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Карточки, ответы, история работ, настройки и диалоги сохраняются в localStorage этого браузера. Они не отправляются разработчику. Очистка данных браузера удаляет их. Экспорт и импорт доступны в настройках.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Необязательная статистика": [
+    "src/pages/Privacy.tsx"
+  ],
+  "До согласия внешний код аналитики не загружается. Отказ не ограничивает обучение. Do Not Track и Global Privacy Control отключают аналитику. Согласие можно отозвать в настройках.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "После согласия передаются: раздел, язык, категория источника перехода, открытие поддержки, завершение работы без оценки и переход к платёжному сервису без суммы. Переход не означает успешный донат.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Umami использует технические данные соединения для приблизительного подсчёта посетителей. IP-адрес не записывается в учебные данные; хеширование и смена соли ограничивают точность возвращаемости. Абсолютную анонимность и точное число людей мы не обещаем.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Политика Umami": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Хостинг и внешние ссылки": [
+    "src/pages/Privacy.tsx"
+  ],
+  "GitHub Pages обслуживает HTTPS-запросы по своей политике конфиденциальности. При переходе во внешний сервис действуют его условия. Платежи отключены до отдельного подтверждения.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Политика GitHub": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Микрофон и голос": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Запись включается только по вашему действию и остаётся в браузере до закрытия страницы. Озвучивание использует голос устройства; некоторые системные голоса требуют интернет. Автоматической оценки произношения нет.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Публикация результатов": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Ссылка на результат содержит только оценку, число заданий и язык. В ней нет имени, ответов, даты, истории или идентификатора пользователя. Просмотрите её перед отправкой. Любой получатель ссылки сможет увидеть эти числа.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Обратная связь": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Ошибки можно сообщить через публичный репозиторий. Не включайте персональные данные, записи голоса и файлы прогресса. Публичные учебные материалы созданы независимо от издательств и университетов.": [
+    "src/pages/Privacy.tsx"
+  ],
+  "Копия проверена. Проверьте объём данных и подтвердите восстановление ниже.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Приложение установлено.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Установка отменена.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Chrome / Edge: меню браузера → «Установить приложение». iPhone / iPad: Safari → «Поделиться» → «На экран Домой». Для установки нужны HTTPS или localhost и production-сборка.": [
+    "src/pages/Settings.tsx"
+  ],
+  "НАСТРОЙТЕ ОБУЧЕНИЕ ПОД СЕБЯ": [
+    "src/pages/Settings.tsx"
+  ],
+  "Ваш темп. Ваш план.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Выберите пройденные уроки, ежедневную цель и дату экзамена. Всё сохраняется на этом устройстве.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Программа обучения": [
+    "src/pages/Settings.tsx"
+  ],
+  "Последний пройденный урок пока неизвестен. Начальный диапазон 1–10 — удобная настройка, а не подтверждённая программа семестра.": [
+    "src/pages/Settings.tsx"
+  ],
+  "С урока": [
+    "src/pages/Settings.tsx"
+  ],
+  "Первый урок": [
+    "src/pages/Settings.tsx"
+  ],
+  "По урок": [
+    "src/pages/Settings.tsx"
+  ],
+  "Последний урок": [
+    "src/pages/Settings.tsx"
+  ],
+  "Цели и предпочтения": [
+    "src/pages/Settings.tsx"
+  ],
+  "Дата экзамена": [
+    "src/pages/Settings.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "Учебных действий в день": [
+    "src/pages/Settings.tsx"
+  ],
+  "Одно действие — ответ в карточках, задании, диалоге или завершённое написание.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Оформление": [
+    "src/pages/Settings.tsx"
+  ],
+  "Светлое": [
+    "src/pages/Settings.tsx"
+  ],
+  "Тёмное": [
+    "src/pages/Settings.tsx"
+  ],
+  "Скорость голоса": [
+    "src/pages/Settings.tsx"
+  ],
+  "Проверить китайский голос": [
+    "src/pages/Settings.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "Ваши данные": [
+    "src/pages/Settings.tsx"
+  ],
+  "Регистрация не нужна. Прогресс хранится в этом браузере. На другом устройстве или в другом браузере используйте экспорт и восстановление.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Экспорт прогресса": [
+    "src/pages/Settings.tsx"
+  ],
+  "Восстановить": [
+    "src/pages/Settings.tsx"
+  ],
+  "В копии:": [
+    "src/pages/Settings.tsx"
+  ],
+  "карточек,": [
+    "src/pages/Settings.tsx"
+  ],
+  "работ,": [
+    "src/pages/Settings.tsx"
+  ],
+  "своих слов. Текущий прогресс будет заменён.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Прогресс восстановлен.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Применить копию": [
+    "src/pages/Settings.tsx"
+  ],
+  "Отмена": [
+    "src/pages/Settings.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "Удалить прогресс, историю, избранное и ваши слова? Сначала сохраните резервную копию, если она нужна.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Прогресс очищен.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Да, удалить мои данные": [
+    "src/pages/Settings.tsx"
+  ],
+  "Сбросить прогресс": [
+    "src/pages/Settings.tsx"
+  ],
+  "Всегда под рукой": [
+    "src/pages/Settings.tsx"
+  ],
+  "После первоначальной загрузки production-версии приложение сохраняет учебные материалы и данные черт для офлайн-работы.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Установить приложение": [
+    "src/pages/Settings.tsx"
+  ],
+  "Офлайн-озвучивание требует установленного локального китайского голоса. Микрофон работает на localhost или HTTPS. Голос можно записать и прослушать самостоятельно.": [
+    "src/pages/Settings.tsx"
+  ],
+  "При открытии по обычному HTTP с другого устройства браузер ограничивает установку, офлайн-кэш и микрофон. Инструкции для телефона есть в README проекта.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Материалы и прозрачность": [
+    "src/pages/Settings.tsx"
+  ],
+  "тем грамматики": [
+    "src/pages/Settings.tsx"
+  ],
+  "диалогов": [
+    "src/pages/Settings.tsx"
+  ],
+  "5 вариантов + генератор": [
+    "src/pages/Settings.tsx"
+  ],
+  "Банк включает самостоятельные задания и автоматически собранные упражнения по авторскому словарю. Языковая самопроверка выполнена; независимой редакторской проверки преподавателем не было. Некоторые примеры и диалоги содержат дополнительную лексику выше A0.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Индекс готовности: 40% — доля слов с двумя успешными повторениями, 30% — грамматическая точность с учётом охвата тем, 30% — средний результат работ по текущему диапазону. Открытые ответы могут включать вашу самооценку.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Оглавление и сведения об издании": [
+    "src/pages/Settings.tsx"
+  ],
+  "Исходный код и лицензии приложения": [
+    "src/pages/Settings.tsx"
+  ],
+  "Приложение не связано с SWUFE и издательством. Тексты учебника и закрытые цифровые материалы не воспроизводятся.": [
+    "src/pages/Settings.tsx"
+  ],
+  "EXAM SPRINT · СОБЕРЁМ ГЛАВНОЕ": [
+    "src/pages/Settings.tsx"
+  ],
+  "Меньше тревоги. Больше ясности.": [
+    "src/pages/Settings.tsx"
+  ],
+  "План учитывает незнакомые слова, ошибки в грамматике, последние результаты и разговорную практику.": [
+    "src/pages/Settings.tsx"
+  ],
+  "день": [
+    "src/pages/Settings.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "дней": [
+    "src/pages/Settings.tsx",
+    "src/pages/Settings.tsx"
+  ],
+  "Ваш план на": [
+    "src/pages/Settings.tsx"
+  ],
+  "слов ещё не закреплено ·": [
+    "src/pages/Settings.tsx"
+  ],
+  "к повторению · фокус контрольной:": [
+    "src/pages/Settings.tsx"
+  ],
+  "Начать подготовку": [
+    "src/pages/Settings.tsx"
+  ],
+  "План распределяет оставшийся объём, но не обещает освоить его за выбранный срок. Если нагрузка велика, увеличьте число дней или сузьте диапазон. Слова закрепляются повторением, а не одним просмотром.": [
+    "src/pages/Settings.tsx"
+  ],
+  "НАЧНИТЕ СЕГОДНЯ": [
+    "src/pages/Settings.tsx"
+  ],
+  "ДЕНЬ {0}": [
+    "src/pages/Settings.tsx"
+  ],
+  "Закрепить и проверить": [
+    "src/pages/Settings.tsx"
+  ],
+  "Найти опору": [
+    "src/pages/Settings.tsx"
+  ],
+  "Закрыть следующий пробел": [
+    "src/pages/Settings.tsx"
+  ],
+  "{0} незакреплённых слов": [
+    "src/pages/Settings.tsx"
+  ],
+  "Повторить изученные слова": [
+    "src/pages/Settings.tsx"
+  ],
+  "Плюс карточки, подошедшие по расписанию": [
+    "src/pages/Settings.tsx"
+  ],
+  "Изучить правило и выполнить задания": [
+    "src/pages/Settings.tsx"
+  ],
+  "Повторить без подсказок": [
+    "src/pages/Settings.tsx"
+  ],
+  "Пройти диалог и другую ветку": [
+    "src/pages/Settings.tsx"
+  ],
+  "Пройти пробный экзамен": [
+    "src/pages/Settings.tsx"
+  ],
+  "Короткая контрольная": [
+    "src/pages/Settings.tsx"
+  ],
+  "Самое важное перед экзаменом": [
+    "src/pages/Settings.tsx"
+  ],
+  "Опорные слова": [
+    "src/pages/Settings.tsx"
+  ],
+  "Конструкции выбранного диапазона": [
+    "src/pages/Settings.tsx"
+  ],
+  "Вопросы преподавателя и опоры для ответа": [
+    "src/pages/Settings.tsx"
+  ],
+  "Образец: замените сведения своими или вымышленными.": [
+    "src/pages/Settings.tsx"
+  ],
+  "Ссылка недействительна": [
+    "src/pages/Shared.tsx"
+  ],
+  "Откройте приложение и создайте новую ссылку на результат или задание.": [
+    "src/pages/Shared.tsx"
+  ],
+  "Маленький шаг. Настоящая практика.": [
+    "src/pages/Shared.tsx"
+  ],
+  "Результат тренировочной работы в HanziSprint. Это добровольно опубликованные числа, а не сертификат или подтверждённая оценка.": [
+    "src/pages/Shared.tsx"
+  ],
+  "Попробовать самому": [
+    "src/pages/Shared.tsx"
+  ],
+  "Задание не найдено": [
+    "src/pages/Shared.tsx"
+  ],
+  "Этот материал мог измениться. Откройте контрольные и выберите новое задание.": [
+    "src/pages/Shared.tsx"
+  ],
+  "Попробуйте одно задание": [
+    "src/pages/Shared.tsx"
+  ],
+  "Без регистрации. Ответ не отправляется автору ссылки и не меняет ваш учебный прогресс.": [
+    "src/pages/Shared.tsx"
+  ],
+  "Сравните свой ответ с образцом.": [
+    "src/pages/Shared.tsx"
+  ],
+  "Продолжить практику": [
+    "src/pages/Shared.tsx"
+  ],
+  "HanziSprint остаётся бесплатным для каждого. Добровольная поддержка помогает развивать учебные материалы и приложение.": [
+    "src/pages/Support.tsx"
+  ],
+  "Учитесь свободно. Поддерживайте по желанию.": [
+    "src/pages/Support.tsx"
+  ],
+  "Все карточки, диалоги, упражнения и экзамены доступны без оплаты и регистрации. Рекламы, подписок и платных уровней нет.": [
+    "src/pages/Support.tsx"
+  ],
+  "Рекомендуемая сумма": [
+    "src/pages/Support.tsx"
+  ],
+  "Рекомендуемые суммы в юанях. Если сервис разрешает произвольную сумму, её можно выбрать на его странице. Выбор здесь не создаёт платёж.": [
+    "src/pages/Support.tsx"
+  ],
+  "Сумма на ваш выбор — в платёжном сервисе.": [
+    "src/pages/Support.tsx"
+  ],
+  "Открыть платёжный сервис": [
+    "src/pages/Support.tsx"
+  ],
+  "Платежи отключены": [
+    "src/pages/Support.tsx"
+  ],
+  "Подключение возможно после проверки условий сервиса и юридической допустимости. Реальные реквизиты пока не опубликованы.": [
+    "src/pages/Support.tsx"
+  ],
+  "Поддержать можно и без денег": [
+    "src/pages/Support.tsx"
+  ],
+  "Поделитесь приложением с другом, сообщите об ошибке в переводе или предложите учебную тему.": [
+    "src/pages/Support.tsx"
+  ],
+  "Сообщить об ошибке или предложить улучшение": [
+    "src/pages/Support.tsx"
+  ],
+  "Не добавляйте личные сведения в публичные сообщения.": [
+    "src/pages/Support.tsx"
+  ],
+  "Приложение оказалось полезным?": [
+    "src/pages/Support.tsx"
+  ],
+  "Можно рассказать о нём друзьям или узнать о добровольной поддержке.": [
+    "src/pages/Support.tsx"
+  ],
+  "Не сейчас": [
+    "src/pages/Support.tsx"
+  ]
+}

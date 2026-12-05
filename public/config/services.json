@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "support": {
+    "enabled": false,
+    "legalReview": {
+      "approved": false,
+      "date": "",
+      "note": ""
+    },
+    "currency": "CNY",
+    "suggestedAmounts": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "providers": [
+      {
+        "id": "wechat",
+        "name": "WeChat Pay",
+        "enabled": false,
+        "url": "",
+        "qr": "",
+        "qrPermission": "",
+        "providerApproved": false,
+        "customAmount": false
+      },
+      {
+        "id": "alipay",
+        "name": "Alipay",
+        "enabled": false,
+        "url": "",
+        "qr": "",
+        "qrPermission": "",
+        "providerApproved": false,
+        "customAmount": false
+      },
+      {
+        "id": "boosty",
+        "name": "Boosty",
+        "enabled": false,
+        "url": "",
+        "qr": "",
+        "qrPermission": "",
+        "providerApproved": false,
+        "customAmount": false
+      }
+    ]
+  },
+  "analytics": {
+    "enabled": true,
+    "provider": "umami",
+    "websiteId": "0a06a4bd-7edb-4934-b269-6cc0fca2d346",
+    "scriptUrl": "https://cloud.umami.is/script.js",
+    "region": "US",
+    "domain": "kuretao.github.io"
+  }
+}

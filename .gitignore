@@ -19,3 +19,10 @@ test-results/
 docs/production-check.json
 public/hanzi-data.json
 *.srl
+
+# Generated static launch pages (source: marketing/site-content.json).
+public/welcome/
+public/learn/
+public/sitemap.xml
+public/robots.txt
+public/404.html

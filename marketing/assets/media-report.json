@@ -1,0 +1,17 @@
+{
+  "video": {
+    "file": "demos/overview.mp4",
+    "durationSeconds": 30,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "codec": "H.264",
+    "audio": "None; presentation uses burned-in Russian captions, no unlicensed music"
+  },
+  "gifs": [
+    "demos/flashcards.gif",
+    "demos/conversation.gif"
+  ],
+  "source": "Actual captured application screens in fresh demo sessions",
+  "tool": "FFmpeg via imageio-ffmpeg, Pillow; local generation"
+}

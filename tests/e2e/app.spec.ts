@@ -60,7 +60,7 @@ test('exported progress transfers to a separate browser context',async({page,bro
  await goto(page,'settings');await page.getByLabel('Ежедневная цель').fill('35');
  const downloaded=page.waitForEvent('download');await page.getByRole('button',{name:'Экспорт прогресса',exact:true}).click();const download=await downloaded;const data=readFileSync((await download.path())!);
  const exported=JSON.parse(data.toString());expect(Object.keys(exported.reviews)).toHaveLength(1);
- const other=await browser.newContext();try{const second=await other.newPage();await goto(second,'settings');
+ const other=await browser.newContext({locale:'ru-RU'});try{const second=await other.newPage();await goto(second,'settings');
  await second.locator('input[type=file]').setInputFiles({name:'progress.json',mimeType:'application/json',buffer:data});await second.getByRole('button',{name:'Применить копию',exact:true}).click();await second.reload();
  await expect(second.getByLabel('Ежедневная цель')).toHaveValue('35');const restored=await second.evaluate(()=>JSON.parse(localStorage.getItem('boya-prep-v1')!).reviews);expect(restored).toEqual(exported.reviews);
  }finally{await other.close();}

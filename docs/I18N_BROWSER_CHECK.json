@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-05T02:54:20.204Z",
+  "locales": 6,
+  "routesPerLocale": 13,
+  "viewport": "390x844",
+  "failures": [],
+  "limitations": "Initial state of each route in Chromium; does not prove semantic quality or every dialogue branch."
+}

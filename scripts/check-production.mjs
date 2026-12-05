@@ -6,7 +6,7 @@ const base=process.env.PLAYWRIGHT_BASE_URL||'https://kuretao.github.io/BoyaExamP
 const executablePath=process.env.CHROME_PATH||(process.platform==='darwin'?'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome':undefined);
 // A fresh normal profile allows checking PWA eligibility; incognito blocks installs.
 const profile=mkdtempSync(join(tmpdir(),'boya-prod-check-'));
-const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath,viewport:{width:390,height:844}});
+const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath,locale:'ru-RU',viewport:{width:390,height:844}});
 const page=context.pages()[0]||await context.newPage();
 const errors=[],requests=new Set();
 page.on('pageerror',error=>errors.push(error.message));
