@@ -1,4 +1,5 @@
 import packs from './dialogue-packs.json';
+import expansion from './dialogue-expansion.json';
 import type { Character,Dialogue } from './types';
 export const characters:Character[]=[
  {id:'xiaoyu',name:'小雨',pinyin:'Xiǎoyǔ',role:'Подруга',avatar:'雨',color:'#f3dedc',description:'Знакомства, увлечения и повседневная жизнь в Чэнду.'},
@@ -20,11 +21,11 @@ const alternate=[
 '我想试黑色的。','我先看热菜。','我先说体温。','我想先了解宿舍规定。','我想负责照片。'
 ];
 const thematicLessons:Record<string,number>={'xiaoyu-contact':8,'xiaoyu-birthday':15,'xiaoyu-restaurant':18,'xiaoyu-weather-plan':11,'xiaoyu-evening':16,'xiaoyu-morning':24,'xiaoming-family':10,'xiaoming-shopping':9,'xiaoming-weekend':16,'xiaoming-home-visit':17,'xiaoming-sports':25,'teacher-family':10,'teacher-weather':11,'teacher-daily-routine':24,'teacher-university':5,'teacher-country':2,'driver-address':4,'driver-university':5,'driver-directions':4,'driver-small-talk':2,'driver-fare':9,'driver-payment':9,'driver-route':29,'driver-stop':13,'seller-clothes':14,'waiter-order':18,'doctor-clinic':22,'dorm-check-in':4};
-export const dialogues:Dialogue[]=packs.map((p,i)=>{
+export const dialogues:Dialogue[]=[...packs,...expansion].map((p,i)=>{
  const turns=[...p.turns,['好的，谢谢！下次见。','Hǎo de, xièxie! Xià cì jiàn.','Хорошо, спасибо! До следующей встречи.','再见！']];
  return {id:p.id,characterId:p.characterId,title:p.title,studyLesson:thematicLessons[p.id]??p.studyLesson,description:p.description,source:'original-thematic',nodes:turns.map(([zh,pinyin,ru,answer],j)=>{
  const next=j===3||j===4?'n5':j===turns.length-1?null:`n${j+1}`;
  const primary=answer.replace('我在北京大学学习。','我在西南财经大学学习。').replace('我去北京语言大学。','我去西南财经大学。');
- return {id:`n${j}`,zh,pinyin,ru,hint:ru+' Ответьте коротким полным предложением; можно использовать вымышленные данные.',answers:j===2?[primary,((p as {alternate?:string}).alternate??alternate[i])]:[primary],choices:j===2?[{text:primary,next:'n3'},{text:((p as {alternate?:string}).alternate??alternate[i]),next:'n4'}]:[{text:primary,next}],next};
+ return {id:`n${j}`,zh,pinyin,ru,hint:'Ответьте коротким полным предложением; можно использовать вымышленные данные.',answers:j===2?[primary,((p as {alternate?:string}).alternate??alternate[i])]:[primary],choices:j===2?[{text:primary,next:'n3'},{text:((p as {alternate?:string}).alternate??alternate[i]),next:'n4'}]:[{text:primary,next}],next};
  })};
 });

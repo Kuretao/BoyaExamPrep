@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-05T16:53:06.035Z",
+  "checkedAt": "2026-12-06T05:17:05.781Z",
   "words": 434,
   "grammar": 38,
-  "dialogues": 47,
-  "dialogueNodes": 426,
+  "dialogues": 59,
+  "dialogueNodes": 534,
   "minDialoguePath": 8,
   "questions": 2062,
   "types": {

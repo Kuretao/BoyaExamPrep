@@ -23,3 +23,7 @@
 
 /* Consent stays in document flow so it never blocks learning controls. */
 .consent-banner{position:relative;z-index:auto;bottom:auto;left:auto;right:auto;margin:18px 30px 0;max-width:none;box-shadow:none}@media(max-width:760px){.consent-banner{left:auto;right:auto;bottom:auto;margin:12px 18px 0}}
+
+/* Conversation catalog and deliberate, per-message hints. */
+.conversation-catalog{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:20px;padding:16px 20px}.conversation-catalog .search-field{flex:1 1 300px;min-width:0}.conversation-catalog .search-field input{width:100%;min-width:0}.conversation-catalog .checkbox{display:flex;align-items:center;gap:8px;line-height:1.5}.catalog-count{font-size:12px}.message-reveals{display:flex;gap:8px 16px;flex-wrap:wrap;margin-top:12px}.message-reveals .text-btn,.message-transcript{font-size:12px;min-height:32px}.message-transcript{margin-top:12px}.character-tab .portrait{display:flex;align-items:center;justify-content:center}.scenario-list>button{flex-shrink:0}.chat-layout>*,.messenger-header>div{min-width:0}.message-zh{overflow-wrap:anywhere}.scenario-list button.selected{scroll-margin:10px}
+@media(max-width:760px){.conversation-catalog{padding:14px;gap:12px}.conversation-catalog .search-field{flex-basis:100%}.conversation-catalog .checkbox{font-size:12px}.message-reveals .text-btn,.message-transcript{min-height:40px}.conversation-catalog .catalog-count{width:100%}.character-strip .character-tab:first-child{min-width:105px}.messenger-header small{overflow-wrap:anywhere}}

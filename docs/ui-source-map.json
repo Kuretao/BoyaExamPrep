@@ -611,6 +611,30 @@
   "Здесь будут ваши результаты и разборы.": [
     "src/pages/Assessment.tsx"
   ],
+  "Послушайте вопрос": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Послушать вопрос {0}": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Скрыть pinyin": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Показать pinyin": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Скрыть перевод": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Показать перевод": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Скрыть текст вопроса": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Показать текст вопроса": [
+    "src/pages/Conversations.tsx"
+  ],
   "Ответ отмечен вами как подходящий.": [
     "src/pages/Conversations.tsx"
   ],
@@ -626,7 +650,29 @@
   "Знакомые ситуации, разные собеседники. Без внешнего AI: проверенные реплики и честная самопроверка.": [
     "src/pages/Conversations.tsx"
   ],
+  "Все собеседники": [
+    "src/pages/Conversations.tsx",
+    "src/pages/Conversations.tsx"
+  ],
+  "сценариев": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Поиск сценариев": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Поиск по ситуации, словам или pinyin": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Только темы из настроек (": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Найдено сценариев:": [
+    "src/pages/Conversations.tsx"
+  ],
   "· Сценарии": [
+    "src/pages/Conversations.tsx"
+  ],
+  "Выберите ситуацию для разговора.": [
     "src/pages/Conversations.tsx"
   ],
   "Тема": [
@@ -635,7 +681,7 @@
   "реплик": [
     "src/pages/Conversations.tsx"
   ],
-  "В выбранном диапазоне нет сценариев этого персонажа. Расширьте диапазон в настройках.": [
+  "Сценарии не найдены. Измените запрос или отключите фильтр тем.": [
     "src/pages/Conversations.tsx"
   ],
   "Выберите другой диапазон": [
@@ -657,12 +703,6 @@
     "src/pages/Conversations.tsx"
   ],
   "Устный экзамен": [
-    "src/pages/Conversations.tsx"
-  ],
-  "Послушайте вопрос": [
-    "src/pages/Conversations.tsx"
-  ],
-  "Послушать вопрос {0}": [
     "src/pages/Conversations.tsx"
   ],
   "печатает": [
@@ -693,16 +733,10 @@
   "Здесь пока тихо": [
     "src/pages/Conversations.tsx"
   ],
-  "Выберите персонажа с доступными сценариями.": [
+  "Измените поиск, собеседника или фильтр тем.": [
     "src/pages/Conversations.tsx"
   ],
-  "Скрыть": [
-    "src/pages/Conversations.tsx"
-  ],
-  "Показать текст вопроса": [
-    "src/pages/Conversations.tsx"
-  ],
-  "Раскрыть pinyin и перевод": [
+  "Попробуйте понять реплику самостоятельно. Перевод и pinyin можно открыть под сообщением.": [
     "src/pages/Conversations.tsx"
   ],
   "Этот ответ пока не проверен.": [
@@ -1043,6 +1077,51 @@
   ],
   "Добавить слово": [
     "src/pages/Dictionary.tsx"
+  ],
+  "Отзыв или ошибка": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Помогите улучшить HanziSprint": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Ошибка в материале": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Ошибка приложения": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Идея или отзыв": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Тип сообщения": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Раздел и ID материала (если известен)": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Например: grammar / g1 / упражнение 2": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Что произошло и как должно быть?": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Не добавляйте имя, контакты, учебный прогресс или чужие материалы. Сообщение в GitHub будет публичным. Для отправки нужен аккаунт GitHub; приложение ничего не отправляет автоматически.": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Предпросмотр сообщения": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Открыть GitHub для отправки": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Скачать текст": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Без аккаунта можно сохранить текст и передать его человеку, который поделился приложением. Скачивание не отправляет сообщение разработчику.": [
+    "src/pages/Feedback.tsx"
+  ],
+  "Добавьте описание (минимум 10 символов).": [
+    "src/pages/Feedback.tsx"
   ],
   "Иероглиф → перевод": [
     "src/pages/Flashcards.tsx"
